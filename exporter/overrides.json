@@ -5,7 +5,7 @@
       "gameId": "PRESERVING_SPICE",
       "id": "freshener_spice",
       "name": "Freshener Spice",
-      "image": "FreshenerSpice.png",
+      "image": "FreshenerSpice.webp",
       "description": "Slows food spoilage when applied at the Spice Grinder."
     },
     {
@@ -13,7 +13,7 @@
       "gameId": "PILOTING_SPICE",
       "id": "rocketeer_spice",
       "name": "Rocketeer Spice",
-      "image": "RocketeerSpice.png",
+      "image": "RocketeerSpice.webp",
       "description": "Grants +3 Piloting when applied at the Spice Grinder.",
       "dlc": ["EXPANSION1_ID"]
     },
@@ -22,7 +22,7 @@
       "gameId": "STRENGTH_SPICE",
       "id": "brawny_spice",
       "name": "Brawny Spice",
-      "image": "BrawnySpice.png",
+      "image": "BrawnySpice.webp",
       "description": "Grants +3 Strength when applied at the Spice Grinder."
     },
     {
@@ -30,7 +30,7 @@
       "gameId": "MACHINERY_SPICE",
       "id": "machinist_spice",
       "name": "Machinist Spice",
-      "image": "MachinistSpice.png",
+      "image": "MachinistSpice.webp",
       "description": "Grants +3 Machinery when applied at the Spice Grinder."
     }
   ],

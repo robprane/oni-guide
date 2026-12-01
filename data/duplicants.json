@@ -3,7 +3,7 @@
     "id": "bionic_duplicant",
     "gameId": "BionicMinion",
     "name": "Bionic Duplicant",
-    "image": "BionicDuplicant.png",
+    "image": "BionicDuplicant.webp",
     "dlc": [
       "DLC3_ID"
     ]
@@ -12,6 +12,6 @@
     "id": "duplicant",
     "gameId": "Minion",
     "name": "Standard Duplicant",
-    "image": "Duplicant.png"
+    "image": "Duplicant.webp"
   }
 ]

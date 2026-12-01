@@ -1,5 +1,5 @@
-import { Router } from './router.js?v=16';
-import { getCalculatorRowCount } from './calculator-state.js?v=14';
+import { Router } from './router.js?v=17';
+import { getCalculatorRowCount } from './calculator-state.js?v=15';
 
 function updateNavCalcBadge() {
     const badge = document.getElementById('nav-calc-badge');
@@ -22,6 +22,11 @@ document.addEventListener('DOMContentLoaded', () => {
     // Keep calculator badge in navbar synced
     updateNavCalcBadge();
     window.addEventListener('calculatorupdated', updateNavCalcBadge);
+
+    // Ask browser/PWA for persistent origin storage on startup to prevent automatic eviction
+    if (navigator.storage && typeof navigator.storage.persist === 'function') {
+        navigator.storage.persist().catch(() => {});
+    }
 
     // Register Service Worker
     if ('serviceWorker' in navigator) {

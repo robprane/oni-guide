@@ -3,7 +3,7 @@
     "id": "alveo_vera_seed",
     "gameId": "BlueGrassSeed",
     "name": "Alveo Vera Seed",
-    "image": "AlveoVeraSeed.png",
+    "image": "AlveoVeraSeed.webp",
     "description": "The Seed of a Alveo Vera.\n\nDigging up Buried Objects may uncover an Alveo Vera Seed.",
     "dlc": [
       "DLC2_ID"
@@ -16,14 +16,14 @@
     "id": "arbor_acorn",
     "gameId": "ForestTreeSeed",
     "name": "Arbor Acorn",
-    "image": "ArborAcorn.png",
+    "image": "ArborAcorn.webp",
     "description": "The Seed of an Arbor Tree.\n\nDigging up Buried Objects may uncover an Arbor Acorn."
   },
   {
     "id": "balm_lily_seed",
     "gameId": "SwampLilySeed",
     "name": "Balm Lily Seed",
-    "image": "BalmLilySeed.png",
+    "image": "BalmLilySeed.webp",
     "description": "The Seed of a Balm Lily.\n\nDigging up Buried Objects may uncover a Balm Lily Seed.",
     "tags": [
       "pacu_seed_diet"
@@ -33,7 +33,7 @@
     "id": "bliss_burst_seed",
     "gameId": "CylindricaSeed",
     "name": "Bliss Burst Seed",
-    "image": "BlissBurstSeed.png",
+    "image": "BlissBurstSeed.webp",
     "description": "The Seed of a Bliss Burst.\n\nDigging up Buried Objects may uncover a Bliss Burst Seed.",
     "dlc": [
       "EXPANSION1_ID"
@@ -43,7 +43,7 @@
     "id": "blossom_seed",
     "gameId": "PrickleFlowerSeed",
     "name": "Blossom Seed",
-    "image": "BlossomSeed.png",
+    "image": "BlossomSeed.webp",
     "description": "The Seed of a Bristle Blossom.\n\nDigging up Buried Objects may uncover a Blossom Seed.",
     "tags": [
       "pacu_seed_diet",
@@ -54,7 +54,7 @@
     "id": "bog_bucket_seed",
     "gameId": "SwampHarvestPlantSeed",
     "name": "Bog Bucket Seed",
-    "image": "BogBucketSeed.png",
+    "image": "BogBucketSeed.webp",
     "description": "The Seed of a Bog Bucket.\n\nDigging up Buried Objects may uncover a Bog Bucket Seed.",
     "dlc": [
       "EXPANSION1_ID"
@@ -67,7 +67,7 @@
     "id": "bonbon_tree_seed",
     "gameId": "SpaceTreeSeed",
     "name": "Bonbon Tree Seed",
-    "image": "BonbonTreeSeed.png",
+    "image": "BonbonTreeSeed.webp",
     "description": "The Seed of a Bonbon Tree.\n\nDigging up Buried Objects may uncover a Bonbon Tree Seed.",
     "dlc": [
       "DLC2_ID"
@@ -80,21 +80,21 @@
     "id": "briar_seed",
     "gameId": "PrickleGrassSeed",
     "name": "Briar Seed",
-    "image": "BriarSeed.png",
+    "image": "BriarSeed.webp",
     "description": "The Seed of a Bluff Briar.\n\nDigging up Buried Objects may uncover a Briar Seed."
   },
   {
     "id": "buddy_bud_seed",
     "gameId": "BulbPlantSeed",
     "name": "Buddy Bud Seed",
-    "image": "BuddyBudSeed.png",
+    "image": "BuddyBudSeed.webp",
     "description": "The Seed of a Buddy Bud.\n\nDigging up Buried Objects may uncover a Buddy Bud Seed."
   },
   {
     "id": "bulbloom_seed",
     "gameId": "BulbloomSeed",
     "name": "Bulbloom Seed",
-    "image": "BulbloomSeed.png",
+    "image": "BulbloomSeed.webp",
     "description": "The Seed of a Bulbloom.\n\nDigging up Buried Objects may uncover a Bulbloom Seed.",
     "dlc": [
       "DLC5_ID"
@@ -104,7 +104,7 @@
     "id": "clampum_seed",
     "gameId": "ClamSeed",
     "name": "Clampum Seed",
-    "image": "ClampumSeed.png",
+    "image": "ClampumSeed.webp",
     "description": "The Seed of a Clampum.",
     "dlc": [
       "DLC5_ID"
@@ -117,7 +117,7 @@
     "id": "dasha_saltvine_seed",
     "gameId": "SaltPlantSeed",
     "name": "Dasha Saltvine Seed",
-    "image": "DashaSaltvineSeed.png",
+    "image": "DashaSaltvineSeed.webp",
     "description": "The Seed of a Dasha Saltvine.\n\nDigging up Buried Objects may uncover a Dasha Saltvine Seed.",
     "tags": [
       "pacu_seed_diet"
@@ -127,7 +127,7 @@
     "id": "dew_seed",
     "gameId": "DewDripperPlantSeed",
     "name": "Dew Seed",
-    "image": "Dew_Seed.png",
+    "image": "Dew_Seed.webp",
     "description": "The Seed of a Dew Dripper plant.",
     "dlc": [
       "DLC4_ID"
@@ -140,7 +140,7 @@
     "id": "flue_coral_seed",
     "gameId": "OxyCoralSeed",
     "name": "Flue Coral Seed",
-    "image": "FlueCoralSeed.png",
+    "image": "FlueCoralSeed.webp",
     "description": "The Seed of a Flue Coral.",
     "dlc": [
       "DLC5_ID"
@@ -150,7 +150,7 @@
     "id": "fungal_spore",
     "gameId": "MushroomSeed",
     "name": "Fungal Spore",
-    "image": "FungalSpore.png",
+    "image": "FungalSpore.webp",
     "description": "The Seed of a Dusk Cap.\n\nDigging up Buried Objects may uncover a Fungal Spore.",
     "tags": [
       "pacu_seed_diet",
@@ -161,7 +161,7 @@
     "id": "gas_grass_seed",
     "gameId": "GasGrassSeed",
     "name": "Gas Grass Seed",
-    "image": "GasGrassSeed.png",
+    "image": "GasGrassSeed.webp",
     "description": "The Seed of a Gas Grass plant.",
     "tags": [
       "pacu_seed_diet"
@@ -171,7 +171,7 @@
     "id": "grubfruit_seed",
     "gameId": "WormPlantSeed",
     "name": "Grubfruit Seed",
-    "image": "GrubfruitSeed.png",
+    "image": "GrubfruitSeed.webp",
     "description": "The Seed of a Spindly Grubfruit Plant.\n\nDigging up Buried Objects may uncover a Grubfruit Seed.",
     "dlc": [
       "EXPANSION1_ID"
@@ -184,7 +184,7 @@
     "id": "gum_palm_seed",
     "gameId": "DewPalmSeed",
     "name": "Gum Palm Seed",
-    "image": "GumPalmSeed.png",
+    "image": "GumPalmSeed.webp",
     "description": "The Seed of a Gum Palm plant.",
     "dlc": [
       "DLC5_ID"
@@ -197,7 +197,7 @@
     "id": "husha_cups_seed",
     "gameId": "WaterCupsSeed",
     "name": "Husha Cups Seed",
-    "image": "HushaCupsSeed.png",
+    "image": "HushaCupsSeed.webp",
     "description": "The Seed of a Husha Cups plant.",
     "dlc": [
       "DLC5_ID"
@@ -207,7 +207,7 @@
     "id": "hydrocactus_seed",
     "gameId": "FilterPlantSeed",
     "name": "Hydrocactus Seed",
-    "image": "HydrocactusSeed.png",
+    "image": "HydrocactusSeed.webp",
     "description": "The Seed of a Hydrocactus.\n\nDigging up Buried Objects may uncover a Hydrocactus Seed.",
     "dlc": [
       "EXPANSION1_ID"
@@ -217,7 +217,7 @@
     "id": "idylla_seed",
     "gameId": "IceFlowerSeed",
     "name": "Idylla Seed",
-    "image": "IdyllaSeed.png",
+    "image": "IdyllaSeed.webp",
     "description": "The Seed of an Idylla Flower.\n\nDigging up Buried Objects may uncover an Idylla Seed.",
     "dlc": [
       "DLC2_ID"
@@ -227,14 +227,14 @@
     "id": "joya_seed",
     "gameId": "CactusPlantSeed",
     "name": "Joya Seed",
-    "image": "JoyaSeed.png",
+    "image": "JoyaSeed.webp",
     "description": "The Seed of a Jumping Joya.\n\nDigging up Buried Objects may uncover a Joya Seed."
   },
   {
     "id": "lura_seed",
     "gameId": "FlyTrapPlantSeed",
     "name": "Lura Seed",
-    "image": "LuraSeed.png",
+    "image": "LuraSeed.webp",
     "description": "The Seed of a Lura Plant.\n\nDigging up Buried Objects may uncover a Lura Seed.",
     "dlc": [
       "DLC4_ID"
@@ -247,7 +247,7 @@
     "id": "mallow_seed",
     "gameId": "WineCupsSeed",
     "name": "Mallow Seed",
-    "image": "MallowSeed.png",
+    "image": "MallowSeed.webp",
     "description": "The Seed of a Mellow Mallow.\n\nDigging up Buried Objects may uncover a Mallow Seed.",
     "dlc": [
       "EXPANSION1_ID"
@@ -257,7 +257,7 @@
     "id": "mealwood_seed",
     "gameId": "BasicSingleHarvestPlantSeed",
     "name": "Mealwood Seed",
-    "image": "MealwoodSeed.png",
+    "image": "MealwoodSeed.webp",
     "description": "The Seed of a Mealwood.\n\nDigging up Buried Objects may uncover a Mealwood Seed.",
     "tags": [
       "pacu_seed_diet",
@@ -268,7 +268,7 @@
     "id": "megafrond_spore",
     "gameId": "DinofernSeed",
     "name": "Megafrond Spore",
-    "image": "MegafrondSpore.png",
+    "image": "MegafrondSpore.webp",
     "description": "The Seed of a Megafrond plant.",
     "dlc": [
       "DLC4_ID"
@@ -278,14 +278,14 @@
     "id": "mirth_leaf_seed",
     "gameId": "LeafyPlantSeed",
     "name": "Mirth Leaf Seed",
-    "image": "MirthLeafSeed.png",
+    "image": "MirthLeafSeed.webp",
     "description": "The Seed of a Mirth Leaf.\n\nDigging up Buried Objects may uncover a Mirth Leaf Seed."
   },
   {
     "id": "ovagro_node_seed",
     "gameId": "VineMotherSeed",
     "name": "Ovagro Node Seed",
-    "image": "OvagroNodeSeed.png",
+    "image": "OvagroNodeSeed.webp",
     "description": "The Seed of an Ovagro Node.\n\nDigging up Buried Objects may uncover an Ovagro Node Seed.",
     "dlc": [
       "DLC4_ID"
@@ -295,14 +295,14 @@
     "id": "oxyfern_seed",
     "gameId": "OxyfernSeed",
     "name": "Oxyfern Seed",
-    "image": "OxyfernSeed.png",
+    "image": "OxyfernSeed.webp",
     "description": "The Seed of an Oxyfern plant."
   },
   {
     "id": "petta_pouf_seed",
     "gameId": "FilamentPlantSeed",
     "name": "Petta Pouf Seed",
-    "image": "PettaPoufSeed.png",
+    "image": "PettaPoufSeed.webp",
     "description": "The Seed of a Petta Pouf plant.",
     "dlc": [
       "DLC5_ID"
@@ -312,7 +312,7 @@
     "id": "pikeapple_bush_seed",
     "gameId": "HardSkinBerryPlantSeed",
     "name": "Pikeapple Bush Seed",
-    "image": "PikeappleBushSeed.png",
+    "image": "PikeappleBushSeed.webp",
     "description": "The Seed of a Pikeapple Bush.\n\nDigging up Buried Objects may uncover a Pikeapple Bush Seed.",
     "dlc": [
       "DLC2_ID"
@@ -325,7 +325,7 @@
     "id": "pincha_pepper_seed",
     "gameId": "SpiceVineSeed",
     "name": "Pincha Pepper Seed",
-    "image": "PinchaPepperSeed.png",
+    "image": "PinchaPepperSeed.webp",
     "description": "The Seed of a Pincha Pepperplant.\n\nDigging up Buried Objects may uncover a Pincha Pepper Seed.",
     "tags": [
       "pacu_seed_diet"
@@ -335,7 +335,7 @@
     "id": "pinpoket_seed",
     "gameId": "UrchinPlantSeed",
     "name": "Pinpoket Seed",
-    "image": "PinpoketSeed.png",
+    "image": "PinpoketSeed.webp",
     "description": "The Seed of a Pinpoket.",
     "dlc": [
       "DLC5_ID"
@@ -348,7 +348,7 @@
     "id": "plume_squash_seed",
     "gameId": "CarrotPlantSeed",
     "name": "Plume Squash Seed",
-    "image": "PlumeSquashSeed.png",
+    "image": "PlumeSquashSeed.webp",
     "description": "The Seed of a Plume Squash Plant.\n\nDigging up Buried Objects may uncover a Plume Squash Seed.",
     "dlc": [
       "DLC2_ID"
@@ -361,7 +361,7 @@
     "id": "rosebush_seed",
     "gameId": "GardenDecorPlantSeed",
     "name": "Rosebush Seed",
-    "image": "Rosebush_Seed.png",
+    "image": "Rosebush_Seed.webp",
     "description": "The Seed of a Ring Rosebush.\n\nDigging up Buried Objects may uncover a Rosebush Seed.",
     "dlc": [
       "DLC4_ID"
@@ -371,7 +371,7 @@
     "id": "saturn_critter_trap_seed",
     "gameId": "CritterTrapPlantSeed",
     "name": "Saturn Critter Trap Seed",
-    "image": "SaturnCritterTrapSeed.png",
+    "image": "SaturnCritterTrapSeed.webp",
     "description": "The Seed of a Saturn Critter Trap.\n\nDigging up Buried Objects may uncover a Saturn Critter Trap Seed.",
     "dlc": [
       "EXPANSION1_ID"
@@ -381,7 +381,7 @@
     "id": "seakomb_seed",
     "gameId": "KelpPlantSeed",
     "name": "Seakomb Seed",
-    "image": "Seakomb_Seed.png",
+    "image": "Seakomb_Seed.webp",
     "description": "The Seed of a Seakomb.\n\nDigging up Buried Objects may uncover a Seakomb Seed.",
     "dlc": [
       "DLC4_ID"
@@ -391,7 +391,7 @@
     "id": "sodicane_seed",
     "gameId": "SaltySticksPlantSeed",
     "name": "Sodicane Seed",
-    "image": "SodicaneSeed.png",
+    "image": "SodicaneSeed.webp",
     "description": "The Seed of a Sodicane plant.",
     "dlc": [
       "DLC5_ID"
@@ -404,14 +404,14 @@
     "id": "sporechid_seed",
     "gameId": "EvilFlowerSeed",
     "name": "Sporechid Seed",
-    "image": "SporechidSeed.png",
+    "image": "SporechidSeed.webp",
     "description": "The Seed of a Sporechid.\n\nDigging up Buried Objects may uncover a Sporechid Seed."
   },
   {
     "id": "starnacle_seed",
     "gameId": "PlanktonCoralSeed",
     "name": "Starnacle Seed",
-    "image": "StarnacleSeed.png",
+    "image": "StarnacleSeed.webp",
     "description": "The Seed of a Starnacle.",
     "dlc": [
       "DLC5_ID"
@@ -424,7 +424,7 @@
     "id": "sweatcorn_seed",
     "gameId": "GardenFoodPlantSeed",
     "name": "Sweatcorn Seed",
-    "image": "SweatcornSeed.png",
+    "image": "SweatcornSeed.webp",
     "description": "The Seed of a Sweatcorn Stalk.\n\nDigging up Buried Objects may uncover a Sweatcorn Seed.",
     "dlc": [
       "DLC4_ID"
@@ -437,7 +437,7 @@
     "id": "thimble_reed_seed",
     "gameId": "BasicFabricMaterialPlantSeed",
     "name": "Thimble Reed Seed",
-    "image": "ThimbleReedSeed.png",
+    "image": "ThimbleReedSeed.webp",
     "description": "The Seed of a Thimble Reed.\n\nDigging up Buried Objects may uncover a Thimble Reed Seed.",
     "tags": [
       "pacu_seed_diet"
@@ -447,7 +447,7 @@
     "id": "tower_kelp_seed",
     "gameId": "SeaTreeSeed",
     "name": "Tower Kelp Seed",
-    "image": "TowerKelpSeed.png",
+    "image": "TowerKelpSeed.webp",
     "description": "The Seed of a Tower Kelp.\n\nDigging up Buried Objects may uncover a Tower Kelp Seed.",
     "dlc": [
       "DLC5_ID"
@@ -457,7 +457,7 @@
     "id": "tranquil_toe_seed",
     "gameId": "ToePlantSeed",
     "name": "Tranquil Toe Seed",
-    "image": "TranquilToeSeed.png",
+    "image": "TranquilToeSeed.webp",
     "description": "The Seed of a Tranquil Toes.\n\nDigging up Buried Objects may uncover a Tranquil Toe Seed.",
     "dlc": [
       "EXPANSION1_ID"
@@ -467,7 +467,7 @@
     "id": "tublia_seed",
     "gameId": "TubeWormSeed",
     "name": "Tublia Seed",
-    "image": "TubliaSeed.png",
+    "image": "TubliaSeed.webp",
     "description": "The Seed of a Tublia.",
     "dlc": [
       "DLC5_ID"
@@ -480,7 +480,7 @@
     "id": "waterweed_seed",
     "gameId": "SeaLettuceSeed",
     "name": "Waterweed Seed",
-    "image": "WaterweedSeed.png",
+    "image": "WaterweedSeed.webp",
     "description": "The Seed of a Waterweed.\n\nDigging up Buried Objects may uncover a Waterweed Seed.",
     "tags": [
       "pacu_seed_diet",
@@ -491,7 +491,7 @@
     "id": "wort_seed",
     "gameId": "ColdBreatherSeed",
     "name": "Wort Seed",
-    "image": "WortSeed.png",
+    "image": "WortSeed.webp",
     "description": "The Seed of a Wheezewort.\n\nDigging up Buried Objects may uncover a Wort Seed."
   }
 ]

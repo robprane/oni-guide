@@ -182,36 +182,36 @@ KNOWN_GAME_TO_SITE_ID = {
 
 # Friendly names for native game tags and well-known multi-material groups
 TAG_METADATA = {
-    "filter": ("Filtration Medium", "Sand.png"),
-    "refined_metal": ("Refined Metal", "Copper.png"),
-    "refined_metal_common": ("Common Refined Metal", "Copper.png"),
-    "metal_ore": ("Metal Ore", "CopperOre.png"),
-    "metal_ore_electrobank": ("Raw Metal Ore", "CopperOre.png"),
-    "crushable_mineral": ("Crushable Mineral", "Sandstone.png"),
-    "building_wood": ("Wood", "Wood.png"),
-    "kiln_fuel": ("Combustible Fuel", "Coal.png"),
-    "smoker_fuel": ("Smoker Fuel", "Wood.png"),
-    "combustible_liquid": ("Combustible Liquid", "Petroleum.png"),
-    "plastifiable_liquid": ("Plastic Source Liquid", "Petroleum.png"),
-    "compostable": ("Compostable", "PollutedDirt.png"),
-    "edible": ("Any Edible Food", "Barbeque.png"),
-    "dehydrated_food": ("Dehydrated Food", "DriedFrostBurger.png"),
-    "fiber": ("Textile Fiber", "ReedFiber.png"),
-    "grain": ("Grain", "SleetWheatGrain.png"),
-    "water_or_mucus": ("Water / Mucus", "Water.png"),
-    "seafood": ("Raw Seafood", "PacuFillet.png"),
-    "fish_meat": ("Fish Fillet", "PacuFillet.png"),
-    "transparent_material": ("Transparent / Gem", "Glass.png"),
-    "rocket_liquid_fuel": ("Petroleum / Biodiesel", "Petroleum.png"),
-    "fertilizer_or_peat": ("Fertilizer / Peat", "Fertilizer.png"),
-    "charged_power_bank": ("Power Bank", "MetalPowerBank.png"),
-    "disposable_power_bank": ("Disposable Power Bank", "MetalPowerBank.png"),
-    "lubricating_oil": ("Lubricating Oil", "CrudeOil.png"),
-    "solid_lubricant": ("Gear Balm", "GearBalm.png"),
-    "critter_walker": ("Walking Critter", "Hatch.png"),
-    "critter_hoverer": ("Hovering Critter", "Slickster.png"),
-    "saturn_trap_prey": ("Land / Hovering Critter", "Hatch.png"),
-    "smoker_veggie": ("Smokable Veggie / Fruit", "Pikeapple.png"),
+    "filter": ("Filtration Medium", "Sand.webp"),
+    "refined_metal": ("Refined Metal", "Copper.webp"),
+    "refined_metal_common": ("Common Refined Metal", "Copper.webp"),
+    "metal_ore": ("Metal Ore", "CopperOre.webp"),
+    "metal_ore_electrobank": ("Raw Metal Ore", "CopperOre.webp"),
+    "crushable_mineral": ("Crushable Mineral", "Sandstone.webp"),
+    "building_wood": ("Wood", "Wood.webp"),
+    "kiln_fuel": ("Combustible Fuel", "Coal.webp"),
+    "smoker_fuel": ("Smoker Fuel", "Wood.webp"),
+    "combustible_liquid": ("Combustible Liquid", "Petroleum.webp"),
+    "plastifiable_liquid": ("Plastic Source Liquid", "Petroleum.webp"),
+    "compostable": ("Compostable", "PollutedDirt.webp"),
+    "edible": ("Any Edible Food", "Barbeque.webp"),
+    "dehydrated_food": ("Dehydrated Food", "DriedFrostBurger.webp"),
+    "fiber": ("Textile Fiber", "ReedFiber.webp"),
+    "grain": ("Grain", "SleetWheatGrain.webp"),
+    "water_or_mucus": ("Water / Mucus", "Water.webp"),
+    "seafood": ("Raw Seafood", "PacuFillet.webp"),
+    "fish_meat": ("Fish Fillet", "PacuFillet.webp"),
+    "transparent_material": ("Transparent / Gem", "Glass.webp"),
+    "rocket_liquid_fuel": ("Petroleum / Biodiesel", "Petroleum.webp"),
+    "fertilizer_or_peat": ("Fertilizer / Peat", "Fertilizer.webp"),
+    "charged_power_bank": ("Power Bank", "MetalPowerBank.webp"),
+    "disposable_power_bank": ("Disposable Power Bank", "MetalPowerBank.webp"),
+    "lubricating_oil": ("Lubricating Oil", "CrudeOil.webp"),
+    "solid_lubricant": ("Gear Balm", "GearBalm.webp"),
+    "critter_walker": ("Walking Critter", "Hatch.webp"),
+    "critter_hoverer": ("Hovering Critter", "Slickster.webp"),
+    "saturn_trap_prey": ("Land / Hovering Critter", "Hatch.webp"),
+    "smoker_veggie": ("Smokable Veggie / Fruit", "Pikeapple.webp"),
     "basic_booster": ("Basic Booster", None),
     "advanced_booster": ("Advanced Booster", None),
 }
@@ -251,27 +251,51 @@ def round_num(v: float) -> float:
 def build_image_index() -> dict[str, str]:
     idx: dict[str, str] = {}
     if IMAGES_DIR.exists():
-        for f in IMAGES_DIR.iterdir():
-            if f.is_file() and f.suffix.lower() in {".png", ".webp", ".svg", ".jpg"}:
-                idx[f.name.lower()] = f.name
+        # Prefer .webp over .png when both exist
+        ext_rank = {".webp": 0, ".png": 1, ".svg": 2, ".jpg": 3}
+        files = sorted(
+            (f for f in IMAGES_DIR.iterdir() if f.is_file() and f.suffix.lower() in ext_rank),
+            key=lambda f: (ext_rank[f.suffix.lower()], f.name.lower()),
+        )
+        for f in files:
+            idx[f.name.lower()] = f.name
     return idx
 
 
+def resolve_image_name(filename: str | None, img_index: dict[str, str]) -> str | None:
+    if not filename:
+        return None
+    low = filename.lower()
+    if low in img_index:
+        return img_index[low]
+    stem = Path(filename).stem.lower()
+    for ext in (".webp", ".png", ".svg", ".jpg"):
+        cand = f"{stem}{ext}"
+        if cand in img_index:
+            return img_index[cand]
+    return None
+
+
 def find_image(name: str, game_id: str, existing_image: str | None, img_index: dict[str, str]) -> str:
-    if existing_image and existing_image.lower() in img_index:
-        return img_index[existing_image.lower()]
+    resolved_existing = resolve_image_name(existing_image, img_index)
+    if resolved_existing:
+        return resolved_existing
     clean_alnum = re.sub(r"[^a-zA-Z0-9]", "", name)
     clean_under = re.sub(r"[^a-zA-Z0-9]+", "_", name).strip("_")
-    candidates = [
-        f"{clean_alnum}.png",
-        f"{clean_under}.png",
-        f"{game_id}.png",
-        f"{re.sub(r'[^a-zA-Z0-9]', '', game_id)}.png",
+    stems = [
+        clean_alnum,
+        clean_under,
+        game_id,
+        re.sub(r"[^a-zA-Z0-9]", "", game_id),
     ]
-    for c in candidates:
-        if c.lower() in img_index:
-            return img_index[c.lower()]
-    return f"{clean_alnum or game_id}.png"
+    for st in stems:
+        if not st:
+            continue
+        for ext in (".webp", ".png"):
+            cand = f"{st}{ext}".lower()
+            if cand in img_index:
+                return img_index[cand]
+    return f"{clean_alnum or game_id}.webp"
 
 
 def load_legacy_lookup() -> tuple[dict[str, dict[str, Any]], dict[str, dict[str, Any]], dict[str, str]]:
@@ -388,7 +412,7 @@ def main() -> None:
             legacy_img = None
         img = find_image(name, game_id, legacy_img, img_index)
         if img.lower() in used_images:
-            img = f"{re.sub(r'[^a-zA-Z0-9]', '', game_id)}.png"
+            img = resolve_image_name(f"{re.sub(r'[^a-zA-Z0-9]', '', game_id)}.webp", img_index) or f"{re.sub(r'[^a-zA-Z0-9]', '', game_id)}.webp"
         used_images.add(img.lower())
         obj: dict[str, Any] = {
             "id": sid,
@@ -448,10 +472,14 @@ def main() -> None:
             el_name = "Solid Mercury"
 
         obj = add_entity(cat, el["id"], el_name, extra)
-        if el["id"] == "SolidMercury" and "solidmercury.png" in img_index:
-            obj["image"] = img_index["solidmercury.png"]
-        elif el["id"] == "SolidResin" and "solidsap.png" in img_index:
-            obj["image"] = img_index["solidsap.png"]
+        if el["id"] == "SolidMercury":
+            sm_img = resolve_image_name("solidmercury.webp", img_index)
+            if sm_img:
+                obj["image"] = sm_img
+        elif el["id"] == "SolidResin":
+            sr_img = resolve_image_name("solidsap.webp", img_index)
+            if sr_img:
+                obj["image"] = sr_img
         ore_tags = set(el.get("oreTags") or [])
         mat_cat = el.get("materialCategory") or ""
         if mat_cat:
@@ -668,8 +696,9 @@ def main() -> None:
     # --- 10. Other Items (skip Compost* internal wrappers & legacy/unused duplicates) ---
     # Also ensure Radbolts exists for HEP recipes
     add_entity("other", "HighEnergyParticle", "Radbolts", {"description": "High-energy particles used by radbolt buildings and engines."})
-    if "radbolt.png" in img_index:
-        game_items["HighEnergyParticle"]["image"] = img_index["radbolt.png"]
+    rb_img = resolve_image_name("radbolt.webp", img_index)
+    if rb_img:
+        game_items["HighEnergyParticle"]["image"] = rb_img
 
     # Extra manual items from overrides.json (e.g. Spices)
     for ei in overrides.get("extraItems", []):
@@ -683,8 +712,9 @@ def main() -> None:
             "description": ei.get("description"),
             "dlc": ei.get("dlc"),
         })
-        if ei.get("image") and ei["image"].lower() in img_index:
-            obj["image"] = img_index[ei["image"].lower()]
+        ei_img = resolve_image_name(ei.get("image"), img_index)
+        if ei_img:
+            obj["image"] = ei_img
 
     skip_item_ids = {"ResearchDatabank", "GasGrassHarvested", "ShockWorm"}
     for it in raw.get("items", []):
@@ -742,10 +772,8 @@ def main() -> None:
     def ensure_tag(tag_id: str, name: str | None = None, members_site_ids: list[str] | None = None, image: str | None = None) -> str:
         if tag_id not in tags_registry:
             meta_name, meta_img = TAG_METADATA.get(tag_id, (name or tag_id.replace("_", " ").title(), image))
-            resolved_img = meta_img
-            if resolved_img and resolved_img.lower() in img_index:
-                resolved_img = img_index[resolved_img.lower()]
-            elif members_site_ids:
+            resolved_img = resolve_image_name(meta_img, img_index)
+            if not resolved_img and members_site_ids:
                 first = site_items.get(members_site_ids[0])
                 resolved_img = first["image"] if first else ""
             tags_registry[tag_id] = {

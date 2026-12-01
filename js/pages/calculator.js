@@ -8,7 +8,7 @@ import {
     getTagMembers,
     loadData,
     prettifyId
-} from '../data-store.js?v=9';
+} from '../data-store.js?v=10';
 import {
     MAX_BUILD_DESC_LEN,
     MAX_BUILD_NAME_LEN,
@@ -45,7 +45,7 @@ import {
     setLastSyncedEncoded,
     toggleRowAuto,
     updateCalculatorRowTag
-} from '../calculator-state.js?v=14';
+} from '../calculator-state.js?v=15';
 
 function renderPreviewMosaic(previewIds, data) {
     const allItems = data.allItems || {};
@@ -411,7 +411,7 @@ export async function renderCalculator(container, currentPath) {
     }, [
         powerCheckbox,
         attachImgFallback(createElement('img', {
-            src: '/images/PowerMenu.png',
+            src: '/images/PowerMenu.webp',
             alt: 'Power (W)',
             class: 'calc-power-toggle-icon'
         }))
@@ -2193,7 +2193,7 @@ export async function renderCalculator(container, currentPath) {
                 createElement('td', { class: 'calc-icon-cell calc-power-row-sticky' }, [
                     createElement('div', { class: 'calc-icon-link no-hover', title: 'Power' }, [
                         attachImgFallback(createElement('img', {
-                            src: '/images/PowerMenu.png',
+                            src: '/images/PowerMenu.webp',
                             alt: 'Power',
                             class: 'calc-source-img'
                         }))
@@ -2352,7 +2352,7 @@ export async function renderCalculator(container, currentPath) {
             headCells.push(createElement('th', { class: 'calc-col-power' }, [
                 createElement('div', { class: 'calc-col-header-inner' }, [
                     attachImgFallback(createElement('img', {
-                        src: '/images/PowerMenu.png',
+                        src: '/images/PowerMenu.webp',
                         alt: 'Power',
                         class: 'calc-col-img'
                     })),

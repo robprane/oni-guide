@@ -2,301 +2,301 @@
   {
     "id": "abyss_bug_diet_eatsolid",
     "name": "Abyss Bug Diet",
-    "image": "Abyssalite.png"
+    "image": "Abyssalite.webp"
   },
   {
     "id": "advanced_booster",
     "name": "Advanced Booster",
-    "image": "AdvancedConstructionBooster.png"
+    "image": "AdvancedConstructionBooster.webp"
   },
   {
     "id": "azure_bug_diet_eatsolid",
     "name": "Azure Bug Diet",
-    "image": "PepperBread.png"
+    "image": "PepperBread.webp"
   },
   {
     "id": "basic_booster",
     "name": "Basic Booster",
-    "image": "Advanced_Medical_Booster.png"
+    "image": "Advanced_Medical_Booster.webp"
   },
   {
     "id": "building_wood",
     "name": "Wood",
-    "image": "Wood.png"
+    "image": "Wood.webp"
   },
   {
     "id": "charged_power_bank",
     "name": "Power Bank",
-    "image": "Atomic_Power_Bank.png"
+    "image": "Atomic_Power_Bank.webp"
   },
   {
     "id": "combustible_liquid",
     "name": "Combustible Liquid",
-    "image": "Petroleum.png"
+    "image": "Petroleum.webp"
   },
   {
     "id": "compostable",
     "name": "Compostable",
-    "image": "PollutedDirt.png"
+    "image": "PollutedDirt.webp"
   },
   {
     "id": "coral_bug_diet_eatsolid",
     "name": "Coral Bug Diet",
-    "image": "BristleBerry.png"
+    "image": "BristleBerry.webp"
   },
   {
     "id": "crackable_egg_2kg",
     "name": "2 kg Egg",
-    "image": "BlowterEgg.png"
+    "image": "BlowterEgg.webp"
   },
   {
     "id": "crackable_egg_4kg",
     "name": "4 kg Egg",
-    "image": "Jawbo_Egg.png"
+    "image": "Jawbo_Egg.webp"
   },
   {
     "id": "crackable_egg_8kg",
     "name": "8 kg Egg",
-    "image": "BamminiEgg.png"
+    "image": "BamminiEgg.webp"
   },
   {
     "id": "crackable_egg_group_4",
     "name": "Crackable Egg",
-    "image": "BeakonEgg.png"
+    "image": "BeakonEgg.webp"
   },
   {
     "id": "critter_hoverer",
     "name": "Hovering Critter",
-    "image": "Slickster.png"
+    "image": "Slickster.webp"
   },
   {
     "id": "critter_walker",
     "name": "Walking Critter",
-    "image": "Hatch.png"
+    "image": "Hatch.webp"
   },
   {
     "id": "crushable_mineral",
     "name": "Crushable Mineral",
-    "image": "Sandstone.png"
+    "image": "Sandstone.webp"
   },
   {
     "id": "dehydrated_food",
     "name": "Dehydrated Food",
-    "image": "DriedFrostBurger.png"
+    "image": "DriedFrostBurger.webp"
   },
   {
     "id": "disposable_power_bank",
     "name": "Disposable Power Bank",
-    "image": "Metal_Power_Bank.png"
+    "image": "Metal_Power_Bank.webp"
   },
   {
     "id": "edible",
     "name": "Any Edible Food",
-    "image": "Barbeque.png"
+    "image": "Barbeque.webp"
   },
   {
     "id": "egg_lightbug_group",
     "name": "Shine Bug Egg Variants",
-    "image": "AbyssNymphEgg.png"
+    "image": "AbyssNymphEgg.webp"
   },
   {
     "id": "egg_puft_group",
     "name": "Puft Egg Variants",
-    "image": "DensePuftletEgg.png"
+    "image": "DensePuftletEgg.webp"
   },
   {
     "id": "egg_snail_group",
     "name": "Slogo Egg Variants",
-    "image": "GildgoEgg.png"
+    "image": "GildgoEgg.webp"
   },
   {
     "id": "fertilizer_or_peat",
     "name": "Fertilizer / Peat",
-    "image": "Fertilizer.png"
+    "image": "Fertilizer.webp"
   },
   {
     "id": "fiber",
     "name": "Textile Fiber",
-    "image": "ReedFiber.png"
+    "image": "ReedFiber.webp"
   },
   {
     "id": "filter",
     "name": "Filtration Medium",
-    "image": "Sand.png"
+    "image": "Sand.webp"
   },
   {
     "id": "fish_meat",
     "name": "Fish Fillet",
-    "image": "PacuFillet.png"
+    "image": "PacuFillet.webp"
   },
   {
     "id": "grain",
     "name": "Grain",
-    "image": "SleetWheatGrain.png"
+    "image": "SleetWheatGrain.webp"
   },
   {
     "id": "hatch_diet_carbon",
     "name": "Hatch Diet",
-    "image": "Clay.png"
+    "image": "Clay.webp"
   },
   {
     "id": "jawbo_diet_rust",
     "name": "Jawbo Diet",
-    "image": "Beakon.png"
+    "image": "Beakon.webp"
   },
   {
     "id": "jawbo_diet_rust_2",
     "name": "Jawbo Diet",
-    "image": "CookedSeafood.png"
+    "image": "CookedSeafood.webp"
   },
   {
     "id": "kiln_fuel",
     "name": "Combustible Fuel",
-    "image": "Coal.png"
+    "image": "Coal.webp"
   },
   {
     "id": "lubricating_oil",
     "name": "Lubricating Oil",
-    "image": "CrudeOil.png"
+    "image": "CrudeOil.webp"
   },
   {
     "id": "merpip_diet_coquina",
     "name": "Merpip Diet",
-    "image": "GildgoMolt.png"
+    "image": "GildgoMolt.webp"
   },
   {
     "id": "metal_ore",
     "name": "Metal Ore",
-    "image": "CopperOre.png"
+    "image": "CopperOre.webp"
   },
   {
     "id": "metal_ore_electrobank",
     "name": "Raw Metal Ore",
-    "image": "CopperOre.png"
+    "image": "CopperOre.webp"
   },
   {
     "id": "oakshell_diet_sand",
     "name": "Oakshell Diet",
-    "image": "PollutedDirt.png"
+    "image": "PollutedDirt.webp"
   },
   {
     "id": "pacu_seed_diet",
     "name": "Pacu Seed Diet",
-    "image": "AlveoVeraSeed.png"
+    "image": "AlveoVeraSeed.webp"
   },
   {
     "id": "pacu_treat_seed",
     "name": "Pacu Treat Seed",
-    "image": "BlossomSeed.png"
+    "image": "BlossomSeed.webp"
   },
   {
     "id": "plastifiable_liquid",
     "name": "Plastic Source Liquid",
-    "image": "Petroleum.png"
+    "image": "Petroleum.webp"
   },
   {
     "id": "plug_slug_diet_hydrogen",
     "name": "Plug Slug Diet",
-    "image": "Aluminum.png"
+    "image": "Aluminum.webp"
   },
   {
     "id": "radiant_bug_diet_eatsolid",
     "name": "Radiant Bug Diet",
-    "image": "Barbeque.png"
+    "image": "Barbeque.webp"
   },
   {
     "id": "refined_metal",
     "name": "Refined Metal",
-    "image": "Copper.png"
+    "image": "Copper.webp"
   },
   {
     "id": "refined_metal_common",
     "name": "Common Refined Metal",
-    "image": "Copper.png"
+    "image": "Copper.webp"
   },
   {
     "id": "rhex_diet_brineice",
     "name": "Rhex Diet",
-    "image": "Meat.png"
+    "image": "Meat.webp"
   },
   {
     "id": "rhex_diet_brineice_2",
     "name": "Rhex Diet",
-    "image": "CuddlePip.png"
+    "image": "CuddlePip.webp"
   },
   {
     "id": "rocket_liquid_fuel",
     "name": "Petroleum / Biodiesel",
-    "image": "Petroleum.png"
+    "image": "Petroleum.webp"
   },
   {
     "id": "royal_bug_diet_eatsolid",
     "name": "Royal Bug Diet",
-    "image": "FriedMushroom.png"
+    "image": "FriedMushroom.webp"
   },
   {
     "id": "sage_hatch_diet_carbon",
     "name": "Sage Hatch Diet",
-    "image": "Algae.png"
+    "image": "Algae.webp"
   },
   {
     "id": "saturn_trap_prey",
     "name": "Land / Hovering Critter",
-    "image": "Hatch.png"
+    "image": "Hatch.webp"
   },
   {
     "id": "seafood",
     "name": "Raw Seafood",
-    "image": "PacuFillet.png"
+    "image": "PacuFillet.webp"
   },
   {
     "id": "shine_bug_diet_eatsolid",
     "name": "Shine Bug Diet",
-    "image": "BristleBerry.png"
+    "image": "BristleBerry.webp"
   },
   {
     "id": "smoker_fuel",
     "name": "Smoker Fuel",
-    "image": "Wood.png"
+    "image": "Wood.webp"
   },
   {
     "id": "smoker_veggie",
     "name": "Smokable Veggie / Fruit",
-    "image": "Pikeapple.png"
+    "image": "Pikeapple.webp"
   },
   {
     "id": "solid_lubricant",
     "name": "Gear Balm",
-    "image": "Gear_Balm.png"
+    "image": "Gear_Balm.webp"
   },
   {
     "id": "stone_hatch_diet_carbon",
     "name": "Stone Hatch Diet",
-    "image": "Basalt.png"
+    "image": "Basalt.webp"
   },
   {
     "id": "stone_hatch_diet_carbon_2",
     "name": "Stone Hatch Diet",
-    "image": "AluminumOre.png"
+    "image": "AluminumOre.webp"
   },
   {
     "id": "sun_bug_diet_eatsolid",
     "name": "Sun Bug Diet",
-    "image": "FriedMushroom.png"
+    "image": "FriedMushroom.webp"
   },
   {
     "id": "transparent_material",
     "name": "Transparent / Gem",
-    "image": "Glass.png"
+    "image": "Glass.webp"
   },
   {
     "id": "tublia_irrigation",
     "name": "Tublia Irrigation",
-    "image": "Brine.png"
+    "image": "Brine.webp"
   },
   {
     "id": "water_or_mucus",
     "name": "Water / Mucus",
-    "image": "Water.png"
+    "image": "Water.webp"
   }
 ]

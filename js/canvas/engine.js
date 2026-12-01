@@ -50,8 +50,8 @@ export class CanvasEngine {
 
     loadImages() {
         const imageSources = {
-            tile: 'images/tileset/tile.png',
-            sweeper: 'images/tileset/autosweeper.png'
+            tile: 'images/tileset/tile.webp',
+            sweeper: 'images/tileset/autosweeper.webp'
         };
 
         for (const [key, src] of Object.entries(imageSources)) {

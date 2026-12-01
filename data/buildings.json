@@ -3,35 +3,35 @@
     "id": "aero_pot",
     "gameId": "FlowerVaseHangingFancy",
     "name": "Aero Pot",
-    "image": "AeroPot.png",
+    "image": "AeroPot.webp",
     "description": "Houses a single Plant when sown with a Seed.\n\nIncreases Decor even when empty, contributing to Morale.\n\nMust be hung from a ceiling."
   },
   {
     "id": "airborne_critter_condo",
     "gameId": "AirBorneCritterCondo",
     "name": "Airborne Critter Condo",
-    "image": "AirborneCritterCondo.png",
+    "image": "AirborneCritterCondo.webp",
     "description": "A hanging respite area for adult Pufts, Moos and Shine Bugs."
   },
   {
     "id": "airborne_critter_trap",
     "gameId": "CreatureAirTrap",
     "name": "Airborne Critter Trap",
-    "image": "AirborneCritterTrap.png",
+    "image": "AirborneCritterTrap.webp",
     "description": "Attracts and captures airborne Critters.\n\nOnly Duplicants with the Critter Ranching I skill can arm this trap. It's reusable!"
   },
   {
     "id": "airflow_tile",
     "gameId": "GasPermeableMembrane",
     "name": "Airflow Tile",
-    "image": "AirflowTile.png",
+    "image": "AirflowTile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nBlocks Liquid flow without obstructing Gas."
   },
   {
     "id": "algae_distiller",
     "gameId": "AlgaeDistillery",
     "name": "Algae Distiller",
-    "image": "AlgaeDistiller.png",
+    "image": "AlgaeDistiller.webp",
     "description": "Refines Slime into Algae.",
     "power_consumption": 120.0
   },
@@ -39,63 +39,63 @@
     "id": "algae_terrarium",
     "gameId": "AlgaeHabitat",
     "name": "Algae Terrarium",
-    "image": "AlgaeTerrarium.png",
+    "image": "AlgaeTerrarium.webp",
     "description": "Consumes Algae to produce Oxygen and remove some Carbon Dioxide.\n\nGains a 10% efficiency boost in direct Light."
   },
   {
     "id": "ancient_specimen",
     "gameId": "FossilDig",
     "name": "Ancient Specimen",
-    "image": "AncientSpecimen.png",
+    "image": "AncientSpecimen.webp",
     "description": "Contains a partial Fossil left behind by a giant critter.\n\nStudying the full skeleton could yield the information required to access a valuable new resource."
   },
   {
     "id": "and_gate",
     "gameId": "LogicGateAND",
     "name": "AND Gate",
-    "image": "ANDGate.png",
+    "image": "ANDGate.webp",
     "description": "Outputs a Green Signal when both Input A AND Input B are receiving Green.\n\nOutputs a Red Signal when even one Input is receiving Red."
   },
   {
     "id": "anti_entropy_thermo_nullifier",
     "gameId": "MassiveHeatSink",
     "name": "Anti Entropy Thermo-Nullifier",
-    "image": "AntiEntropyThermoNullifier.png",
+    "image": "AntiEntropyThermoNullifier.webp",
     "description": "A self-sustaining machine powered by what appears to be refined Neutronium.\n\nAbsorbs and neutralizes Heat energy when provided with piped Hydrogen Gas."
   },
   {
     "id": "apothecary",
     "gameId": "Apothecary",
     "name": "Apothecary",
-    "image": "Apothecary.png",
+    "image": "Apothecary.webp",
     "description": "Produces Medicine to cure most basic Diseases.\n\nDuplicants must possess the Medicine Compounding Skill to fabricate medicines.\n\nDuplicants will not fabricate items unless recipes are queued."
   },
   {
     "id": "aquatic_critter_condo",
     "gameId": "UnderwaterCritterCondo",
     "name": "Aquatic Critter Condo",
-    "image": "AquaticCritterCondo.png",
+    "image": "AquaticCritterCondo.webp",
     "description": "A fancy respite area for adult Critters who live in Liquid pools."
   },
   {
     "id": "aquatic_critter_fountain",
     "gameId": "UnderwaterMilkFeeder",
     "name": "Aquatic Critter Fountain",
-    "image": "AquaticCritterFountain.png",
+    "image": "AquaticCritterFountain.webp",
     "description": "Dispenses Brackene or Squid Ink to aquatic Critters.\n\nAccessing the fountain significantly improves Critters' moods."
   },
   {
     "id": "aquatic_grooming_station",
     "gameId": "UnderwaterRanchStation",
     "name": "Aquatic Grooming Station",
-    "image": "AquaticGroomingStation.png",
+    "image": "AquaticGroomingStation.webp",
     "description": "Allows the assigned Rancher to care for and gradually tame Critters.\n\nAssigned Duplicants must possess both the Critter Ranching and Basic Swimming skills."
   },
   {
     "id": "aquatic_milking_station",
     "gameId": "UnderwaterMilkingStation",
     "name": "Aquatic Milking Station",
-    "image": "AquaticMilkingStation.png",
+    "image": "AquaticMilkingStation.webp",
     "description": "Extracts Ovolene or Squid Ink from eligible aquatic Critters.\n\nAssigned Duplicants must possess both the Critter Ranching II and Basic Swimming skills.",
     "dlc": [
       "DLC5_ID"
@@ -105,7 +105,7 @@
     "id": "aquatic_shearing_station",
     "gameId": "UnderwaterShearingStation",
     "name": "Aquatic Shearing Station",
-    "image": "AquaticShearingStation.png",
+    "image": "AquaticShearingStation.webp",
     "description": "Allows eligible aquatic Critters to be safely sheared for useful raw materials.\n\nAssigned Duplicants must possess both the Critter Ranching and Basic Swimming skills.",
     "power_consumption": 60.0,
     "dlc": [
@@ -116,7 +116,7 @@
     "id": "arcade_cabinet",
     "gameId": "ArcadeMachine",
     "name": "Arcade Cabinet",
-    "image": "ArcadeCabinet.png",
+    "image": "ArcadeCabinet.webp",
     "description": "Allows Duplicants to play video games on their breaks.\n\nIncreases Duplicant Morale.",
     "power_consumption": 1200.0
   },
@@ -124,7 +124,7 @@
     "id": "artifact_analysis_station",
     "gameId": "ArtifactAnalysisStation",
     "name": "Artifact Analysis Station",
-    "image": "ArtifactAnalysisStation.png",
+    "image": "ArtifactAnalysisStation.webp",
     "description": "Analyses and extracts Neutronium from artifacts of interest.",
     "power_consumption": 480.0,
     "dlc": [
@@ -135,21 +135,21 @@
     "id": "atmo_sensor",
     "gameId": "LogicPressureSensorGas",
     "name": "Atmo Sensor",
-    "image": "AtmoSensor.png",
+    "image": "AtmoSensor.webp",
     "description": "Sends a Green Signal or a Red Signal when Gas pressure enters the chosen range."
   },
   {
     "id": "atmo_suit_checkpoint",
     "gameId": "SuitMarker",
     "name": "Atmo Suit Checkpoint",
-    "image": "AtmoSuitCheckpoint.png",
+    "image": "AtmoSuitCheckpoint.webp",
     "description": "Marks a threshold where Duplicants must change into or out of Atmo Suits.\n\nMust be built next to an Atmo Suit Dock.\n\nCan be rotated before construction."
   },
   {
     "id": "atmo_suit_dock",
     "gameId": "SuitLocker",
     "name": "Atmo Suit Dock",
-    "image": "AtmoSuitDock.png",
+    "image": "AtmoSuitDock.webp",
     "description": "Stores Atmo Suits and refuels them with Oxygen.\n\nEmpties suits of Polluted Water.\n\nBuild next to an Atmo Suit Checkpoint to make Duplicants change into suits when passing by.",
     "power_consumption": 120.0
   },
@@ -157,7 +157,7 @@
     "id": "auto_sweeper",
     "gameId": "SolidTransferArm",
     "name": "Auto-Sweeper",
-    "image": "AutoSweeper.png",
+    "image": "AutoSweeper.webp",
     "description": "Automates Sweeping and Supplying errands by sucking up all nearby Debris.\n\nMaterials are automatically delivered to any Conveyor Loader, Conveyor Receptacle, storage, or buildings within range.",
     "power_consumption": 120.0
   },
@@ -165,14 +165,14 @@
     "id": "automated_notifier",
     "gameId": "LogicAlarm",
     "name": "Automated Notifier",
-    "image": "AutomatedNotifier.png",
+    "image": "AutomatedNotifier.webp",
     "description": "Attach to sensors to send a notification when certain conditions are met.\n\nNotifications can be customized."
   },
   {
     "id": "automatic_dispenser",
     "gameId": "ObjectDispenser",
     "name": "Automatic Dispenser",
-    "image": "AutomaticDispenser.png",
+    "image": "AutomaticDispenser.webp",
     "description": "Stores any Solid Materials delivered to it by Duplicants.\n\nDumps stored materials back into the world when it receives a Green Signal.",
     "power_consumption": 60.0
   },
@@ -180,7 +180,7 @@
     "id": "automation_broadcaster",
     "gameId": "LogicInterasteroidSender",
     "name": "Automation Broadcaster",
-    "image": "AutomationBroadcaster.png",
+    "image": "AutomationBroadcaster.webp",
     "description": "Sends a Green Signal or a Red Signal to an Automation Receiver over vast distances in space.\n\nBoth the Automation Broadcaster and the Automation Receiver must be exposed to space to function.",
     "dlc": [
       "EXPANSION1_ID"
@@ -190,7 +190,7 @@
     "id": "automation_receiver",
     "gameId": "LogicInterasteroidReceiver",
     "name": "Automation Receiver",
-    "image": "AutomationReceiver.png",
+    "image": "AutomationReceiver.webp",
     "description": "Receives a Green Signal or a Red Signal from an Automation Broadcaster over vast distances in space.\n\nBoth the Automation Receiver and the Automation Broadcaster must be exposed to space to function.",
     "dlc": [
       "EXPANSION1_ID"
@@ -200,49 +200,49 @@
     "id": "automation_ribbon",
     "gameId": "LogicRibbon",
     "name": "Automation Ribbon",
-    "image": "AutomationRibbon.png",
+    "image": "AutomationRibbon.webp",
     "description": "A 4-Bit Automation Wire which can carry up to four automation signals.\n\nUse a Ribbon Writer to output to multiple Bits, and a Ribbon Reader to input from multiple Bits."
   },
   {
     "id": "automation_ribbon_bridge",
     "gameId": "LogicRibbonBridge",
     "name": "Automation Ribbon Bridge",
-    "image": "AutomationRibbonBridge.png",
+    "image": "AutomationRibbonBridge.webp",
     "description": "Runs one Automation Ribbon section over another without joining them.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "automation_wire",
     "gameId": "LogicWire",
     "name": "Automation Wire",
-    "image": "AutomationWire.png",
+    "image": "AutomationWire.webp",
     "description": "Connects buildings to Sensors.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "automation_wire_bridge",
     "gameId": "LogicWireBridge",
     "name": "Automation Wire Bridge",
-    "image": "AutomationWireBridge.png",
+    "image": "AutomationWireBridge.webp",
     "description": "Runs one Automation Wire section over another without joining them.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "battery",
     "gameId": "Battery",
     "name": "Battery",
-    "image": "Battery.png",
+    "image": "Battery.webp",
     "description": "Stores Power from generators, then provides that power to buildings.\n\nLoses charge over time."
   },
   {
     "id": "beach_chair",
     "gameId": "BeachChair",
     "name": "Beach Chair",
-    "image": "BeachChair.png",
+    "image": "BeachChair.webp",
     "description": "Duplicants can relax by lounging in Sunlight.\n\nIncreases Duplicant Morale."
   },
   {
     "id": "biodiesel_engine",
     "gameId": "BiodieselEngineCluster",
     "name": "Biodiesel Engine",
-    "image": "BiodieselEngine.png",
+    "image": "BiodieselEngine.webp",
     "description": "Burns Biodiesel to propel rockets for mid-range space exploration.\n\nBiodiesel Engines have generous height restrictions, ideal for hauling many modules.\n\nEngine must be built via Rocket Platform, and requires an oxidizer tank.\n\nOnce the engine has been built, more rocket modules can be added.",
     "power_generation": 640.0,
     "dlc": [
@@ -253,14 +253,14 @@
     "id": "blank_canvas",
     "gameId": "Canvas",
     "name": "Blank Canvas",
-    "image": "BlankCanvas.png",
+    "image": "BlankCanvas.webp",
     "description": "Increases Decor, contributing to Morale.\n\nMust be painted by a Duplicant."
   },
   {
     "id": "blastshot_maker",
     "gameId": "MissileFabricator",
     "name": "Blastshot Maker",
-    "image": "BlastshotMaker.png",
+    "image": "BlastshotMaker.webp",
     "description": "Produces Blastshot from Refined Metals combined with Petroleum.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 960.0
   },
@@ -268,7 +268,7 @@
     "id": "bleach_stone_hopper",
     "gameId": "Chlorinator",
     "name": "Bleach Stone Hopper",
-    "image": "BleachStoneHopper.png",
+    "image": "BleachStoneHopper.webp",
     "description": "Uses Salt and Gold to produce Bleach Stone.",
     "power_consumption": 480.0
   },
@@ -276,7 +276,7 @@
     "id": "botanical_analyzer",
     "gameId": "GeneticAnalysisStation",
     "name": "Botanical Analyzer",
-    "image": "BotanicalAnalyzer.png",
+    "image": "BotanicalAnalyzer.webp",
     "description": "Identifies new Seed subspecies.",
     "power_consumption": 480.0,
     "dlc": [
@@ -287,28 +287,28 @@
     "id": "bottle_drainer",
     "gameId": "BottleEmptierConduitLiquid",
     "name": "Bottle Drainer",
-    "image": "BottleDrainer.png",
+    "image": "BottleDrainer.webp",
     "description": "Drains bottled Liquids into Liquid Pipes."
   },
   {
     "id": "bottle_emptier",
     "gameId": "BottleEmptier",
     "name": "Bottle Emptier",
-    "image": "BottleEmptier.png",
+    "image": "BottleEmptier.webp",
     "description": "Empties bottled Liquids back into the world."
   },
   {
     "id": "bottle_filler",
     "gameId": "LiquidBottler",
     "name": "Bottle Filler",
-    "image": "BottleFiller.png",
+    "image": "BottleFiller.webp",
     "description": "Automatically stores piped Liquids into bottles for manual transport."
   },
   {
     "id": "breathing_station",
     "gameId": "UnderwaterBreathingStation",
     "name": "Breathing Station",
-    "image": "BreathingStation.png",
+    "image": "BreathingStation.webp",
     "description": "Provides breathable Oxygen to Duplicants in suffocating environments via a connected Gas Pipe input.",
     "power_consumption": 60.0,
     "dlc": [
@@ -319,14 +319,14 @@
     "id": "buffer_gate",
     "gameId": "LogicGateBUFFER",
     "name": "BUFFER Gate",
-    "image": "BUFFERGate.png",
+    "image": "BUFFERGate.webp",
     "description": "Outputs a Green Signal if the Input is receiving a Green Signal.\n\nContinues sending a Green Signal for an amount of buffer time after the Input receives a Red Signal."
   },
   {
     "id": "bunker_door",
     "gameId": "BunkerDoor",
     "name": "Bunker Door",
-    "image": "BunkerDoor.png",
+    "image": "BunkerDoor.webp",
     "description": "Blocks Liquid and Gas flow, maintaining pressure between areas.\n\nCan withstand extremely high pressures and impacts.",
     "power_consumption": 120.0
   },
@@ -334,35 +334,35 @@
     "id": "bunker_tile",
     "gameId": "BunkerTile",
     "name": "Bunker Tile",
-    "image": "BunkerTile.png",
+    "image": "BunkerTile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nCan withstand extreme pressures and impacts."
   },
   {
     "id": "canister_drainer",
     "gameId": "BottleEmptierConduitGas",
     "name": "Canister Drainer",
-    "image": "CanisterDrainer.png",
+    "image": "CanisterDrainer.webp",
     "description": "Drains Gas canisters into Gas Pipes."
   },
   {
     "id": "canister_emptier",
     "gameId": "BottleEmptierGas",
     "name": "Canister Emptier",
-    "image": "CanisterEmptier.png",
+    "image": "CanisterEmptier.webp",
     "description": "Empties Gas canisters back into the world."
   },
   {
     "id": "canister_filler",
     "gameId": "GasBottler",
     "name": "Canister Filler",
-    "image": "CanisterFiller.png",
+    "image": "CanisterFiller.webp",
     "description": "Automatically stores piped Gases into canisters for manual transport."
   },
   {
     "id": "carbon_dioxide_engine",
     "gameId": "CO2Engine",
     "name": "Carbon Dioxide Engine",
-    "image": "CarbonDioxideEngine.png",
+    "image": "CarbonDioxideEngine.webp",
     "description": "Uses pressurized Carbon Dioxide to propel rockets for short range space exploration.\n\nCarbon Dioxide Engines are relatively fast engine for their size but with limited height restrictions.\n\nEngine must be built via Rocket Platform. \n\nOnce the engine has been built, more rocket modules can be added.",
     "dlc": [
       "EXPANSION1_ID"
@@ -372,7 +372,7 @@
     "id": "carbon_skimmer",
     "gameId": "CO2Scrubber",
     "name": "Carbon Skimmer",
-    "image": "CarbonSkimmer.png",
+    "image": "CarbonSkimmer.webp",
     "description": "Uses Water to filter Carbon Dioxide from the air.",
     "power_consumption": 120.0
   },
@@ -380,14 +380,14 @@
     "id": "carpeted_tile",
     "gameId": "CarpetTile",
     "name": "Carpeted Tile",
-    "image": "CarpetedTile.png",
+    "image": "CarpetedTile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nIncreases Decor, contributing to Morale."
   },
   {
     "id": "ceiling_light",
     "gameId": "CeilingLight",
     "name": "Ceiling Light",
-    "image": "CeilingLight.png",
+    "image": "CeilingLight.webp",
     "description": "Provides Light when Powered.\n\nIncreases Duplicant workspeed within light radius.",
     "power_consumption": 10.0
   },
@@ -395,14 +395,14 @@
     "id": "ceiling_trim",
     "gameId": "CrownMoulding",
     "name": "Ceiling Trim",
-    "image": "CeilingTrim.png",
+    "image": "CeilingTrim.webp",
     "description": "Used to decorate the ceilings of rooms.\n\nIncreases Decor, contributing to Morale."
   },
   {
     "id": "clothing_refashionator",
     "gameId": "ClothingAlterationStation",
     "name": "Clothing Refashionator",
-    "image": "ClothingRefashionator.png",
+    "image": "ClothingRefashionator.webp",
     "description": "Upgrades Snazzy Suits into Primo Garb.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 240.0
   },
@@ -410,7 +410,7 @@
     "id": "coal_generator",
     "gameId": "Generator",
     "name": "Coal Generator",
-    "image": "CoalGenerator.png",
+    "image": "CoalGenerator.webp",
     "description": "Converts Coal into electrical Power.\n\nProduces Carbon Dioxide.",
     "power_generation": 600.0
   },
@@ -418,21 +418,21 @@
     "id": "comfy_bed",
     "gameId": "LuxuryBed",
     "name": "Comfy Bed",
-    "image": "ComfyBed.png",
+    "image": "ComfyBed.webp",
     "description": "Provides a sleeping area for one Duplicant and restores additional stamina.\n\nDuplicants will automatically sleep in their assigned beds at night."
   },
   {
     "id": "communal_table",
     "gameId": "MultiMinionDiningTable",
     "name": "Communal Table",
-    "image": "CommunalTable.png",
+    "image": "CommunalTable.webp",
     "description": "Gives three Duplicants a place to eat.\n\nSharing a meal with one or more companions provides a Morale boost."
   },
   {
     "id": "compact_discharger",
     "gameId": "SmallElectrobankDischarger",
     "name": "Compact Discharger",
-    "image": "Compact_Discharger.png",
+    "image": "Compact_Discharger.webp",
     "description": "Converts stored energy from Power Banks into power for connected buildings.",
     "power_generation": 60.0,
     "dlc": [
@@ -443,49 +443,49 @@
     "id": "compost",
     "gameId": "Compost",
     "name": "Compost",
-    "image": "Compost.png",
+    "image": "Compost.webp",
     "description": "Reduces Polluted Dirt, rotting Foods, and discarded organics down into Dirt."
   },
   {
     "id": "conduction_panel",
     "gameId": "ContactConductivePipeBridge",
     "name": "Conduction Panel",
-    "image": "ConductionPanel.png",
+    "image": "ConductionPanel.webp",
     "description": "Carries Liquid, allowing extreme Temperature exchange with overlapping buildings.\n\nCan function in a vacuum.\n\nCan be run through wall and floor tiles."
   },
   {
     "id": "conductive_wire",
     "gameId": "WireRefined",
     "name": "Conductive Wire",
-    "image": "ConductiveWire.png",
+    "image": "ConductiveWire.webp",
     "description": "Connects buildings to Power sources.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "conductive_wire_bridge",
     "gameId": "WireRefinedBridge",
     "name": "Conductive Wire Bridge",
-    "image": "ConductiveWireBridge.png",
+    "image": "ConductiveWireBridge.webp",
     "description": "Carries more Wattage than a regular Wire Bridge without overloading.\n\nRuns one wire section over another without joining them.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "conveyor_bridge",
     "gameId": "SolidConduitBridge",
     "name": "Conveyor Bridge",
-    "image": "ConveyorBridge.png",
+    "image": "ConveyorBridge.webp",
     "description": "Runs one Conveyor Rail section over another without joining them.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "conveyor_chute",
     "gameId": "SolidVent",
     "name": "Conveyor Chute",
-    "image": "ConveyorChute.png",
+    "image": "ConveyorChute.webp",
     "description": "Unloads Solid Materials from a Conveyor Rail onto the floor."
   },
   {
     "id": "conveyor_loader",
     "gameId": "SolidConduitInbox",
     "name": "Conveyor Loader",
-    "image": "ConveyorLoader.png",
+    "image": "ConveyorLoader.webp",
     "description": "Loads Solid Materials onto Conveyor Rail for transport.\n\nOnly loads the resources of my choosing.",
     "power_consumption": 120.0
   },
@@ -493,7 +493,7 @@
     "id": "conveyor_loader_fitting",
     "gameId": "RocketInteriorSolidOutput",
     "name": "Conveyor Loader Fitting",
-    "image": "ConveyorLoaderFitting.png",
+    "image": "ConveyorLoaderFitting.webp",
     "description": "Allows Solid Materials to be moved out of rocket storage via Conveyor Rails.\n\nDraws solid material from the first Rocket Module with the requested material.\n\nMust be built within the interior of a Rocket Module.",
     "power_consumption": 60.0,
     "dlc": [
@@ -504,7 +504,7 @@
     "id": "conveyor_meter",
     "gameId": "SolidLimitValve",
     "name": "Conveyor Meter",
-    "image": "ConveyorMeter.png",
+    "image": "ConveyorMeter.webp",
     "description": "Connects to an Automation grid to automatically turn material transfer off when the specified amount has passed through it.",
     "power_consumption": 10.0
   },
@@ -512,42 +512,42 @@
     "id": "conveyor_rail",
     "gameId": "SolidConduit",
     "name": "Conveyor Rail",
-    "image": "ConveyorRail.png",
+    "image": "ConveyorRail.webp",
     "description": "Transports Solid Materials on a track between Conveyor Loader and Conveyor Receptacle.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "conveyor_rail_element_sensor",
     "gameId": "SolidConduitElementSensor",
     "name": "Conveyor Rail Element Sensor",
-    "image": "ConveyorRailElementSensor.png",
+    "image": "ConveyorRailElementSensor.webp",
     "description": "Sends a Green Signal when the selected item is detected on a rail."
   },
   {
     "id": "conveyor_rail_germ_sensor",
     "gameId": "SolidConduitDiseaseSensor",
     "name": "Conveyor Rail Germ Sensor",
-    "image": "ConveyorRailGermSensor.png",
+    "image": "ConveyorRailGermSensor.webp",
     "description": "Sends a Green Signal or a Red Signal based on the internal Germ count of the object on the rail."
   },
   {
     "id": "conveyor_rail_thermo_sensor",
     "gameId": "SolidConduitTemperatureSensor",
     "name": "Conveyor Rail Thermo Sensor",
-    "image": "ConveyorRailThermoSensor.png",
+    "image": "ConveyorRailThermoSensor.webp",
     "description": "Sends a Green Signal or a Red Signal when rail contents enter the chosen Temperature range."
   },
   {
     "id": "conveyor_receptacle",
     "gameId": "SolidConduitOutbox",
     "name": "Conveyor Receptacle",
-    "image": "ConveyorReceptacle.png",
+    "image": "ConveyorReceptacle.webp",
     "description": "Unloads Solid Materials from a Conveyor Rail into storage."
   },
   {
     "id": "conveyor_receptacle_fitting",
     "gameId": "RocketInteriorSolidInput",
     "name": "Conveyor Receptacle Fitting",
-    "image": "ConveyorReceptacleFitting.png",
+    "image": "ConveyorReceptacleFitting.webp",
     "description": "Allows Solid Materials to be moved into rocket storage via Conveyor Rails.\n\nSends solid material to the first Rocket Module with available space.\n\nMust be built within the interior of a Rocket Module.",
     "dlc": [
       "EXPANSION1_ID"
@@ -557,7 +557,7 @@
     "id": "conveyor_shutoff",
     "gameId": "SolidLogicValve",
     "name": "Conveyor Shutoff",
-    "image": "ConveyorShutoff.png",
+    "image": "ConveyorShutoff.webp",
     "description": "Connects to an Automation grid to automatically turn Solid Material transport on or off.",
     "power_consumption": 10.0
   },
@@ -565,28 +565,28 @@
     "id": "cooking_tools",
     "gameId": "KitchenTools",
     "name": "Cooking Tools",
-    "image": "CookingTools.png",
+    "image": "CookingTools.webp",
     "description": "Increases the speed at which nearby cooking stations complete orders.\n\nThis building does not require Duplicant operation."
   },
   {
     "id": "corner_trim",
     "gameId": "CornerMoulding",
     "name": "Corner Trim",
-    "image": "CornerTrim.png",
+    "image": "CornerTrim.webp",
     "description": "Used to decorate the ceiling corners of rooms.\n\nIncreases Decor, contributing to Morale."
   },
   {
     "id": "cot",
     "gameId": "Bed",
     "name": "Cot",
-    "image": "Cot.png",
+    "image": "Cot.webp",
     "description": "Gives one Duplicant a place to sleep.\n\nDuplicants will automatically return to their cots to sleep at night."
   },
   {
     "id": "crafting_station",
     "gameId": "CraftingTable",
     "name": "Crafting Station",
-    "image": "CraftingStation.png",
+    "image": "CraftingStation.webp",
     "description": "Produces items and equipment for Duplicant use.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 60.0
   },
@@ -594,63 +594,63 @@
     "id": "critter_condo",
     "gameId": "CritterCondo",
     "name": "Critter Condo",
-    "image": "CritterCondo.png",
+    "image": "CritterCondo.webp",
     "description": "Provides a comfortable lounge area that boosts domesticated Critters' happiness."
   },
   {
     "id": "critter_drop_off",
     "gameId": "CritterDropOff",
     "name": "Critter Drop-Off",
-    "image": "CritterDropOff.png",
+    "image": "CritterDropOff.webp",
     "description": "Releases trapped Critters back into the world.\n\nMonitoring and drop-off are limited to the specified species."
   },
   {
     "id": "critter_feeder",
     "gameId": "CreatureFeeder",
     "name": "Critter Feeder",
-    "image": "CritterFeeder.png",
+    "image": "CritterFeeder.webp",
     "description": "Automatically dispenses food for hungry Critters."
   },
   {
     "id": "critter_fountain",
     "gameId": "MilkFeeder",
     "name": "Critter Fountain",
-    "image": "CritterFountain.png",
+    "image": "CritterFountain.webp",
     "description": "Dispenses Brackene or Squid Ink to a wide variety of Critters.\n\nAccessing the fountain significantly improves Critters' moods."
   },
   {
     "id": "critter_pick_up",
     "gameId": "CritterPickUp",
     "name": "Critter Pick-Up",
-    "image": "CritterPickUp.png",
+    "image": "CritterPickUp.webp",
     "description": "Ensures the prompt relocation of Critters that exceed the maximum amount set.\n\nMonitoring and pick-up are limited to the specified species."
   },
   {
     "id": "critter_sensor",
     "gameId": "LogicCritterCountSensor",
     "name": "Critter Sensor",
-    "image": "CritterSensor.png",
+    "image": "CritterSensor.webp",
     "description": "Sends a Green Signal or a Red Signal based on the number of eggs and critters in a room."
   },
   {
     "id": "critter_trap",
     "gameId": "CreatureGroundTrap",
     "name": "Critter Trap",
-    "image": "CritterTrap.png",
+    "image": "CritterTrap.webp",
     "description": "Captures a living Critter for transport.\n\nOnly Duplicants with the Critter Ranching I skill can arm this trap. It's reusable!"
   },
   {
     "id": "cycle_sensor",
     "gameId": "LogicTimeOfDaySensor",
     "name": "Cycle Sensor",
-    "image": "CycleSensor.png",
+    "image": "CycleSensor.webp",
     "description": "Sets an automatic Green Signal and Red Signal schedule within one day-night cycle."
   },
   {
     "id": "data_miner",
     "gameId": "DataMiner",
     "name": "Data Miner",
-    "image": "Data_Miner.png",
+    "image": "Data_Miner.webp",
     "description": "Mass-produces Data Banks that can be processed into Data Analysis Research points.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 1000.0,
     "dlc": [
@@ -661,7 +661,7 @@
     "id": "decontamination_shower",
     "gameId": "DecontaminationShower",
     "name": "Decontamination Shower",
-    "image": "DecontaminationShower.png",
+    "image": "DecontaminationShower.webp",
     "description": "Uses Water to remove Germs and Radiation.\n\nDecontaminates both Duplicants and their Clothing.",
     "dlc": [
       "EXPANSION1_ID"
@@ -671,7 +671,7 @@
     "id": "deep_fryer",
     "gameId": "Deepfryer",
     "name": "Deep Fryer",
-    "image": "DeepFryer.png",
+    "image": "DeepFryer.webp",
     "description": "Uses Tallow to cook a wide variety of improved Foods.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 480.0,
     "dlc": [
@@ -682,14 +682,14 @@
     "id": "dehydrator",
     "gameId": "FoodDehydrator",
     "name": "Dehydrator",
-    "image": "Dehydrator.png",
+    "image": "Dehydrator.webp",
     "description": "Uses low, even heat to eliminate moisture from eligible Foods and render them shelf-stable.\n\nDehydrated meals must be processed at the Rehydrator before they can be eaten."
   },
   {
     "id": "deodorizer",
     "gameId": "AirFilter",
     "name": "Deodorizer",
-    "image": "Deodorizer.png",
+    "image": "Deodorizer.webp",
     "description": "Uses Sand to filter Polluted Oxygen from the air, reducing Disease spread.",
     "power_consumption": 5.0
   },
@@ -697,7 +697,7 @@
     "id": "desalinator",
     "gameId": "Desalinator",
     "name": "Desalinator",
-    "image": "Desalinator.png",
+    "image": "Desalinator.webp",
     "description": "Removes Salt from Brine or Salt Water, producing Water.",
     "power_consumption": 480.0
   },
@@ -705,7 +705,7 @@
     "id": "dev_generator",
     "gameId": "DevGenerator",
     "name": "Dev Generator",
-    "image": "DevGenerator.png",
+    "image": "DevGenerator.webp",
     "description": "Generates testing power for late nights.",
     "power_generation": 100000.0
   },
@@ -713,49 +713,49 @@
     "id": "dev_heater",
     "gameId": "DevHeater",
     "name": "Dev Heater",
-    "image": "DevHeater.png",
+    "image": "DevHeater.webp",
     "description": "Generates on-demand heat for testing toastiness."
   },
   {
     "id": "dev_life_support",
     "gameId": "DevLifeSupport",
     "name": "Dev Life Support",
-    "image": "DevLifeSupport.png",
+    "image": "DevLifeSupport.webp",
     "description": "Generates warm, oxygen-rich air."
   },
   {
     "id": "dev_light_source",
     "gameId": "DevLightGenerator",
     "name": "Dev Light Source",
-    "image": "DevLightSource.png",
+    "image": "DevLightSource.webp",
     "description": "Generates dimmable light on demand."
   },
   {
     "id": "dev_pump_gas",
     "gameId": "DevPumpGas",
     "name": "Dev Pump Gas",
-    "image": "DevPumpGas.png",
+    "image": "DevPumpGas.webp",
     "description": "Draws in Gas and runs it through Pipes.\n\nMust be immersed in Gas."
   },
   {
     "id": "dev_pump_liquid",
     "gameId": "DevPumpLiquid",
     "name": "Dev Pump Liquid",
-    "image": "DevPumpLiquid.png",
+    "image": "DevPumpLiquid.webp",
     "description": "Draws in Liquid and runs it through Pipes.\n\nMust be submerged in Liquid."
   },
   {
     "id": "dev_pump_solid",
     "gameId": "DevPumpSolid",
     "name": "Dev Pump Solid",
-    "image": "DevPumpSolid.png",
+    "image": "DevPumpSolid.webp",
     "description": "Generates chosen Solid Materials and runs it through Conveyor Rail"
   },
   {
     "id": "dev_radbolt_generator",
     "gameId": "DevHEPSpawner",
     "name": "Dev Radbolt Generator",
-    "image": "DevRadboltGenerator.png",
+    "image": "DevRadboltGenerator.webp",
     "description": "Generates Radbolts.",
     "dlc": [
       "EXPANSION1_ID"
@@ -765,14 +765,14 @@
     "id": "dev_radiation_emitter",
     "gameId": "DevRadiationGenerator",
     "name": "Dev Radiation Emitter",
-    "image": "DevRadiationEmitter.png",
+    "image": "DevRadiationEmitter.webp",
     "description": "Generates on-demand radiation to keep things clear. Nu-clear."
   },
   {
     "id": "diamond_press",
     "gameId": "DiamondPress",
     "name": "Diamond Press",
-    "image": "DiamondPress.png",
+    "image": "DiamondPress.webp",
     "description": "Crushes Refined Carbon into Diamond, and Coquina into Pearl.\n\nDuplicants will not fabricate items unless recipes are queued and ingredients have been discovered.",
     "power_consumption": 240.0,
     "dlc": [
@@ -783,7 +783,7 @@
     "id": "disease_clinic",
     "gameId": "AdvancedDoctorStation",
     "name": "Disease Clinic",
-    "image": "DiseaseClinic.png",
+    "image": "DiseaseClinic.webp",
     "description": "Allows Duplicants to administer powerful treatments to sick Duplicants.\n\nDuplicants must possess the Advanced Medical Care Skill to treat peers.",
     "power_consumption": 480.0
   },
@@ -791,21 +791,21 @@
     "id": "display_shelf",
     "gameId": "Shelf",
     "name": "Display Shelf",
-    "image": "DisplayShelf.png",
+    "image": "DisplayShelf.webp",
     "description": "Displays cherished items and increases Decor, contributing to Morale.\n\nMust be installed on a back wall."
   },
   {
     "id": "drywall",
     "gameId": "ExteriorWall",
     "name": "Drywall",
-    "image": "Drywall.png",
+    "image": "Drywall.webp",
     "description": "Prevents Gas and Liquid loss in space.\n\nBuilds an insulating backwall behind buildings."
   },
   {
     "id": "duplicant_checkpoint",
     "gameId": "Checkpoint",
     "name": "Duplicant Checkpoint",
-    "image": "DuplicantCheckpoint.png",
+    "image": "DuplicantCheckpoint.webp",
     "description": "Allows Duplicants to pass when receiving a Green Signal.\n\nPrevents Duplicants from passing when receiving a Red Signal.",
     "power_consumption": 10.0
   },
@@ -813,21 +813,21 @@
     "id": "duplicant_motion_sensor",
     "gameId": "LogicDuplicantSensor",
     "name": "Duplicant Motion Sensor",
-    "image": "DuplicantMotionSensor.png",
+    "image": "DuplicantMotionSensor.webp",
     "description": "Sends a Green Signal or a Red Signal based on whether a Duplicant is in the sensor's range."
   },
   {
     "id": "egg_cracker",
     "gameId": "EggCracker",
     "name": "Egg Cracker",
-    "image": "EggCracker.png",
+    "image": "EggCracker.webp",
     "description": "Converts viable Critter eggs into cooking ingredients.\n\nCracked Eggs cannot hatch.\n\nDuplicants will not crack eggs unless tasks are queued."
   },
   {
     "id": "electric_grill",
     "gameId": "CookingStation",
     "name": "Electric Grill",
-    "image": "ElectricGrill.png",
+    "image": "ElectricGrill.webp",
     "description": "Cooks a wide variety of improved Foods.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 60.0
   },
@@ -835,7 +835,7 @@
     "id": "electrolyzer",
     "gameId": "Electrolyzer",
     "name": "Electrolyzer",
-    "image": "Electrolyzer.png",
+    "image": "Electrolyzer.webp",
     "description": "Converts Water into Oxygen and Hydrogen Gas.\n\nBecomes idle when the area reaches maximum pressure capacity.",
     "power_consumption": 120.0
   },
@@ -843,7 +843,7 @@
     "id": "emulsifier",
     "gameId": "ChemicalRefinery",
     "name": "Emulsifier",
-    "image": "Emulsifier.png",
+    "image": "Emulsifier.webp",
     "description": "Combines Liquids and other inputs into fluid compounds.\n\nDuplicants will not fabricate emulsions unless recipes are queued.",
     "power_consumption": 480.0
   },
@@ -851,7 +851,7 @@
     "id": "enclosed_telescope",
     "gameId": "ClusterTelescopeEnclosed",
     "name": "Enclosed Telescope",
-    "image": "EnclosedTelescope.png",
+    "image": "EnclosedTelescope.webp",
     "description": "Reveals visitable Planetoids in space and produces Data Banks... in comfort!\n\nAssigned Duplicants must possess the Astronomy skill.\n\nExcellent sunburn protection (100%), partial Radiation protection (50%) .\n\nBuilding must be exposed to space to function.",
     "power_consumption": 120.0,
     "dlc": [
@@ -862,7 +862,7 @@
     "id": "espresso_machine",
     "gameId": "EspressoMachine",
     "name": "Espresso Machine",
-    "image": "EspressoMachine.png",
+    "image": "EspressoMachine.webp",
     "description": "Provides refreshment for Duplicants on their breaks.\n\nIncreases Duplicant Morale.",
     "power_consumption": 480.0
   },
@@ -870,7 +870,7 @@
     "id": "ethanol_distiller",
     "gameId": "EthanolDistillery",
     "name": "Ethanol Distiller",
-    "image": "EthanolDistiller.png",
+    "image": "EthanolDistiller.webp",
     "description": "Refines Wood into Ethanol.",
     "power_consumption": 240.0
   },
@@ -878,7 +878,7 @@
     "id": "exosuit_forge",
     "gameId": "SuitFabricator",
     "name": "Exosuit Forge",
-    "image": "ExosuitForge.png",
+    "image": "ExosuitForge.webp",
     "description": "Forges protective Exosuits for Duplicants to wear.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 480.0
   },
@@ -886,21 +886,21 @@
     "id": "farm_station",
     "gameId": "FarmStation",
     "name": "Farm Station",
-    "image": "FarmStation.png",
+    "image": "FarmStation.webp",
     "description": "Produces Micronutrient Fertilizer to increase Plant growth rates.\n\nAssigned Duplicants must possess the Crop Tending trait.\n\nThis building is a necessary component of the Greenhouse room."
   },
   {
     "id": "farm_tile",
     "gameId": "FarmTile",
     "name": "Farm Tile",
-    "image": "FarmTile.png",
+    "image": "FarmTile.webp",
     "description": "Grows one Plant from a Seed.\n\nCan be used as floor tile and rotated before construction."
   },
   {
     "id": "fertilizer_synthesizer",
     "gameId": "FertilizerMaker",
     "name": "Fertilizer Synthesizer",
-    "image": "FertilizerSynthesizer.png",
+    "image": "FertilizerSynthesizer.webp",
     "description": "Uses Polluted Water and Phosphorite to produce Fertilizer.",
     "power_consumption": 120.0
   },
@@ -908,63 +908,63 @@
     "id": "filter_gate",
     "gameId": "LogicGateFILTER",
     "name": "FILTER Gate",
-    "image": "FILTERGate.png",
+    "image": "FILTERGate.webp",
     "description": "Only lets a Green Signal through if the Input has received a Green Signal for longer than the selected filter time.\n\nWill continue outputting a Red Signal if the Green Signal did not last long enough."
   },
   {
     "id": "fire_pole",
     "gameId": "FirePole",
     "name": "Fire Pole",
-    "image": "FirePole.png",
+    "image": "FirePole.webp",
     "description": "Allows rapid Duplicant descent.\n\nSignificantly slows upward climbing."
   },
   {
     "id": "fish_feeder",
     "gameId": "FishFeeder",
     "name": "Fish Feeder",
-    "image": "FishFeeder.png",
+    "image": "FishFeeder.webp",
     "description": "Automatically dispenses stored Critter food into the area below.\n\nDispenses continuously as food is consumed."
   },
   {
     "id": "fish_pick_up",
     "gameId": "FishPickUp",
     "name": "Fish Pick-Up",
-    "image": "FishPickUp.png",
+    "image": "FishPickUp.webp",
     "description": "Ensures the prompt capture of aquatic Critters that exceed the maximum amount set.\n\nMonitoring and pick-up are limited to the specified species.\n\nMust be built above a Liquid pool."
   },
   {
     "id": "fish_release",
     "gameId": "FishDeliveryPoint",
     "name": "Fish Release",
-    "image": "FishRelease.png",
+    "image": "FishRelease.webp",
     "description": "Releases trapped aquatic critters back into the world.\n\nCan be used multiple times."
   },
   {
     "id": "fish_trap",
     "gameId": "WaterTrap",
     "name": "Fish Trap",
-    "image": "FishTrap.png",
+    "image": "FishTrap.webp",
     "description": "Attracts and traps aquatic Critters.\n\nOnly Duplicants with the Critter Ranching I skill can arm this trap. It's reusable!"
   },
   {
     "id": "flower_pot",
     "gameId": "FlowerVase",
     "name": "Flower Pot",
-    "image": "FlowerPot.png",
+    "image": "FlowerPot.webp",
     "description": "Houses a single Plant when sown with a Seed.\n\nIncreases Decor when in use, contributing to Morale."
   },
   {
     "id": "forge_tools",
     "gameId": "ForgeTools",
     "name": "Forge Tools",
-    "image": "ForgeTools.png",
+    "image": "ForgeTools.webp",
     "description": "Increases the fabrication speed for compatible buildings placed nearby.\n\nThis building does not require Duplicant operation."
   },
   {
     "id": "fossil_block",
     "gameId": "FossilSculpture",
     "name": "Fossil Block",
-    "image": "FossilBlock.png",
+    "image": "FossilBlock.webp",
     "description": "Majorly increases Decor, contributing to Morale.\n\nMust be sculpted by a Duplicant.",
     "dlc": [
       "DLC4_ID"
@@ -974,7 +974,7 @@
     "id": "gantry",
     "gameId": "Gantry",
     "name": "Gantry",
-    "image": "Gantry.png",
+    "image": "Gantry.webp",
     "description": "Provides scaffolding across rocket modules to allow Duplicant access.",
     "power_consumption": 1200.0
   },
@@ -982,21 +982,21 @@
     "id": "gas_bridge",
     "gameId": "GasConduitBridge",
     "name": "Gas Bridge",
-    "image": "GasBridge.png",
+    "image": "GasBridge.webp",
     "description": "Runs one Gas Pipe section over another without joining them.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "gas_element_sensor",
     "gameId": "LogicElementSensorGas",
     "name": "Gas Element Sensor",
-    "image": "GasElementSensor.png",
+    "image": "GasElementSensor.webp",
     "description": "Sends a Green Signal when the selected Gas is detected on this sensor's tile.\n\nSends a Red Signal when the selected Gas is not present."
   },
   {
     "id": "gas_filter",
     "gameId": "GasFilter",
     "name": "Gas Filter",
-    "image": "GasFilter.png",
+    "image": "GasFilter.webp",
     "description": "Sieves one Gas from the air, sending it into a dedicated Pipe.",
     "power_consumption": 120.0
   },
@@ -1004,7 +1004,7 @@
     "id": "gas_intake_fitting",
     "gameId": "RocketInteriorGasInput",
     "name": "Gas Intake Fitting",
-    "image": "GasIntakeFitting.png",
+    "image": "GasIntakeFitting.webp",
     "description": "Allows Gases to be pumped into rocket storage via Pipes.\n\nSends gas to the first Rocket Module with available space.\n\nMust be built within the interior of a Rocket Module.",
     "dlc": [
       "EXPANSION1_ID"
@@ -1014,7 +1014,7 @@
     "id": "gas_meter_valve",
     "gameId": "GasLimitValve",
     "name": "Gas Meter Valve",
-    "image": "GasMeterValve.png",
+    "image": "GasMeterValve.webp",
     "description": "Connects to an Automation grid to automatically turn Gas flow off when the specified amount has passed through it.",
     "power_consumption": 10.0
   },
@@ -1022,7 +1022,7 @@
     "id": "gas_output_fitting",
     "gameId": "RocketInteriorGasOutput",
     "name": "Gas Output Fitting",
-    "image": "GasOutputFitting.png",
+    "image": "GasOutputFitting.webp",
     "description": "Allows Gases to be drawn from rocket storage via Pipes.\n\nDraws gas from the first Rocket Module with the requested material.\n\nMust be built within the interior of a Rocket Module.",
     "power_consumption": 60.0,
     "dlc": [
@@ -1033,35 +1033,35 @@
     "id": "gas_pipe",
     "gameId": "GasConduit",
     "name": "Gas Pipe",
-    "image": "GasPipe.png",
+    "image": "GasPipe.webp",
     "description": "Carries Gas between Outputs and Intakes.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "gas_pipe_element_sensor",
     "gameId": "GasConduitElementSensor",
     "name": "Gas Pipe Element Sensor",
-    "image": "GasPipeElementSensor.png",
+    "image": "GasPipeElementSensor.webp",
     "description": "Sends a Green Signal when the selected Gas is detected within a pipe."
   },
   {
     "id": "gas_pipe_germ_sensor",
     "gameId": "GasConduitDiseaseSensor",
     "name": "Gas Pipe Germ Sensor",
-    "image": "GasPipeGermSensor.png",
+    "image": "GasPipeGermSensor.webp",
     "description": "Sends a Green Signal or a Red Signal based on the internal Germ count of the pipe."
   },
   {
     "id": "gas_pipe_thermo_sensor",
     "gameId": "GasConduitTemperatureSensor",
     "name": "Gas Pipe Thermo Sensor",
-    "image": "GasPipeThermoSensor.png",
+    "image": "GasPipeThermoSensor.webp",
     "description": "Sends a Green Signal or a Red Signal when pipe contents enter the chosen Temperature range."
   },
   {
     "id": "gas_pump",
     "gameId": "GasPump",
     "name": "Gas Pump",
-    "image": "GasPump.png",
+    "image": "GasPump.webp",
     "description": "Draws in Gas and runs it through Pipes.\n\nMust be immersed in Gas.",
     "power_consumption": 240.0
   },
@@ -1069,7 +1069,7 @@
     "id": "gas_range",
     "gameId": "GourmetCookingStation",
     "name": "Gas Range",
-    "image": "GasRange.png",
+    "image": "GasRange.webp",
     "description": "Cooks a wide variety of quality Foods.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 240.0
   },
@@ -1077,14 +1077,14 @@
     "id": "gas_reservoir",
     "gameId": "GasReservoir",
     "name": "Gas Reservoir",
-    "image": "GasReservoir.png",
+    "image": "GasReservoir.webp",
     "description": "Stores any Gas resources piped into it."
   },
   {
     "id": "gas_rocket_port_loader",
     "gameId": "ModularLaunchpadPortGas",
     "name": "Gas Rocket Port Loader",
-    "image": "GasRocketPortLoader.png",
+    "image": "GasRocketPortLoader.webp",
     "description": "Loads Gases to the storage of a linked rocket.\n\nAutomatically links when built to the side of a Rocket Platform or another Rocket Port.\n\nUses the gas filters set on the rocket's cargo bays.",
     "power_consumption": 240.0,
     "dlc": [
@@ -1095,7 +1095,7 @@
     "id": "gas_rocket_port_unloader",
     "gameId": "ModularLaunchpadPortGasUnloader",
     "name": "Gas Rocket Port Unloader",
-    "image": "GasRocketPortUnloader.png",
+    "image": "GasRocketPortUnloader.webp",
     "description": "Unloads Gases from the storage of a linked rocket.\n\nAutomatically links when built to the side of a Rocket Platform or another Rocket Port.\n\nUses the gas filters set on this unloader.",
     "power_consumption": 240.0,
     "dlc": [
@@ -1106,7 +1106,7 @@
     "id": "gas_shutoff",
     "gameId": "GasLogicValve",
     "name": "Gas Shutoff",
-    "image": "GasShutoff.png",
+    "image": "GasShutoff.webp",
     "description": "Connects to an Automation grid to automatically turn Gas flow on or off.",
     "power_consumption": 10.0
   },
@@ -1114,21 +1114,21 @@
     "id": "gas_valve",
     "gameId": "GasValve",
     "name": "Gas Valve",
-    "image": "GasValve.png",
+    "image": "GasValve.webp",
     "description": "Controls the Gas volume permitted through Pipes."
   },
   {
     "id": "gas_vent",
     "gameId": "GasVent",
     "name": "Gas Vent",
-    "image": "GasVent.png",
+    "image": "GasVent.webp",
     "description": "Releases Gas from Gas Pipes."
   },
   {
     "id": "geotuner",
     "gameId": "GeoTuner",
     "name": "Geotuner",
-    "image": "Geotuner.png",
+    "image": "Geotuner.webp",
     "description": "Increases the Temperature and output of an analyzed Geyser.\n\nMultiple Geotuners can be directed at a single Geyser anywhere on an asteroid.",
     "power_consumption": 120.0
   },
@@ -1136,14 +1136,14 @@
     "id": "germ_sensor",
     "gameId": "LogicDiseaseSensor",
     "name": "Germ Sensor",
-    "image": "GermSensor.png",
+    "image": "GermSensor.webp",
     "description": "Sends a Green Signal or a Red Signal based on quantity of surrounding Germs."
   },
   {
     "id": "glass_backwall",
     "gameId": "GlassExteriorWall",
     "name": "Glass Backwall",
-    "image": "GlassBackwall.png",
+    "image": "GlassBackwall.webp",
     "description": "Prevents Gas and Liquid loss in space.\n\nBuilds a transparent backwall behind buildings.\n\nProvides higher Decor than standard drywall.",
     "dlc": [
       "DLC5_ID"
@@ -1153,7 +1153,7 @@
     "id": "glass_forge",
     "gameId": "GlassForge",
     "name": "Glass Forge",
-    "image": "GlassForge.png",
+    "image": "GlassForge.webp",
     "description": "Produces Molten Glass from raw Sand.\n\nOutputs High Temperature Liquid.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 1200.0
   },
@@ -1161,7 +1161,7 @@
     "id": "glass_jelly_ceiling_light",
     "gameId": "GlassCeilingLight",
     "name": "Glass Jelly Ceiling Light",
-    "image": "GlassJellyCeilingLight.png",
+    "image": "GlassJellyCeilingLight.webp",
     "description": "Provides Light when Powered.\n\nIncreases Duplicant workspeed within light radius.",
     "power_consumption": 50.0,
     "dlc": [
@@ -1172,7 +1172,7 @@
     "id": "brackwax_gleaner",
     "gameId": "MilkFatSeparator",
     "name": "Gleaner",
-    "image": "BrackwaxGleaner.png",
+    "image": "BrackwaxGleaner.webp",
     "description": "Refines Brackene into Brine and Brackwax, and Ovolene into Caviar and Mucin.",
     "power_consumption": 480.0
   },
@@ -1180,14 +1180,14 @@
     "id": "grooming_station",
     "gameId": "RanchStation",
     "name": "Grooming Station",
-    "image": "GroomingStation.png",
+    "image": "GroomingStation.webp",
     "description": "Allows the assigned Rancher to care for and gradually tame Critters.\n\nAssigned Duplicants must possess the Critter Ranching skill."
   },
   {
     "id": "gunk_extractor",
     "gameId": "GunkEmptier",
     "name": "Gunk Extractor",
-    "image": "Gunk_Extractor.png",
+    "image": "Gunk_Extractor.webp",
     "description": "Cleanses stale Gunk build-up from Duplicants' bionic parts.",
     "dlc": [
       "DLC3_ID"
@@ -1197,7 +1197,7 @@
     "id": "hammer",
     "gameId": "LogicHammer",
     "name": "Hammer",
-    "image": "Hammer.png",
+    "image": "Hammer.webp",
     "description": "In its default orientation, the hammer strikes the building to the left when it receives a Green Signal.\n\nEach building has a unique sound when struck by the hammer.\n\nThe hammer does no damage when it strikes.",
     "power_consumption": 60.0
   },
@@ -1205,14 +1205,14 @@
     "id": "hand_sanitizer",
     "gameId": "HandSanitizer",
     "name": "Hand Sanitizer",
-    "image": "HandSanitizer.png",
+    "image": "HandSanitizer.webp",
     "description": "Removes most Germs from Duplicants.\n\nGerm-covered Duplicants use Hand Sanitizers when passing by in the selected direction."
   },
   {
     "id": "hanging_fossil_block",
     "gameId": "CeilingFossilSculpture",
     "name": "Hanging Fossil Block",
-    "image": "HangingFossilBlock.png",
+    "image": "HangingFossilBlock.webp",
     "description": "Majorly increases Decor, contributing to Morale.\n\nMust be sculpted by a Duplicant.",
     "dlc": [
       "DLC4_ID"
@@ -1222,49 +1222,49 @@
     "id": "hanging_pot",
     "gameId": "FlowerVaseHanging",
     "name": "Hanging Pot",
-    "image": "HangingPot.png",
+    "image": "HangingPot.webp",
     "description": "Houses a single Plant when sown with a Seed.\n\nIncreases Decor when in use, contributing to Morale.\n\nMust be hung from a ceiling."
   },
   {
     "id": "heavi_watt_conductive_joint_plate",
     "gameId": "WireRefinedBridgeHighWattage",
     "name": "Heavi-Watt Conductive Joint Plate",
-    "image": "HeaviWattConductiveJointPlate.png",
+    "image": "HeaviWattConductiveJointPlate.webp",
     "description": "Carries more Wattage than a regular Heavi-Watt Joint Plate without overloading.\n\nAllows Heavi-Watt Wire to be run through wall and floor tile."
   },
   {
     "id": "heavi_watt_conductive_wire",
     "gameId": "WireRefinedHighWattage",
     "name": "Heavi-Watt Conductive Wire",
-    "image": "HeaviWattConductiveWire.png",
+    "image": "HeaviWattConductiveWire.webp",
     "description": "Carries more Wattage than regular Wire without overloading.\n\nCannot be run through wall and floor tile."
   },
   {
     "id": "heavi_watt_joint_plate",
     "gameId": "WireBridgeHighWattage",
     "name": "Heavi-Watt Joint Plate",
-    "image": "HeaviWattJointPlate.png",
+    "image": "HeaviWattJointPlate.webp",
     "description": "Allows Heavi-Watt Wire to be run through wall and floor tile.\n\nFunctions as regular tile."
   },
   {
     "id": "heavi_watt_wire",
     "gameId": "HighWattageWire",
     "name": "Heavi-Watt Wire",
-    "image": "HeaviWattWire.png",
+    "image": "HeaviWattWire.webp",
     "description": "Carries more Wattage than regular Wire without overloading.\n\nCannot be run through wall and floor tile."
   },
   {
     "id": "high_pressure_gas_vent",
     "gameId": "GasVentHighPressure",
     "name": "High Pressure Gas Vent",
-    "image": "HighPressureGasVent.png",
+    "image": "HighPressureGasVent.webp",
     "description": "Releases Gas from Gas Pipes into high pressure locations."
   },
   {
     "id": "hot_tub",
     "gameId": "HotTub",
     "name": "Hot Tub",
-    "image": "HotTub.png",
+    "image": "HotTub.webp",
     "description": "Requires Pipes to and from tub and Power to run the jets.\n\nWater must be a comfortable temperature and will cool rapidly.\n\nIncreases Duplicant Morale and leaves them feeling deliciously warm.",
     "power_consumption": 240.0
   },
@@ -1272,14 +1272,14 @@
     "id": "hydro_sensor",
     "gameId": "LogicPressureSensorLiquid",
     "name": "Hydro Sensor",
-    "image": "HydroSensor.png",
+    "image": "HydroSensor.webp",
     "description": "Sends a Green Signal or a Red Signal when Liquid pressure enters the chosen range.\n\nMust be submerged in Liquid."
   },
   {
     "id": "hydrogen_engine",
     "gameId": "HydrogenEngineCluster",
     "name": "Hydrogen Engine",
-    "image": "HydrogenEngine.png",
+    "image": "HydrogenEngine.webp",
     "description": "Burns Liquid Hydrogen to propel rockets for long-range space exploration.\n\nHydrogen Engines have the same generous height restrictions as Petroleum Engines but are slightly faster.\n\nEngine must be built via Rocket Platform, and requires an oxidizer tank.\n\nOnce the engine has been built, more rocket modules can be added.",
     "power_generation": 600.0,
     "dlc": [
@@ -1290,7 +1290,7 @@
     "id": "hydrogen_generator",
     "gameId": "HydrogenGenerator",
     "name": "Hydrogen Generator",
-    "image": "HydrogenGenerator.png",
+    "image": "HydrogenGenerator.webp",
     "description": "Converts Hydrogen Gas into electrical Power.",
     "power_generation": 800.0
   },
@@ -1298,21 +1298,21 @@
     "id": "hydroponic_farm",
     "gameId": "HydroponicFarm",
     "name": "Hydroponic Farm",
-    "image": "HydroponicFarm.png",
+    "image": "HydroponicFarm.webp",
     "description": "Grows one Plant from a Seed.\n\nCan be used as floor tile and rotated before construction.\n\nSome plants must be irrigated through Liquid Piping."
   },
   {
     "id": "ice_block",
     "gameId": "IceSculpture",
     "name": "Ice Block",
-    "image": "IceBlock.png",
+    "image": "IceBlock.webp",
     "description": "Majorly increases Decor, contributing to Morale.\n\nMust be sculpted by a Duplicant."
   },
   {
     "id": "ice_liquefier",
     "gameId": "IceKettle",
     "name": "Ice Liquefier",
-    "image": "IceLiquefier.png",
+    "image": "IceLiquefier.webp",
     "description": "Consumes Wood to melt Ice into Water, which can be bottled for transport.",
     "dlc": [
       "DLC2_ID"
@@ -1322,7 +1322,7 @@
     "id": "ice_maker",
     "gameId": "IceMachine",
     "name": "Ice Maker",
-    "image": "IceMaker.png",
+    "image": "IceMaker.webp",
     "description": "Converts Water into Ice or Snow.",
     "power_consumption": 240.0
   },
@@ -1330,14 +1330,14 @@
     "id": "ice_e_fan",
     "gameId": "IceCooledFan",
     "name": "Ice-E Fan",
-    "image": "IceEFan.png",
+    "image": "IceEFan.webp",
     "description": "Uses Ice to dissipate a small amount of the Heat."
   },
   {
     "id": "incubator",
     "gameId": "EggIncubator",
     "name": "Incubator",
-    "image": "Incubator.png",
+    "image": "Incubator.webp",
     "description": "Incubates Critter eggs until ready to hatch.\n\nAssigned Duplicants must possess the Critter Ranching skill.",
     "power_consumption": 240.0
   },
@@ -1345,49 +1345,49 @@
     "id": "insulated_conductive_wire",
     "gameId": "WireRubber",
     "name": "Insulated Conductive Wire",
-    "image": "InsulatedConductiveWire.png",
+    "image": "InsulatedConductiveWire.webp",
     "description": "Carries more Wattage than a regular Conductive Wire without overloading.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "insulated_conductive_wire_bridge",
     "gameId": "WireRubberBridge",
     "name": "Insulated Conductive Wire Bridge",
-    "image": "InsulatedConductiveWireBridge.png",
+    "image": "InsulatedConductiveWireBridge.webp",
     "description": "Carries more Wattage than a regular Conductive Wire Bridge without overloading.\n\nRuns one wire section over another without joining them.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "insulated_door",
     "gameId": "InsulatedDoor",
     "name": "Insulated Door",
-    "image": "InsulatedDoor.png",
+    "image": "InsulatedDoor.webp",
     "description": "Significantly reduces Temperature exchange between climate-controlled rooms."
   },
   {
     "id": "insulated_gas_pipe",
     "gameId": "InsulatedGasConduit",
     "name": "Insulated Gas Pipe",
-    "image": "InsulatedGasPipe.png",
+    "image": "InsulatedGasPipe.webp",
     "description": "Carries Gas with minimal change in Temperature.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "insulated_liquid_pipe",
     "gameId": "InsulatedLiquidConduit",
     "name": "Insulated Liquid Pipe",
-    "image": "InsulatedLiquidPipe.png",
+    "image": "InsulatedLiquidPipe.webp",
     "description": "Carries Liquid with minimal change in Temperature.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "insulated_tile",
     "gameId": "InsulationTile",
     "name": "Insulated Tile",
-    "image": "InsulatedTile.png",
+    "image": "InsulatedTile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nReduces Heat transfer between walls, retaining ambient heat in an area."
   },
   {
     "id": "interplanetary_launcher",
     "gameId": "RailGun",
     "name": "Interplanetary Launcher",
-    "image": "InterplanetaryLauncher.png",
+    "image": "InterplanetaryLauncher.webp",
     "description": "Launches Interplanetary Payloads between Planetoids.\n\nPayloads can contain Solid, Liquid, or Gas materials.\n\nCannot transport Duplicants.",
     "power_consumption": 240.0,
     "dlc": [
@@ -1398,14 +1398,14 @@
     "id": "jet_suit_checkpoint",
     "gameId": "JetSuitMarker",
     "name": "Jet Suit Checkpoint",
-    "image": "JetSuitCheckpoint.png",
+    "image": "JetSuitCheckpoint.webp",
     "description": "Marks a threshold where Duplicants must change into or out of Jet Suits.\n\nMust be built next to a Jet Suit Dock.\n\nCan be rotated before construction."
   },
   {
     "id": "jet_suit_dock",
     "gameId": "JetSuitLocker",
     "name": "Jet Suit Dock",
-    "image": "JetSuitDock.png",
+    "image": "JetSuitDock.webp",
     "description": "Stores Jet Suits and refuels them with Oxygen and Combustible Liquid.\n\nEmpties suits of Polluted Water.\n\nBuild next to a Jet Suit Checkpoint to make Duplicants change into suits when passing by.",
     "power_consumption": 120.0
   },
@@ -1413,7 +1413,7 @@
     "id": "juicer",
     "gameId": "Juicer",
     "name": "Juicer",
-    "image": "Juicer.png",
+    "image": "Juicer.webp",
     "description": "Provides refreshment for Duplicants on their breaks.\n\nDrinking juice increases Duplicant Morale.",
     "power_consumption": 120.0
   },
@@ -1421,7 +1421,7 @@
     "id": "jukebot",
     "gameId": "Phonobox",
     "name": "Jukebot",
-    "image": "Jukebot.png",
+    "image": "Jukebot.webp",
     "description": "Plays music for Duplicants to dance to on their breaks.\n\nIncreases Duplicant Morale.",
     "power_consumption": 960.0
   },
@@ -1429,28 +1429,28 @@
     "id": "jumbo_battery",
     "gameId": "BatteryMedium",
     "name": "Jumbo Battery",
-    "image": "JumboBattery.png",
+    "image": "JumboBattery.webp",
     "description": "Stores Power from generators, then provides that power to buildings.\n\nSlightly loses charge over time."
   },
   {
     "id": "kiln",
     "gameId": "Kiln",
     "name": "Kiln",
-    "image": "Kiln.png",
+    "image": "Kiln.webp",
     "description": "Fires Clay to produce Ceramic, and Coal or Wood to produce Refined Carbon.\n\nDuplicants will not fabricate items unless recipes are queued."
   },
   {
     "id": "ladder",
     "gameId": "Ladder",
     "name": "Ladder",
-    "image": "Ladder.png",
+    "image": "Ladder.webp",
     "description": "Enables vertical mobility for Duplicants."
   },
   {
     "id": "ladder_bed",
     "gameId": "LadderBed",
     "name": "Ladder Bed",
-    "image": "LadderBed.png",
+    "image": "LadderBed.webp",
     "description": "Provides a sleeping area for one Duplicant and also functions as a ladder.\n\nDuplicants will automatically sleep in their assigned beds at night.",
     "dlc": [
       "EXPANSION1_ID"
@@ -1460,7 +1460,7 @@
     "id": "lamp",
     "gameId": "FloorLamp",
     "name": "Lamp",
-    "image": "Lamp.png",
+    "image": "Lamp.webp",
     "description": "Provides Light when Powered.\n\nIncreases Duplicant workspeed within light radius.",
     "power_consumption": 8.0
   },
@@ -1468,14 +1468,14 @@
     "id": "landscape_canvas",
     "gameId": "CanvasWide",
     "name": "Landscape Canvas",
-    "image": "LandscapeCanvas.png",
+    "image": "LandscapeCanvas.webp",
     "description": "Moderately increases Decor, contributing to Morale.\n\nMust be painted by a Duplicant."
   },
   {
     "id": "large_discharger",
     "gameId": "LargeElectrobankDischarger",
     "name": "Large Discharger",
-    "image": "Large_Discharger.png",
+    "image": "Large_Discharger.webp",
     "description": "Efficiently converts stored energy from Power Banks into power for connected buildings.",
     "power_generation": 480.0,
     "dlc": [
@@ -1486,7 +1486,7 @@
     "id": "large_power_transformer",
     "gameId": "PowerTransformer",
     "name": "Large Power Transformer",
-    "image": "LargePowerTransformer.png",
+    "image": "LargePowerTransformer.webp",
     "description": "Limits Power flowing through the Transformer to 4 kW.\n\nConnect Batteries on the large side to act as a valve and prevent Wires from drawing more than 4 kW.\n\nCan be rotated before construction.",
     "power_generation": 4000.0
   },
@@ -1494,21 +1494,21 @@
     "id": "large_sculpting_block",
     "gameId": "Sculpture",
     "name": "Large Sculpting Block",
-    "image": "LargeSculptingBlock.png",
+    "image": "LargeSculptingBlock.webp",
     "description": "Moderately increases Decor, contributing to Morale.\n\nMust be sculpted by a Duplicant."
   },
   {
     "id": "lavatory",
     "gameId": "FlushToilet",
     "name": "Lavatory",
-    "image": "Lavatory.png",
+    "image": "Lavatory.webp",
     "description": "Gives Duplicants a place to relieve themselves.\n\nSpreads very few Germs."
   },
   {
     "id": "lead_suit_checkpoint",
     "gameId": "LeadSuitMarker",
     "name": "Lead Suit Checkpoint",
-    "image": "LeadSuitCheckpoint.png",
+    "image": "LeadSuitCheckpoint.webp",
     "description": "Marks a threshold where Duplicants must change into or out of Lead Suits.\n\nMust be built next to a Lead Suit Dock\n\nCan be rotated before construction.",
     "dlc": [
       "EXPANSION1_ID"
@@ -1518,7 +1518,7 @@
     "id": "lead_suit_dock",
     "gameId": "LeadSuitLocker",
     "name": "Lead Suit Dock",
-    "image": "LeadSuitDock.png",
+    "image": "LeadSuitDock.webp",
     "description": "Stores Lead Suits and refuels them with Oxygen.\n\nEmpties suits of Polluted Water.\n\nBuild next to a Lead Suit Checkpoint to make Duplicants change into suits when passing by.",
     "power_consumption": 120.0,
     "dlc": [
@@ -1529,28 +1529,28 @@
     "id": "light_sensor",
     "gameId": "LogicLightSensor",
     "name": "Light Sensor",
-    "image": "LightSensor.png",
+    "image": "LightSensor.webp",
     "description": "Sends a Green Signal or a Red Signal when ambient Brightness enters the chosen range."
   },
   {
     "id": "liquid_bridge",
     "gameId": "LiquidConduitBridge",
     "name": "Liquid Bridge",
-    "image": "LiquidBridge.png",
+    "image": "LiquidBridge.webp",
     "description": "Runs one Liquid Pipe section over another without joining them.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "liquid_element_sensor",
     "gameId": "LogicElementSensorLiquid",
     "name": "Liquid Element Sensor",
-    "image": "LiquidElementSensor.png",
+    "image": "LiquidElementSensor.webp",
     "description": "Sends a Green Signal when the selected Liquid is detected on this sensor's tile.\n\nSends a Red Signal when the selected Liquid is not present."
   },
   {
     "id": "liquid_filter",
     "gameId": "LiquidFilter",
     "name": "Liquid Filter",
-    "image": "LiquidFilter.png",
+    "image": "LiquidFilter.webp",
     "description": "Sieves one Liquid out of a mix, sending it into a dedicated Filtered Output Pipe.\n\nCan only filter one liquid type at a time.",
     "power_consumption": 120.0
   },
@@ -1558,7 +1558,7 @@
     "id": "liquid_intake_fitting",
     "gameId": "RocketInteriorLiquidInput",
     "name": "Liquid Intake Fitting",
-    "image": "LiquidIntakeFitting.png",
+    "image": "LiquidIntakeFitting.webp",
     "description": "Allows Liquids to be pumped into rocket storage via Pipes.\n\nSends liquid to the first Rocket Module with available space.\n\nMust be built within the interior of a Rocket Module.",
     "dlc": [
       "EXPANSION1_ID"
@@ -1568,7 +1568,7 @@
     "id": "liquid_meter_valve",
     "gameId": "LiquidLimitValve",
     "name": "Liquid Meter Valve",
-    "image": "LiquidMeterValve.png",
+    "image": "LiquidMeterValve.webp",
     "description": "Connects to an Automation grid to automatically turn Liquid flow off when the specified amount has passed through it.",
     "power_consumption": 10.0
   },
@@ -1576,7 +1576,7 @@
     "id": "liquid_output_fitting",
     "gameId": "RocketInteriorLiquidOutput",
     "name": "Liquid Output Fitting",
-    "image": "LiquidOutputFitting.png",
+    "image": "LiquidOutputFitting.webp",
     "description": "Allows Liquids to be drawn from rocket storage via Pipes.\n\nDraws liquid from the first Rocket Module with the requested material.\n\nMust be built within the interior of a Rocket Module.",
     "power_consumption": 60.0,
     "dlc": [
@@ -1587,35 +1587,35 @@
     "id": "liquid_pipe",
     "gameId": "LiquidConduit",
     "name": "Liquid Pipe",
-    "image": "LiquidPipe.png",
+    "image": "LiquidPipe.webp",
     "description": "Carries Liquid between Outputs and Intakes.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "liquid_pipe_element_sensor",
     "gameId": "LiquidConduitElementSensor",
     "name": "Liquid Pipe Element Sensor",
-    "image": "LiquidPipeElementSensor.png",
+    "image": "LiquidPipeElementSensor.webp",
     "description": "Sends a Green Signal when the selected Liquid is detected within a pipe."
   },
   {
     "id": "liquid_pipe_germ_sensor",
     "gameId": "LiquidConduitDiseaseSensor",
     "name": "Liquid Pipe Germ Sensor",
-    "image": "LiquidPipeGermSensor.png",
+    "image": "LiquidPipeGermSensor.webp",
     "description": "Sends a Green Signal or a Red Signal based on the internal Germ count of the pipe."
   },
   {
     "id": "liquid_pipe_thermo_sensor",
     "gameId": "LiquidConduitTemperatureSensor",
     "name": "Liquid Pipe Thermo Sensor",
-    "image": "LiquidPipeThermoSensor.png",
+    "image": "LiquidPipeThermoSensor.webp",
     "description": "Sends a Green Signal or a Red Signal when pipe contents enter the chosen Temperature range."
   },
   {
     "id": "liquid_pump",
     "gameId": "LiquidPump",
     "name": "Liquid Pump",
-    "image": "LiquidPump.png",
+    "image": "LiquidPump.webp",
     "description": "Draws in Liquid and runs it through Pipes.\n\nMust be submerged in Liquid.",
     "power_consumption": 240.0
   },
@@ -1623,14 +1623,14 @@
     "id": "liquid_reservoir",
     "gameId": "LiquidReservoir",
     "name": "Liquid Reservoir",
-    "image": "LiquidReservoir.png",
+    "image": "LiquidReservoir.webp",
     "description": "Stores any Liquid resources piped into it."
   },
   {
     "id": "liquid_rocket_port_loader",
     "gameId": "ModularLaunchpadPortLiquid",
     "name": "Liquid Rocket Port Loader",
-    "image": "LiquidRocketPortLoader.png",
+    "image": "LiquidRocketPortLoader.webp",
     "description": "Loads Liquids to the storage of a linked rocket.\n\nAutomatically links when built to the side of a Rocket Platform or another Rocket Port.\n\nUses the liquid filters set on the rocket's cargo bays.",
     "power_consumption": 240.0,
     "dlc": [
@@ -1641,7 +1641,7 @@
     "id": "liquid_rocket_port_unloader",
     "gameId": "ModularLaunchpadPortLiquidUnloader",
     "name": "Liquid Rocket Port Unloader",
-    "image": "LiquidRocketPortUnloader.png",
+    "image": "LiquidRocketPortUnloader.webp",
     "description": "Unloads Liquids from the storage of a linked rocket.\n\nAutomatically links when built to the side of a Rocket Platform or another Rocket Port.\n\nUses the liquid filters set on this unloader.",
     "power_consumption": 240.0,
     "dlc": [
@@ -1652,7 +1652,7 @@
     "id": "liquid_shutoff",
     "gameId": "LiquidLogicValve",
     "name": "Liquid Shutoff",
-    "image": "LiquidShutoff.png",
+    "image": "LiquidShutoff.webp",
     "description": "Connects to an Automation grid to automatically turn Liquid flow on or off.",
     "power_consumption": 10.0
   },
@@ -1660,7 +1660,7 @@
     "id": "liquid_tepidizer",
     "gameId": "LiquidHeater",
     "name": "Liquid Tepidizer",
-    "image": "LiquidTepidizer.png",
+    "image": "LiquidTepidizer.webp",
     "description": "Warms large bodies of Liquid.\n\nMust be fully submerged.",
     "power_consumption": 960.0
   },
@@ -1668,21 +1668,21 @@
     "id": "liquid_valve",
     "gameId": "LiquidValve",
     "name": "Liquid Valve",
-    "image": "LiquidValve.png",
+    "image": "LiquidValve.webp",
     "description": "Controls the Liquid volume permitted through Pipes."
   },
   {
     "id": "liquid_vent",
     "gameId": "LiquidVent",
     "name": "Liquid Vent",
-    "image": "LiquidVent.png",
+    "image": "LiquidVent.webp",
     "description": "Releases Liquid from Liquid Pipes."
   },
   {
     "id": "lubrication_station",
     "gameId": "OilChanger",
     "name": "Lubrication Station",
-    "image": "Lubrication_Station.png",
+    "image": "Lubrication_Station.webp",
     "description": "Uses Gear Oil to keep Duplicants' bionic parts running smoothly.",
     "power_consumption": 120.0,
     "dlc": [
@@ -1693,14 +1693,14 @@
     "id": "manual_airlock",
     "gameId": "ManualPressureDoor",
     "name": "Manual Airlock",
-    "image": "ManualAirlock.png",
+    "image": "ManualAirlock.webp",
     "description": "Blocks Liquid and Gas flow, maintaining pressure between areas.\n\nWild Critters cannot pass through doors."
   },
   {
     "id": "manual_generator",
     "gameId": "ManualGenerator",
     "name": "Manual Generator",
-    "image": "ManualGenerator.png",
+    "image": "ManualGenerator.webp",
     "description": "Converts manual labor into electrical Power.",
     "power_generation": 400.0
   },
@@ -1708,7 +1708,7 @@
     "id": "manual_radbolt_generator",
     "gameId": "ManualHighEnergyParticleSpawner",
     "name": "Manual Radbolt Generator",
-    "image": "ManualRadboltGenerator.png",
+    "image": "ManualRadboltGenerator.webp",
     "description": "Refines radioactive ores to generate Radbolts.\n\nEmits generated Radbolts in the direction of my choosing.",
     "dlc": [
       "EXPANSION1_ID"
@@ -1718,14 +1718,14 @@
     "id": "marble_block",
     "gameId": "MarbleSculpture",
     "name": "Marble Block",
-    "image": "MarbleBlock.png",
+    "image": "MarbleBlock.webp",
     "description": "Majorly increases Decor, contributing to Morale.\n\nMust be sculpted by a Duplicant."
   },
   {
     "id": "marine_drill",
     "gameId": "UnderwaterVentDrill",
     "name": "Marine Drill",
-    "image": "MarineDrill.png",
+    "image": "MarineDrill.webp",
     "description": "Removes mineral build-up from underwater vents to restore the flow of Gases.\n\nMust be built on top of a vent or fissure.",
     "power_consumption": 960.0,
     "dlc": [
@@ -1736,7 +1736,7 @@
     "id": "massage_table",
     "gameId": "MassageTable",
     "name": "Massage Table",
-    "image": "MassageTable.png",
+    "image": "MassageTable.webp",
     "description": "Rapidly reduces Stress for the Duplicant user.\n\nDuplicants will automatically seek a massage table when Stress exceeds breaktime range.",
     "power_consumption": 240.0
   },
@@ -1744,7 +1744,7 @@
     "id": "materials_study_terminal",
     "gameId": "NuclearResearchCenter",
     "name": "Materials Study Terminal",
-    "image": "MaterialsStudyTerminal.png",
+    "image": "MaterialsStudyTerminal.webp",
     "description": "Conducts Materials Science Research to unlock new technologies.\n\nConsumes Radbolts.\n\nAssigned Duplicants must possess the Applied Sciences Research skill.",
     "power_consumption": 120.0,
     "dlc": [
@@ -1755,7 +1755,7 @@
     "id": "mechanical_surfboard",
     "gameId": "MechanicalSurfboard",
     "name": "Mechanical Surfboard",
-    "image": "MechanicalSurfboard.png",
+    "image": "MechanicalSurfboard.webp",
     "description": "Increases Duplicant Morale.\n\nSome Water gets splashed on the floor during use.",
     "power_consumption": 480.0
   },
@@ -1763,7 +1763,7 @@
     "id": "mechanized_airlock",
     "gameId": "PressureDoor",
     "name": "Mechanized Airlock",
-    "image": "MechanizedAirlock.png",
+    "image": "MechanizedAirlock.webp",
     "description": "Blocks Liquid and Gas flow, maintaining pressure between areas.\n\nFunctions as a Manual Airlock when no Power is available.\n\nWild Critters cannot pass through doors.",
     "power_consumption": 120.0
   },
@@ -1771,14 +1771,14 @@
     "id": "memory_toggle",
     "gameId": "LogicMemory",
     "name": "Memory Toggle",
-    "image": "MemoryToggle.png",
+    "image": "MemoryToggle.webp",
     "description": "Contains an internal Memory, and will output whatever signal is stored in that Memory.\n\nSignals sent to the Inputs only affect the Memory, and do not pass through to the Output. \n\nSending a Green Signal to the Set Port (S) will set the memory to Green. \n\nSending a Green Signal to the Reset Port (R) will reset the memory back to Red."
   },
   {
     "id": "mercury_ceiling_light",
     "gameId": "MercuryCeilingLight",
     "name": "Mercury Ceiling Light",
-    "image": "MercuryCeilingLight.png",
+    "image": "MercuryCeilingLight.webp",
     "description": "Uses Mercury and Power to produce Light.\n\nLight reduces Duplicant stress and is required to grow certain plants.",
     "power_consumption": 60.0,
     "dlc": [
@@ -1789,28 +1789,28 @@
     "id": "mesh_tile",
     "gameId": "MeshTile",
     "name": "Mesh Tile",
-    "image": "MeshTile.png",
+    "image": "MeshTile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nDoes not obstruct Liquid or Gas flow."
   },
   {
     "id": "mess_table",
     "gameId": "DiningTable",
     "name": "Mess Table",
-    "image": "MessTable.png",
+    "image": "MessTable.webp",
     "description": "Gives one Duplicant a place to eat.\n\nDuplicants will automatically eat at their assigned table when hungry."
   },
   {
     "id": "metal_block",
     "gameId": "MetalSculpture",
     "name": "Metal Block",
-    "image": "MetalBlock.png",
+    "image": "MetalBlock.webp",
     "description": "Majorly increases Decor, contributing to Morale.\n\nMust be sculpted by a Duplicant."
   },
   {
     "id": "metal_refinery",
     "gameId": "MetalRefinery",
     "name": "Metal Refinery",
-    "image": "MetalRefinery.png",
+    "image": "MetalRefinery.webp",
     "description": "Produces Refined Metals from raw Metal Ore.\n\nSignificantly Heats and outputs the Liquid piped into it.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 1200.0
   },
@@ -1818,14 +1818,14 @@
     "id": "metal_tile",
     "gameId": "MetalTile",
     "name": "Metal Tile",
-    "image": "MetalTile.png",
+    "image": "MetalTile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nSignificantly increases Duplicant runspeed."
   },
   {
     "id": "meteor_blaster",
     "gameId": "MissileLauncher",
     "name": "Meteor Blaster",
-    "image": "MeteorBlaster.png",
+    "image": "MeteorBlaster.webp",
     "description": "Fires explosive projectiles at incoming space objects to defend the colony from impact-related damage.\n\nProjectiles must be crafted at a Blastshot Maker.\n\nRange: 16 tiles horizontally, 32 tiles vertically.",
     "power_consumption": 240.0
   },
@@ -1833,7 +1833,7 @@
     "id": "microbe_musher",
     "gameId": "MicrobeMusher",
     "name": "Microbe Musher",
-    "image": "MicrobeMusher.png",
+    "image": "MicrobeMusher.webp",
     "description": "Produces low quality Food using common ingredients.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 240.0
   },
@@ -1841,14 +1841,14 @@
     "id": "milking_station",
     "gameId": "MilkingStation",
     "name": "Milking Station",
-    "image": "MilkingStation.png",
+    "image": "MilkingStation.webp",
     "description": "Allows Duplicants with the Critter Ranching II skill to milk Moos for  Brackene or  Biodiesel."
   },
   {
     "id": "mini_fridge",
     "gameId": "MiniFridge",
     "name": "Mini Fridge",
-    "image": "MiniFridge.png",
+    "image": "MiniFridge.webp",
     "description": "Stores Food at an ideal Temperature to prevent spoilage.",
     "power_consumption": 60.0,
     "dlc": [
@@ -1859,7 +1859,7 @@
     "id": "mini_gas_pump",
     "gameId": "GasMiniPump",
     "name": "Mini Gas Pump",
-    "image": "MiniGasPump.png",
+    "image": "MiniGasPump.webp",
     "description": "Draws in a small amount of Gas and runs it through Pipes.\n\nMust be immersed in Gas.",
     "power_consumption": 60.0
   },
@@ -1867,7 +1867,7 @@
     "id": "mini_liquid_pump",
     "gameId": "LiquidMiniPump",
     "name": "Mini Liquid Pump",
-    "image": "MiniLiquidPump.png",
+    "image": "MiniLiquidPump.webp",
     "description": "Draws in a small amount of Liquid and runs it through Pipes.\n\nMust be submerged in Liquid.",
     "power_consumption": 60.0
   },
@@ -1875,7 +1875,7 @@
     "id": "mini_pod",
     "gameId": "ExobaseHeadquarters",
     "name": "Mini-Pod",
-    "image": "MiniPod.png",
+    "image": "MiniPod.webp",
     "description": "A portable bioprinter that produces new Duplicants or care packages containing resources.\n\nOnly one Printing Pod or Mini-Pod is permitted per Planetoid.",
     "dlc": [
       "EXPANSION1_ID"
@@ -1885,7 +1885,7 @@
     "id": "mission_control_station",
     "gameId": "MissionControlCluster",
     "name": "Mission Control Station",
-    "image": "MissionControlStation.png",
+    "image": "MissionControlStation.webp",
     "description": "Provides guidance data to rocket pilots within range, to improve rocket speed.\n\nMust be operated by a Duplicant with the Astronomy skill.\n\nRequires a clear line of sight to space in order to function.",
     "power_consumption": 960.0,
     "dlc": [
@@ -1896,7 +1896,7 @@
     "id": "molecular_forge",
     "gameId": "SupermaterialRefinery",
     "name": "Molecular Forge",
-    "image": "MolecularForge.png",
+    "image": "MolecularForge.webp",
     "description": "Processes Rare Materials into advanced industrial goods.\n\nRare materials can be retrieved from space missions.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 1600.0
   },
@@ -1904,28 +1904,28 @@
     "id": "monument_base",
     "gameId": "MonumentBottom",
     "name": "Monument Base",
-    "image": "MonumentBase.png",
+    "image": "MonumentBase.webp",
     "description": "Builds the bottom section of a Great Monument.\n\nCan be customized.\n\nA Great Monument must be built to achieve the Colonize Imperative."
   },
   {
     "id": "monument_midsection",
     "gameId": "MonumentMiddle",
     "name": "Monument Midsection",
-    "image": "MonumentMidsection.png",
+    "image": "MonumentMidsection.webp",
     "description": "Builds the middle section of a Great Monument.\n\nCan be customized.\n\nA Great Monument must be built to achieve the Colonize Imperative."
   },
   {
     "id": "monument_top",
     "gameId": "MonumentTop",
     "name": "Monument Top",
-    "image": "MonumentTop.png",
+    "image": "MonumentTop.webp",
     "description": "Builds the top section of a Great Monument.\n\nCan be customized.\n\nA Great Monument must be built to achieve the Colonize Imperative."
   },
   {
     "id": "natural_gas_generator",
     "gameId": "MethaneGenerator",
     "name": "Natural Gas Generator",
-    "image": "NaturalGasGenerator.png",
+    "image": "NaturalGasGenerator.webp",
     "description": "Converts Natural Gas into electrical Power.\n\nProduces Carbon Dioxide and Polluted Water.",
     "power_generation": 800.0
   },
@@ -1933,14 +1933,14 @@
     "id": "not_gate",
     "gameId": "LogicGateNOT",
     "name": "NOT Gate",
-    "image": "NOTGate.png",
+    "image": "NOTGate.webp",
     "description": "Outputs a Green Signal if the Input is receiving a Red Signal.\n\nOutputs a Red Signal when its Input is receiving a Green Signal."
   },
   {
     "id": "oil_refinery",
     "gameId": "OilRefinery",
     "name": "Oil Refinery",
-    "image": "OilRefinery.png",
+    "image": "OilRefinery.webp",
     "description": "Converts Crude Oil into Petroleum and Natural Gas.",
     "power_consumption": 480.0
   },
@@ -1948,7 +1948,7 @@
     "id": "oil_well",
     "gameId": "OilWellCap",
     "name": "Oil Well",
-    "image": "OilWell.png",
+    "image": "OilWell.webp",
     "description": "Extracts Crude Oil using clean Water.\n\nMust be built atop an Oil Reservoir.",
     "power_consumption": 240.0
   },
@@ -1956,14 +1956,14 @@
     "id": "or_gate",
     "gameId": "LogicGateOR",
     "name": "OR Gate",
-    "image": "ORGate.png",
+    "image": "ORGate.webp",
     "description": "Outputs a Green Signal if at least one of Input A OR Input B is receiving Green.\n\nOutputs a Red Signal when neither Input A or Input B are receiving Green."
   },
   {
     "id": "orbital_data_collection_lab",
     "gameId": "OrbitalResearchCenter",
     "name": "Orbital Data Collection Lab",
-    "image": "OrbitalDataCollectionLab.png",
+    "image": "OrbitalDataCollectionLab.webp",
     "description": "Creates Data Banks that can be consumed at a Virtual Planetarium to unlock new technologies.\n\nConsumes Plastic and Power.",
     "power_consumption": 60.0,
     "dlc": [
@@ -1974,21 +1974,21 @@
     "id": "ore_scrubber",
     "gameId": "OreScrubber",
     "name": "Ore Scrubber",
-    "image": "OreScrubber.png",
+    "image": "OreScrubber.webp",
     "description": "Kills a significant amount of Germs present on Raw Ore."
   },
   {
     "id": "outhouse",
     "gameId": "Outhouse",
     "name": "Outhouse",
-    "image": "Outhouse.png",
+    "image": "Outhouse.webp",
     "description": "Gives Duplicants a place to relieve themselves.\n\nRequires no Piping.\n\nMust be periodically emptied of Polluted Dirt."
   },
   {
     "id": "oxygen_diffuser",
     "gameId": "MineralDeoxidizer",
     "name": "Oxygen Diffuser",
-    "image": "OxygenDiffuser.png",
+    "image": "OxygenDiffuser.webp",
     "description": "Converts large amounts of Algae into Oxygen.\n\nBecomes idle when the area reaches maximum pressure capacity.",
     "power_consumption": 120.0
   },
@@ -1996,21 +1996,21 @@
     "id": "oxygen_mask_checkpoint",
     "gameId": "OxygenMaskMarker",
     "name": "Oxygen Mask Checkpoint",
-    "image": "OxygenMaskCheckpoint.png",
+    "image": "OxygenMaskCheckpoint.webp",
     "description": "Marks a threshold where Duplicants must put on or take off an Oxygen Mask.\n\nMust be built next to an Oxygen Mask Dock.\n\nCan be rotated before construction."
   },
   {
     "id": "oxygen_mask_dock",
     "gameId": "OxygenMaskLocker",
     "name": "Oxygen Mask Dock",
-    "image": "OxygenMaskDock.png",
+    "image": "OxygenMaskDock.webp",
     "description": "Stores Oxygen Masks and refuels them with Oxygen.\n\nBuild next to an Oxygen Mask Checkpoint to make Duplicants put on masks when passing by."
   },
   {
     "id": "oxylite_refinery",
     "gameId": "OxyliteRefinery",
     "name": "Oxylite Refinery",
-    "image": "OxyliteRefinery.png",
+    "image": "OxyliteRefinery.webp",
     "description": "Synthesizes Oxylite using Oxygen and a small amount of Gold.",
     "power_consumption": 1200.0
   },
@@ -2018,7 +2018,7 @@
     "id": "oxylite_sconce",
     "gameId": "Oxysconce",
     "name": "Oxylite Sconce",
-    "image": "OxyliteSconce.png",
+    "image": "OxyliteSconce.webp",
     "description": "Stores a small chunk of Oxylite which gradually releases Oxygen into the environment.",
     "dlc": [
       "DLC2_ID"
@@ -2028,14 +2028,14 @@
     "id": "park_sign",
     "gameId": "ParkSign",
     "name": "Park Sign",
-    "image": "ParkSign.png",
+    "image": "ParkSign.webp",
     "description": "Classifies an area as a Park or Nature Reserve."
   },
   {
     "id": "party_line_phone",
     "gameId": "Telephone",
     "name": "Party Line Phone",
-    "image": "PartyLinePhone.png",
+    "image": "PartyLinePhone.webp",
     "description": "Can be used by one Duplicant to chat with themselves or with other Duplicants in different locations.\n\nChatting increases Duplicant Morale.",
     "power_consumption": 120.0,
     "dlc": [
@@ -2046,7 +2046,7 @@
     "id": "payload_opener",
     "gameId": "RailGunPayloadOpener",
     "name": "Payload Opener",
-    "image": "PayloadOpener.png",
+    "image": "PayloadOpener.webp",
     "description": "Unpacks Interplanetary Payloads delivered by Duplicants.\n\nAutomatically separates Solid, Liquid, and Gas materials and distributes them to the appropriate systems.",
     "power_consumption": 120.0,
     "dlc": [
@@ -2057,7 +2057,7 @@
     "id": "peat_burner",
     "gameId": "PeatGenerator",
     "name": "Peat Burner",
-    "image": "Peat_Burner.png",
+    "image": "Peat_Burner.webp",
     "description": "Burns Peat to produce electrical Power.\n\nProduces a small amount of Carbon Dioxide and Polluted Water.",
     "power_generation": 480.0,
     "dlc": [
@@ -2068,14 +2068,14 @@
     "id": "pedestal",
     "gameId": "ItemPedestal",
     "name": "Pedestal",
-    "image": "Pedestal.png",
+    "image": "Pedestal.webp",
     "description": "Displays a single object, doubling its Decor value.\n\nObjects with negative Decor will gain some positive Decor when displayed."
   },
   {
     "id": "petroleum_engine",
     "gameId": "KeroseneEngineCluster",
     "name": "Petroleum Engine",
-    "image": "PetroleumEngine.png",
+    "image": "PetroleumEngine.webp",
     "description": "Burns Petroleum to propel rockets for mid-range space exploration.\n\nPetroleum Engines have generous height restrictions, ideal for hauling many modules.\n\nEngine must be built via Rocket Platform, and requires an oxidizer tank. \n\nOnce the engine has been built, more rocket modules can be added.",
     "power_generation": 480.0,
     "dlc": [
@@ -2086,7 +2086,7 @@
     "id": "petroleum_generator",
     "gameId": "PetroleumGenerator",
     "name": "Petroleum Generator",
-    "image": "PetroleumGenerator.png",
+    "image": "PetroleumGenerator.webp",
     "description": "Converts Petroleum, Ethanol or Biodiesel into electrical Power.\n\nProduces Carbon Dioxide and Polluted Water.",
     "power_generation": 2000.0
   },
@@ -2094,14 +2094,14 @@
     "id": "pitcher_pump",
     "gameId": "LiquidPumpingStation",
     "name": "Pitcher Pump",
-    "image": "PitcherPump.png",
+    "image": "PitcherPump.webp",
     "description": "Manually pumps Liquid into bottles for transport.\n\nDuplicants can only carry liquids that are bottled."
   },
   {
     "id": "pixel_pack",
     "gameId": "PixelPack",
     "name": "Pixel Pack",
-    "image": "PixelPack.png",
+    "image": "PixelPack.webp",
     "description": "Pixels can be designated a color when it receives a Green Signal and a different color when it receives a Red Signal.\n\nInput from an Automation Wire controls the whole strip. Input from an Automation Ribbon can control individual pixels on the strip.",
     "power_consumption": 10.0
   },
@@ -2109,35 +2109,35 @@
     "id": "plant_pulverizer",
     "gameId": "MilkPress",
     "name": "Plant Pulverizer",
-    "image": "PlantPulverizer.png",
+    "image": "PlantPulverizer.webp",
     "description": "Crushes organic materials to extract liquids such as Brackene or Phyto Oil.\n\nBrackene can be used to refill the Critter Fountain."
   },
   {
     "id": "planter_box",
     "gameId": "PlanterBox",
     "name": "Planter Box",
-    "image": "PlanterBox.png",
+    "image": "PlanterBox.webp",
     "description": "Grows one Plant from a Seed."
   },
   {
     "id": "plastic_ladder",
     "gameId": "LadderFast",
     "name": "Plastic Ladder",
-    "image": "PlasticLadder.png",
+    "image": "PlasticLadder.webp",
     "description": "Increases Duplicant climbing speed."
   },
   {
     "id": "plastic_tile",
     "gameId": "PlasticTile",
     "name": "Plastic Tile",
-    "image": "PlasticTile.png",
+    "image": "PlasticTile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nSignificantly increases Duplicant runspeed."
   },
   {
     "id": "plywood_press",
     "gameId": "FabricatedWoodMaker",
     "name": "Plywood Press",
-    "image": "Plywood_Press.png",
+    "image": "Plywood_Press.webp",
     "description": "Combines Resin and Plant Husk to create Plywood.",
     "power_consumption": 480.0
   },
@@ -2145,14 +2145,14 @@
     "id": "pneumatic_door",
     "gameId": "Door",
     "name": "Pneumatic Door",
-    "image": "PneumaticDoor.png",
+    "image": "PneumaticDoor.webp",
     "description": "Encloses areas without blocking Liquid or Gas flow.\n\nWild Critters cannot pass through doors."
   },
   {
     "id": "polymer_press",
     "gameId": "Polymerizer",
     "name": "Polymer Press",
-    "image": "PolymerPress.png",
+    "image": "PolymerPress.webp",
     "description": "Converts Plastic Monomers into raw Plastic.",
     "power_consumption": 240.0
   },
@@ -2160,14 +2160,14 @@
     "id": "portrait_canvas",
     "gameId": "CanvasTall",
     "name": "Portrait Canvas",
-    "image": "PortraitCanvas.png",
+    "image": "PortraitCanvas.webp",
     "description": "Moderately increases Decor, contributing to Morale.\n\nMust be painted by a Duplicant."
   },
   {
     "id": "power_bank_charger",
     "gameId": "ElectrobankCharger",
     "name": "Power Bank Charger",
-    "image": "Power_Bank_Charger.png",
+    "image": "Power_Bank_Charger.webp",
     "description": "Converts empty Eco Power Banks into fully charged units ready for reuse.",
     "power_consumption": 480.0,
     "dlc": [
@@ -2178,14 +2178,14 @@
     "id": "power_control_station",
     "gameId": "PowerControlStation",
     "name": "Power Control Station",
-    "image": "Power_Control_Station.png",
+    "image": "Power_Control_Station.webp",
     "description": "Produces Microchip to increase the Power output of generators.\n\nAssigned Duplicants must possess the Tune Up trait."
   },
   {
     "id": "power_outlet_fitting",
     "gameId": "RocketInteriorPowerPlug",
     "name": "Power Outlet Fitting",
-    "image": "PowerOutletFitting.png",
+    "image": "PowerOutletFitting.webp",
     "description": "Provides Power to connected buildings.\n\nPulls power from Battery Modules and Rocket Engines.\n\nMust be built within the interior of a Rocket Module.",
     "dlc": [
       "EXPANSION1_ID"
@@ -2195,14 +2195,14 @@
     "id": "power_shutoff",
     "gameId": "LogicPowerRelay",
     "name": "Power Shutoff",
-    "image": "PowerShutoff.png",
+    "image": "PowerShutoff.webp",
     "description": "Connects to an Automation grid to automatically turn Power on or off.\n\nDoes not affect circuitry preceding the switch."
   },
   {
     "id": "power_transformer",
     "gameId": "PowerTransformerSmall",
     "name": "Power Transformer",
-    "image": "PowerTransformer.png",
+    "image": "PowerTransformer.webp",
     "description": "Limits Power flowing through the Transformer to 1000 W.\n\nConnect Batteries on the large side to act as a valve and prevent Wires from drawing more than 1000 W.\n\nCan be rotated before construction.",
     "power_generation": 1000.0
   },
@@ -2210,7 +2210,7 @@
     "id": "radbolt_chamber",
     "gameId": "HEPBattery",
     "name": "Radbolt Chamber",
-    "image": "RadboltChamber.png",
+    "image": "RadboltChamber.webp",
     "description": "Stores Radbolts in a high-energy state, ready for transport.\n\nRequires a Green Signal to release radbolts from storage when the Radbolt threshold is reached.\n\nRadbolts in storage will rapidly decay while this building is disabled.",
     "power_consumption": 120.0,
     "dlc": [
@@ -2221,7 +2221,7 @@
     "id": "radbolt_engine",
     "gameId": "HEPEngine",
     "name": "Radbolt Engine",
-    "image": "RadboltEngine.png",
+    "image": "RadboltEngine.webp",
     "description": "Injects Radbolts into a reaction chamber to propel rockets for long-range space exploration.\n\nRadbolt Engines are faster than Hydrogen Engines but with a more restrictive height allowance.\n\nEngine must be built via Rocket Platform. \n\nOnce the engine has been built, more rocket modules can be added.",
     "dlc": [
       "EXPANSION1_ID"
@@ -2231,7 +2231,7 @@
     "id": "radbolt_generator",
     "gameId": "HighEnergyParticleSpawner",
     "name": "Radbolt Generator",
-    "image": "RadboltGenerator.png",
+    "image": "RadboltGenerator.webp",
     "description": "Attracts nearby Radiation to generate Radbolts.\n\nEmits generated Radbolts in the direction of my choosing when the set Radbolt threshold is reached.\n\nRadbolts collected will gradually decay while this building is disabled.",
     "power_consumption": 480.0,
     "dlc": [
@@ -2242,7 +2242,7 @@
     "id": "radbolt_joint_plate",
     "gameId": "HEPBridgeTile",
     "name": "Radbolt Joint Plate",
-    "image": "RadboltJointPlate.png",
+    "image": "RadboltJointPlate.webp",
     "description": "Receives Radbolts from Radbolt Generators and directs them through walls. All other materials and elements will be blocked from passage.",
     "dlc": [
       "EXPANSION1_ID"
@@ -2252,7 +2252,7 @@
     "id": "radbolt_reflector",
     "gameId": "HighEnergyParticleRedirector",
     "name": "Radbolt Reflector",
-    "image": "RadboltReflector.png",
+    "image": "RadboltReflector.webp",
     "description": "Receives and redirects Radbolts from Radbolt Generators.",
     "dlc": [
       "EXPANSION1_ID"
@@ -2262,7 +2262,7 @@
     "id": "radbolt_sensor",
     "gameId": "LogicHEPSensor",
     "name": "Radbolt Sensor",
-    "image": "RadboltSensor.png",
+    "image": "RadboltSensor.webp",
     "description": "Sends a Green Signal or a Red Signal when Radbolts detected enters the chosen range.",
     "dlc": [
       "EXPANSION1_ID"
@@ -2272,21 +2272,21 @@
     "id": "radiant_gas_pipe",
     "gameId": "GasConduitRadiant",
     "name": "Radiant Gas Pipe",
-    "image": "RadiantGasPipe.png",
+    "image": "RadiantGasPipe.webp",
     "description": "Carries Gas, allowing extreme Temperature exchange with the surrounding environment.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "radiant_liquid_pipe",
     "gameId": "LiquidConduitRadiant",
     "name": "Radiant Liquid Pipe",
-    "image": "RadiantLiquidPipe.png",
+    "image": "RadiantLiquidPipe.webp",
     "description": "Carries Liquid, allowing extreme Temperature exchange with the surrounding environment.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "radiation_lamp",
     "gameId": "RadiationLight",
     "name": "Radiation Lamp",
-    "image": "RadiationLamp.png",
+    "image": "RadiationLamp.webp",
     "description": "Emits Radiation when Powered that can be collected by a Radbolt Generator.",
     "power_consumption": 60.0,
     "dlc": [
@@ -2297,7 +2297,7 @@
     "id": "radiation_sensor",
     "gameId": "LogicRadiationSensor",
     "name": "Radiation Sensor",
-    "image": "RadiationSensor.png",
+    "image": "RadiationSensor.webp",
     "description": "Sends a Green Signal or a Red Signal when ambient Radiation enters the chosen range.",
     "dlc": [
       "EXPANSION1_ID"
@@ -2307,14 +2307,14 @@
     "id": "ration_box",
     "gameId": "RationBox",
     "name": "Ration Box",
-    "image": "RationBox.png",
+    "image": "RationBox.webp",
     "description": "Stores a small amount of Food.\n\nFood must be delivered to boxes by Duplicants."
   },
   {
     "id": "refrigerator",
     "gameId": "Refrigerator",
     "name": "Refrigerator",
-    "image": "Refrigerator.png",
+    "image": "Refrigerator.webp",
     "description": "Stores Food at an ideal Temperature to prevent spoilage.",
     "power_consumption": 120.0
   },
@@ -2322,7 +2322,7 @@
     "id": "rehydrator",
     "gameId": "FoodRehydrator",
     "name": "Rehydrator",
-    "image": "Rehydrator.png",
+    "image": "Rehydrator.webp",
     "description": "Restores moisture to convert shelf-stable packaged meals into edible Food.",
     "power_consumption": 60.0
   },
@@ -2330,7 +2330,7 @@
     "id": "remote_controller",
     "gameId": "RemoteWorkTerminal",
     "name": "Remote Controller",
-    "image": "Remote_Controller.png",
+    "image": "Remote_Controller.webp",
     "description": "Enables Duplicants to operate machinery remotely via a connected Remote Worker Dock.",
     "power_consumption": 120.0,
     "dlc": [
@@ -2341,7 +2341,7 @@
     "id": "remote_worker_dock",
     "gameId": "RemoteWorkerDock",
     "name": "Remote Worker Dock",
-    "image": "Remote_Worker_Dock.png",
+    "image": "Remote_Worker_Dock.webp",
     "description": "Remote Worker Docks deploy automatons that operate machinery based on instructions received from a connected Remote Controller.\n\nMust be placed within range of its target building.",
     "power_consumption": 120.0,
     "dlc": [
@@ -2352,7 +2352,7 @@
     "id": "research_reactor",
     "gameId": "NuclearReactor",
     "name": "Research Reactor",
-    "image": "ResearchReactor.png",
+    "image": "ResearchReactor.webp",
     "description": "Uses Enriched Uranium to produce Radiation for Radbolt production.\n\nGenerates a massive amount of Heat. Overheating will result in an explosive meltdown.",
     "dlc": [
       "EXPANSION1_ID"
@@ -2362,7 +2362,7 @@
     "id": "research_station",
     "gameId": "ResearchCenter",
     "name": "Research Station",
-    "image": "ResearchStation.png",
+    "image": "ResearchStation.webp",
     "description": "Conducts Novice Research to unlock new technologies.\n\nConsumes Dirt.",
     "power_consumption": 60.0
   },
@@ -2370,21 +2370,21 @@
     "id": "ribbon_reader",
     "gameId": "LogicRibbonReader",
     "name": "Ribbon Reader",
-    "image": "RibbonReader.png",
+    "image": "RibbonReader.webp",
     "description": "Reads a Green Signal or a Red Signal from the specified Bit of an Automation Ribbon onto an Automation Wire."
   },
   {
     "id": "ribbon_writer",
     "gameId": "LogicRibbonWriter",
     "name": "Ribbon Writer",
-    "image": "RibbonWriter.png",
+    "image": "RibbonWriter.webp",
     "description": "Writes a Green Signal or a Red Signal to the specified Bit of an Automation Ribbon\n\nAutomation Ribbon must be used as the output wire to avoid overloading."
   },
   {
     "id": "robo_miner",
     "gameId": "AutoMiner",
     "name": "Robo-Miner",
-    "image": "RoboMiner.png",
+    "image": "RoboMiner.webp",
     "description": "Automatically digs out all materials in a set range.",
     "power_consumption": 120.0
   },
@@ -2392,7 +2392,7 @@
     "id": "rock_crusher",
     "gameId": "RockCrusher",
     "name": "Rock Crusher",
-    "image": "RockCrusher.png",
+    "image": "RockCrusher.webp",
     "description": "Inefficiently produces refined materials from raw resources.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 240.0
   },
@@ -2400,7 +2400,7 @@
     "id": "rocket_control_station",
     "gameId": "RocketControlStation",
     "name": "Rocket Control Station",
-    "image": "RocketControlStation.png",
+    "image": "RocketControlStation.webp",
     "description": "Allows Duplicants to use pilot-operated rockets and control access to interior buildings.\n\nAssigned Duplicants must have the Rocket Piloting skill.",
     "dlc": [
       "EXPANSION1_ID"
@@ -2410,7 +2410,7 @@
     "id": "rocket_platform",
     "gameId": "LaunchPad",
     "name": "Rocket Platform",
-    "image": "RocketPlatform.png",
+    "image": "RocketPlatform.webp",
     "description": "Precursor to construction of all other Rocket modules.\n\nAllows Rockets to launch from or land on the host Planetoid.\n\nAutomatically links up to Rocket Ports built to either side of the platform.",
     "dlc": [
       "EXPANSION1_ID"
@@ -2420,7 +2420,7 @@
     "id": "rocket_port_extension",
     "gameId": "ModularLaunchpadPortBridge",
     "name": "Rocket Port Extension",
-    "image": "RocketPortExtension.png",
+    "image": "RocketPortExtension.webp",
     "description": "Automatically links when built to the side of a Rocket Platform or any Rocket Port.",
     "dlc": [
       "EXPANSION1_ID"
@@ -2430,7 +2430,7 @@
     "id": "rubber_tile",
     "gameId": "RubberTile",
     "name": "Rubber Tile",
-    "image": "RubberTile.png",
+    "image": "RubberTile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nProvides an anti-slip work surface and effective Insulation.",
     "dlc": [
       "DLC5_ID"
@@ -2440,7 +2440,7 @@
     "id": "rust_deoxidizer",
     "gameId": "RustDeoxidizer",
     "name": "Rust Deoxidizer",
-    "image": "RustDeoxidizer.png",
+    "image": "RustDeoxidizer.webp",
     "description": "Converts Rust into Oxygen and Chlorine Gas.\n\nBecomes idle when the area reaches maximum pressure capacity.",
     "power_consumption": 60.0
   },
@@ -2448,7 +2448,7 @@
     "id": "sandpit",
     "gameId": "SandboxBuilding",
     "name": "Sandpit",
-    "image": "Sandpit.png",
+    "image": "Sandpit.webp",
     "description": "Allows Duplicants to enjoy a Morale-boosting play session on their breaks.\n\nNo artistic skill is required.",
     "dlc": [
       "DLC5_ID"
@@ -2458,7 +2458,7 @@
     "id": "sauna",
     "gameId": "Sauna",
     "name": "Sauna",
-    "image": "Sauna.png",
+    "image": "Sauna.webp",
     "description": "Uses Steam to create a relaxing atmosphere.\n\nIncreases Duplicant Morale and provides a lingering sense of warmth.",
     "power_consumption": 60.0
   },
@@ -2466,14 +2466,14 @@
     "id": "sculpting_block",
     "gameId": "SmallSculpture",
     "name": "Sculpting Block",
-    "image": "SculptingBlock.png",
+    "image": "SculptingBlock.webp",
     "description": "Minorly increases Decor, contributing to Morale.\n\nMust be sculpted by a Duplicant."
   },
   {
     "id": "shearing_station",
     "gameId": "ShearingStation",
     "name": "Shearing Station",
-    "image": "ShearingStation.png",
+    "image": "ShearingStation.webp",
     "description": "Shearing stations allow eligible Critters to be safely sheared for useful raw materials.\n\nVisiting this building restores Critters' physical and emotional well-being.",
     "power_consumption": 60.0
   },
@@ -2481,56 +2481,56 @@
     "id": "shower",
     "gameId": "Shower",
     "name": "Shower",
-    "image": "Shower.png",
+    "image": "Shower.webp",
     "description": "Improves Duplicant Morale and removes surface Germs."
   },
   {
     "id": "sick_bay",
     "gameId": "DoctorStation",
     "name": "Sick Bay",
-    "image": "SickBay.png",
+    "image": "SickBay.webp",
     "description": "Allows Duplicants to administer basic treatments to sick Duplicants.\n\nDuplicants must possess the Bedside Manner Skill to treat peers."
   },
   {
     "id": "signal_counter",
     "gameId": "LogicCounter",
     "name": "Signal Counter",
-    "image": "SignalCounter.png",
+    "image": "SignalCounter.webp",
     "description": "Counts how many times a Green Signal has been received up to a chosen number.\n\nWhen the chosen number is reached it sends a Green Signal until it receives another Green Signal, when it resets automatically and begins counting again."
   },
   {
     "id": "signal_distributor",
     "gameId": "LogicGateDemultiplexer",
     "name": "Signal Distributor",
-    "image": "SignalDistributor.png",
+    "image": "SignalDistributor.webp",
     "description": "Route a single Input signal out one of four possible Outputs, based on the selection made by the Control Inputs.\n\nSend a Green Signal or a Red Signal to the two Control Inputs to determine which Output is selected."
   },
   {
     "id": "signal_selector",
     "gameId": "LogicGateMultiplexer",
     "name": "Signal Selector",
-    "image": "SignalSelector.png",
+    "image": "SignalSelector.webp",
     "description": "Select which one of four Input signals should be sent out the Output, using Control Inputs.\n\nSend a Green Signal or a Red Signal to the two Control Inputs to determine which Input is selected."
   },
   {
     "id": "signal_switch",
     "gameId": "LogicSwitch",
     "name": "Signal Switch",
-    "image": "SignalSwitch.png",
+    "image": "SignalSwitch.webp",
     "description": "Sends a Green Signal or a Red Signal on an Automation grid."
   },
   {
     "id": "sink",
     "gameId": "WashSink",
     "name": "Sink",
-    "image": "Sink.png",
+    "image": "Sink.webp",
     "description": "Removes Germs from Duplicants.\n\nGerm-covered Duplicants use Sinks when passing by in the selected direction."
   },
   {
     "id": "skill_scrubber",
     "gameId": "ResetSkillsStation",
     "name": "Skill Scrubber",
-    "image": "SkillScrubber.png",
+    "image": "SkillScrubber.webp",
     "description": "Refunds a Duplicant's Skill Points for reassignment.\n\nDuplicants will lose all assigned skills in the process.",
     "power_consumption": 480.0
   },
@@ -2538,7 +2538,7 @@
     "id": "sludge_press",
     "gameId": "SludgePress",
     "name": "Sludge Press",
-    "image": "SludgePress.png",
+    "image": "SludgePress.webp",
     "description": "Separates Mud and other sludges into their base elements.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 120.0,
     "dlc": [
@@ -2549,7 +2549,7 @@
     "id": "small_petroleum_engine",
     "gameId": "KeroseneEngineClusterSmall",
     "name": "Small Petroleum Engine",
-    "image": "SmallPetroleumEngine.png",
+    "image": "SmallPetroleumEngine.webp",
     "description": "Burns Petroleum to propel rockets for mid-range space exploration.\n\nSmall Petroleum Engines possess the same speed as a Petroleum Engines but have smaller height restrictions.\n\nEngine must be built via Rocket Platform, and requires an oxidizer tank.\n\nOnce the engine has been built, more rocket modules can be added.",
     "power_generation": 240.0,
     "dlc": [
@@ -2560,21 +2560,21 @@
     "id": "smart_battery",
     "gameId": "BatterySmart",
     "name": "Smart Battery",
-    "image": "SmartBattery.png",
+    "image": "SmartBattery.webp",
     "description": "Stores Power from generators, then provides that power to buildings.\n\nSends a Green Signal or Red Signal based on the configuration of the Logic Activation Parameters.\n\nVery slightly loses charge over time."
   },
   {
     "id": "smart_storage_bin",
     "gameId": "StorageLockerSmart",
     "name": "Smart Storage Bin",
-    "image": "SmartStorageBin.png",
+    "image": "SmartStorageBin.webp",
     "description": "Stores the Solid Materials of my choosing.\n\nSends a Green Signal when contents surpass specified thresholds."
   },
   {
     "id": "smoker",
     "gameId": "Smoker",
     "name": "Smoker",
-    "image": "Smoker.png",
+    "image": "Smoker.webp",
     "description": "Cooks improved foods over low, slow heat.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "dlc": [
       "DLC4_ID"
@@ -2584,7 +2584,7 @@
     "id": "snow_tile",
     "gameId": "SnowTile",
     "name": "Snow Tile",
-    "image": "SnowTile.png",
+    "image": "SnowTile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nInsulates rooms to reduce Heat loss in cold climates.",
     "dlc": [
       "DLC2_ID"
@@ -2594,7 +2594,7 @@
     "id": "soda_fountain",
     "gameId": "SodaFountain",
     "name": "Soda Fountain",
-    "image": "SodaFountain.png",
+    "image": "SodaFountain.webp",
     "description": "Creates soda from Water and Carbon Dioxide.\n\nConsuming soda water increases Duplicant Morale.",
     "power_consumption": 480.0
   },
@@ -2602,7 +2602,7 @@
     "id": "solar_panel",
     "gameId": "SolarPanel",
     "name": "Solar Panel",
-    "image": "SolarPanel.png",
+    "image": "SolarPanel.webp",
     "description": "Converts Sunlight into electrical Power.\n\nMust be exposed to space.",
     "power_generation": 380.0
   },
@@ -2610,7 +2610,7 @@
     "id": "soldering_station",
     "gameId": "AdvancedCraftingTable",
     "name": "Soldering Station",
-    "image": "Soldering_Station.png",
+    "image": "Soldering_Station.webp",
     "description": "Produces advanced electronics and bionic Boosters.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 480.0,
     "dlc": [
@@ -2621,7 +2621,7 @@
     "id": "solid_filter",
     "gameId": "SolidFilter",
     "name": "Solid Filter",
-    "image": "SolidFilter.png",
+    "image": "SolidFilter.webp",
     "description": "Separates one Solid Material from the conveyor, sending it into a dedicated Conveyor Rail.",
     "power_consumption": 120.0
   },
@@ -2629,7 +2629,7 @@
     "id": "solid_rocket_port_loader",
     "gameId": "ModularLaunchpadPortSolid",
     "name": "Solid Rocket Port Loader",
-    "image": "SolidRocketPortLoader.png",
+    "image": "SolidRocketPortLoader.webp",
     "description": "Loads Solids to the storage of a linked rocket.\n\nAutomatically links when built to the side of a Rocket Platform or another Rocket Port.\n\nUses the solid material filters set on the rocket's cargo bays.",
     "power_consumption": 240.0,
     "dlc": [
@@ -2640,7 +2640,7 @@
     "id": "solid_rocket_port_unloader",
     "gameId": "ModularLaunchpadPortSolidUnloader",
     "name": "Solid Rocket Port Unloader",
-    "image": "SolidRocketPortUnloader.png",
+    "image": "SolidRocketPortUnloader.webp",
     "description": "Unloads Solids from the storage of a linked rocket.\n\nAutomatically links when built to the side of a Rocket Platform or another Rocket Port.\n\nUses the solid material filters set on this unloader.",
     "power_consumption": 240.0,
     "dlc": [
@@ -2651,14 +2651,14 @@
     "id": "somnium_synthesizer",
     "gameId": "MegaBrainTank",
     "name": "Somnium Synthesizer",
-    "image": "SomniumSynthesizer.png",
+    "image": "SomniumSynthesizer.webp",
     "description": "An organic multi-cortex repository and processing system fuelled by Oxygen.\n\nAnalyzes Dream Journals produced by Duplicants wearing Pajamas.\n\nProvides a sustainable boost to Duplicant skills and abilities throughout the colony."
   },
   {
     "id": "space_heater",
     "gameId": "SpaceHeater",
     "name": "Space Heater",
-    "image": "SpaceHeater.png",
+    "image": "SpaceHeater.webp",
     "description": "Radiates a moderate amount of Heat.\n\nRequires Power in order to function.",
     "power_consumption": 120.0
   },
@@ -2666,7 +2666,7 @@
     "id": "space_racer",
     "gameId": "AstronautTrainingCenter",
     "name": "Space Racer",
-    "image": "SpaceRacer.png",
+    "image": "SpaceRacer.webp",
     "description": "Must be connected to a Power source.\n\nIncreases Duplicant Morale.",
     "power_consumption": 1200.0
   },
@@ -2674,7 +2674,7 @@
     "id": "space_scanner",
     "gameId": "CometDetector",
     "name": "Space Scanner",
-    "image": "SpaceScanner.png",
+    "image": "SpaceScanner.webp",
     "description": "Sends a Green Signal to its automation circuit when it detects incoming objects from space.\n\nCan be configured to detect incoming meteor showers or returning space rockets.",
     "power_consumption": 120.0
   },
@@ -2682,14 +2682,14 @@
     "id": "spice_grinder",
     "gameId": "SpiceGrinder",
     "name": "Spice Grinder",
-    "image": "SpiceGrinder.png",
+    "image": "SpiceGrinder.webp",
     "description": "Produces ingredients that add benefits to foods prepared at skilled cooking stations."
   },
   {
     "id": "starmap_location_sensor",
     "gameId": "LogicClusterLocationSensor",
     "name": "Starmap Location Sensor",
-    "image": "StarmapLocationSensor.png",
+    "image": "StarmapLocationSensor.webp",
     "description": "Send Green Signals at the chosen Starmap locations and Red Signals everywhere else.",
     "dlc": [
       "EXPANSION1_ID"
@@ -2699,7 +2699,7 @@
     "id": "steam_engine",
     "gameId": "SteamEngineCluster",
     "name": "Steam Engine",
-    "image": "SteamEngine.png",
+    "image": "SteamEngine.webp",
     "description": "Utilizes Steam to propel rockets for space exploration.\n\nEngine must be built via Rocket Platform. \n\nOnce the engine has been built, more rocket modules can be added.",
     "power_generation": 600.0,
     "dlc": [
@@ -2710,7 +2710,7 @@
     "id": "steam_turbine",
     "gameId": "SteamTurbine2",
     "name": "Steam Turbine",
-    "image": "SteamTurbine.png",
+    "image": "SteamTurbine.webp",
     "description": "Draws in Steam from the tiles directly below the machine's foundation and uses it to generate electrical Power.\n\nOutputs Water.",
     "power_generation": 850.0
   },
@@ -2718,28 +2718,28 @@
     "id": "storage_bin",
     "gameId": "StorageLocker",
     "name": "Storage Bin",
-    "image": "StorageBin.png",
+    "image": "StorageBin.webp",
     "description": "Stores the Solid Materials of my choosing."
   },
   {
     "id": "storage_tile",
     "gameId": "StorageTile",
     "name": "Storage Tile",
-    "image": "StorageTile.png",
+    "image": "StorageTile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nProvides built-in storage for small spaces."
   },
   {
     "id": "study_tools",
     "gameId": "ResearchArchives",
     "name": "Study Tools",
-    "image": "StudyTools.png",
+    "image": "StudyTools.webp",
     "description": "Provides a small increase to Research speed at compatible buildings.\n\nThis building does not require Duplicant operation."
   },
   {
     "id": "sublimation_station",
     "gameId": "SublimationStation",
     "name": "Sublimation Station",
-    "image": "SublimationStation.png",
+    "image": "SublimationStation.webp",
     "description": "Speeds up the conversion of Polluted Dirt into Polluted Oxygen.\n\nBecomes idle when the area reaches maximum pressure capacity.",
     "power_consumption": 60.0,
     "dlc": [
@@ -2750,7 +2750,7 @@
     "id": "sugar_engine",
     "gameId": "SugarEngine",
     "name": "Sugar Engine",
-    "image": "SugarEngine.png",
+    "image": "SugarEngine.webp",
     "description": "Burns Sucrose to propel rockets for short range space exploration.\n\nSugar Engines have higher height restrictions than Carbon Dioxide Engines, but move slower.\n\nEngine must be built via Rocket Platform, and requires a Large Solid Oxidizer Tank. \n\nOnce the engine has been built, more rocket modules can be added.",
     "power_generation": 60.0,
     "dlc": [
@@ -2761,7 +2761,7 @@
     "id": "sun_lamp",
     "gameId": "SunLamp",
     "name": "Sun Lamp",
-    "image": "SunLamp.png",
+    "image": "SunLamp.webp",
     "description": "Gives off Sunlight level Lux.\n\nCan be paired with Beach Chairs.",
     "power_consumption": 960.0
   },
@@ -2769,7 +2769,7 @@
     "id": "super_computer",
     "gameId": "AdvancedResearchCenter",
     "name": "Super Computer",
-    "image": "SuperComputer.png",
+    "image": "SuperComputer.webp",
     "description": "Conducts Advanced Research to unlock new technologies.\n\nConsumes Water.\n\nAssigned Duplicants must possess the Advanced Research skill.",
     "power_consumption": 120.0
   },
@@ -2777,7 +2777,7 @@
     "id": "sushi_bar",
     "gameId": "SushiBar",
     "name": "Sushi Bar",
-    "image": "Sushi_Bar.png",
+    "image": "Sushi_Bar.webp",
     "description": "Prepares a variety of Uncooked Seafood.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "dlc": [
       "DLC5_ID"
@@ -2787,7 +2787,7 @@
     "id": "sweepys_dock",
     "gameId": "SweepBotStation",
     "name": "Sweepy's Dock",
-    "image": "SweepysDock.png",
+    "image": "SweepysDock.webp",
     "description": "Deploys an automated Sweepy Bot to sweep up Solid debris and Liquid spills.\n\nDock stores Liquids and Solids gathered by the Sweepy.\n\nUses Power to recharge the Sweepy.\n\nDuplicants will empty Dock storage into available storage bins.",
     "power_consumption": 240.0
   },
@@ -2795,14 +2795,14 @@
     "id": "switch",
     "gameId": "Switch",
     "name": "Switch",
-    "image": "Switch.png",
+    "image": "Switch.webp",
     "description": "Turns Power on or off.\n\nDoes not affect circuitry preceding the switch."
   },
   {
     "id": "targeting_beacon",
     "gameId": "LandingBeacon",
     "name": "Targeting Beacon",
-    "image": "TargetingBeacon.png",
+    "image": "TargetingBeacon.webp",
     "description": "Guides Interplanetary Payloads and Orbital Cargo Modules to land nearby.\n\nInterplanetary Payloads must be launched from a Interplanetary Launcher.",
     "power_consumption": 60.0,
     "dlc": [
@@ -2813,14 +2813,14 @@
     "id": "tasteful_memorial",
     "gameId": "Grave",
     "name": "Tasteful Memorial",
-    "image": "TastefulMemorial.png",
+    "image": "TastefulMemorial.webp",
     "description": "Provides a final resting place for deceased Duplicants.\n\nLiving Duplicants will automatically place an unburied corpse inside."
   },
   {
     "id": "telescope",
     "gameId": "ClusterTelescope",
     "name": "Telescope",
-    "image": "Telescope.png",
+    "image": "Telescope.webp",
     "description": "Reveals visitable Planetoids in space, producing Data Banks in the process.\n\nAssigned Duplicants must possess the Astronomy skill.\n\nBuilding must be exposed to space to function.",
     "power_consumption": 120.0,
     "dlc": [
@@ -2831,14 +2831,14 @@
     "id": "tempshift_plate",
     "gameId": "ThermalBlock",
     "name": "Tempshift Plate",
-    "image": "TempshiftPlate.png",
+    "image": "TempshiftPlate.webp",
     "description": "Accelerates or buffers Heat dispersal based on the construction material used.\n\nHas a small area of effect."
   },
   {
     "id": "textile_loom",
     "gameId": "ClothingFabricator",
     "name": "Textile Loom",
-    "image": "TextileLoom.png",
+    "image": "TextileLoom.webp",
     "description": "Tailors Duplicant Clothing items.\n\nDuplicants will not fabricate items unless recipes are queued.",
     "power_consumption": 240.0
   },
@@ -2846,7 +2846,7 @@
     "id": "thermo_aquatuner",
     "gameId": "LiquidConditioner",
     "name": "Thermo Aquatuner",
-    "image": "ThermoAquatuner.png",
+    "image": "ThermoAquatuner.webp",
     "description": "Cools the Liquid piped through it, but outputs Heat in its immediate vicinity.",
     "power_consumption": 1200.0
   },
@@ -2854,7 +2854,7 @@
     "id": "thermo_regulator",
     "gameId": "AirConditioner",
     "name": "Thermo Regulator",
-    "image": "ThermoRegulator.png",
+    "image": "ThermoRegulator.webp",
     "description": "Cools the Gas piped through it, but outputs Heat in its immediate vicinity.",
     "power_consumption": 240.0
   },
@@ -2862,14 +2862,14 @@
     "id": "thermo_sensor",
     "gameId": "LogicTemperatureSensor",
     "name": "Thermo Sensor",
-    "image": "ThermoSensor.png",
+    "image": "ThermoSensor.webp",
     "description": "Sends a Green Signal or a Red Signal when ambient Temperature enters the chosen range."
   },
   {
     "id": "tidal_turbine",
     "gameId": "ReefGenerator",
     "name": "Tidal Turbine",
-    "image": "TidalTurbine.png",
+    "image": "TidalTurbine.webp",
     "description": "Converts the kinetic energy from a Tidal Spring below it into electrical Power.",
     "power_generation": 300.0,
     "dlc": [
@@ -2880,21 +2880,21 @@
     "id": "tile",
     "gameId": "Tile",
     "name": "Tile",
-    "image": "Tile.png",
+    "image": "Tile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nIncreases Duplicant runspeed."
   },
   {
     "id": "timer_sensor",
     "gameId": "LogicTimerSensor",
     "name": "Timer Sensor",
-    "image": "TimerSensor.png",
+    "image": "TimerSensor.webp",
     "description": "Creates a timer to send Green Signals and Red Signals for specific amounts of time."
   },
   {
     "id": "trampoline",
     "gameId": "Trampoline",
     "name": "Trampoline",
-    "image": "Trampoline.png",
+    "image": "Trampoline.webp",
     "description": "Uses Rubber to help Duplicants rebound from the stress of colony life.\n\nIncreases Duplicant Morale and improves their athleticism.",
     "dlc": [
       "DLC5_ID"
@@ -2904,14 +2904,14 @@
     "id": "transit_tube",
     "gameId": "TravelTube",
     "name": "Transit Tube",
-    "image": "TransitTube.png",
+    "image": "TransitTube.webp",
     "description": "Quickly transports Duplicants from a Transit Tube Access to the tube's end.\n\nOnly transports Duplicants."
   },
   {
     "id": "transit_tube_access",
     "gameId": "TravelTubeEntrance",
     "name": "Transit Tube Access",
-    "image": "TransitTubeAccess.png",
+    "image": "TransitTubeAccess.webp",
     "description": "Allows Duplicants to enter the connected Transit Tube system.\n\nStops drawing Power once fully charged.",
     "power_consumption": 960.0
   },
@@ -2919,21 +2919,21 @@
     "id": "transit_tube_crossing",
     "gameId": "TravelTubeWallBridge",
     "name": "Transit Tube Crossing",
-    "image": "TransitTubeCrossing.png",
+    "image": "TransitTubeCrossing.webp",
     "description": "Allows Transit Tubes to be run through wall and floor tile.\n\nFunctions as regular tile."
   },
   {
     "id": "triage_cot",
     "gameId": "MedicalCot",
     "name": "Triage Cot",
-    "image": "TriageCot.png",
+    "image": "TriageCot.webp",
     "description": "Accelerates Health restoration and the healing of physical injuries.\n\nRevives incapacitated Duplicants."
   },
   {
     "id": "uranium_centrifuge",
     "gameId": "UraniumCentrifuge",
     "name": "Uranium Centrifuge",
-    "image": "UraniumCentrifuge.png",
+    "image": "UraniumCentrifuge.webp",
     "description": "Extracts Enriched Uranium from Uranium Ore.\n\nOutputs Depleted Uranium in molten form.",
     "power_consumption": 480.0,
     "dlc": [
@@ -2944,7 +2944,7 @@
     "id": "vertical_wind_tunnel",
     "gameId": "VerticalWindTunnel",
     "name": "Vertical Wind Tunnel",
-    "image": "VerticalWindTunnel.png",
+    "image": "VerticalWindTunnel.webp",
     "description": "Must be connected to a Power Source. To properly function, the area under this building must be left vacant.\n\nIncreases Duplicants Morale.",
     "power_consumption": 1200.0
   },
@@ -2952,7 +2952,7 @@
     "id": "virtual_planetarium",
     "gameId": "DLC1CosmicResearchCenter",
     "name": "Virtual Planetarium",
-    "image": "VirtualPlanetarium.png",
+    "image": "VirtualPlanetarium.webp",
     "description": "Conducts Data Analysis Research to unlock new technologies.\n\nConsumes Data Banks generated by exploration.",
     "power_consumption": 120.0,
     "dlc": [
@@ -2963,7 +2963,7 @@
     "id": "vulcanizer",
     "gameId": "RubberMaker",
     "name": "Vulcanizer",
-    "image": "Vulcanizer.png",
+    "image": "Vulcanizer.webp",
     "description": "Converts Latex into Rubber.\n\nLatex must be delivered via Liquid Pipes.",
     "power_consumption": 480.0,
     "dlc": [
@@ -2974,7 +2974,7 @@
     "id": "wall_planter",
     "gameId": "LargeBackwallFarm",
     "name": "Wall Planter",
-    "image": "WallPlanter.png",
+    "image": "WallPlanter.webp",
     "description": "Grows one extra-large aquatic Plant from a Seed.\n\nIt also doubles as a wall tile.",
     "dlc": [
       "DLC5_ID"
@@ -2984,14 +2984,14 @@
     "id": "wall_pot",
     "gameId": "FlowerVaseWall",
     "name": "Wall Pot",
-    "image": "WallPot.png",
+    "image": "WallPot.webp",
     "description": "Houses a single Plant when sown with a Seed.\n\nIncreases Decor when in use, contributing to Morale.\n\nMust be hung from a wall."
   },
   {
     "id": "wall_toilet",
     "gameId": "WallToilet",
     "name": "Wall Toilet",
-    "image": "WallToilet.png",
+    "image": "WallToilet.webp",
     "description": "Gives Duplicants a place to relieve themselves. Empties directly on the other side of the wall.\n\nSpreads very few Germs.",
     "dlc": [
       "EXPANSION1_ID"
@@ -3001,21 +3001,21 @@
     "id": "wash_basin",
     "gameId": "WashBasin",
     "name": "Wash Basin",
-    "image": "WashBasin.png",
+    "image": "WashBasin.webp",
     "description": "Removes some Germs from Duplicants.\n\nGerm-covered Duplicants use Wash Basins when passing by in the selected direction."
   },
   {
     "id": "water_cooler",
     "gameId": "WaterCooler",
     "name": "Water Cooler",
-    "image": "WaterCooler.png",
+    "image": "WaterCooler.webp",
     "description": "Provides a gathering place for Duplicants during Downtime.\n\nImproves Duplicant Morale and relieves Thirst."
   },
   {
     "id": "water_sieve",
     "gameId": "WaterPurifier",
     "name": "Water Sieve",
-    "image": "WaterSieve.png",
+    "image": "WaterSieve.webp",
     "description": "Produces clean Water from Polluted Water using Sand.\n\nProduces Polluted Dirt.",
     "power_consumption": 120.0
   },
@@ -3023,21 +3023,21 @@
     "id": "wattage_sensor",
     "gameId": "LogicWattageSensor",
     "name": "Wattage Sensor",
-    "image": "WattageSensor.png",
+    "image": "WattageSensor.webp",
     "description": "Sends a Green Signal or a Red Signal when Wattage consumed enters the chosen range."
   },
   {
     "id": "weight_plate",
     "gameId": "FloorSwitch",
     "name": "Weight Plate",
-    "image": "WeightPlate.png",
+    "image": "WeightPlate.webp",
     "description": "Sends a Green Signal when an object or Duplicant is placed atop of it.\n\nCannot be triggered by Gas or Liquids."
   },
   {
     "id": "wicker_door",
     "gameId": "WoodenDoor",
     "name": "Wicker Door",
-    "image": "WickerDoor.png",
+    "image": "WickerDoor.webp",
     "description": "Encloses areas without blocking Liquid or Gas flow.\n\nWild Critters cannot pass through doors.",
     "dlc": [
       "DLC2_ID"
@@ -3047,7 +3047,7 @@
     "id": "wide_hydroponic_farm",
     "gameId": "WideFarmTile",
     "name": "Wide Hydroponic Farm",
-    "image": "WideHydroponicFarm.png",
+    "image": "WideHydroponicFarm.webp",
     "description": "Grows one extra-large Plant from a Seed.\n\nCan be used as floor tile.\n\nSome plants must be irrigated through Liquid Piping.",
     "dlc": [
       "DLC5_ID"
@@ -3057,28 +3057,28 @@
     "id": "window_tile",
     "gameId": "GlassTile",
     "name": "Window Tile",
-    "image": "WindowTile.png",
+    "image": "WindowTile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nAllows Light and Decor to pass through."
   },
   {
     "id": "wire",
     "gameId": "Wire",
     "name": "Wire",
-    "image": "Wire.png",
+    "image": "Wire.webp",
     "description": "Connects buildings to Power sources.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "wire_bridge",
     "gameId": "WireBridge",
     "name": "Wire Bridge",
-    "image": "WireBridge.png",
+    "image": "WireBridge.webp",
     "description": "Runs one wire section over another without joining them.\n\nCan be run through wall and floor tile."
   },
   {
     "id": "wood_block",
     "gameId": "WoodSculpture",
     "name": "Wood Block",
-    "image": "WoodBlock.png",
+    "image": "WoodBlock.webp",
     "description": "Moderately increases Decor, contributing to Morale.\n\nMust be sculpted by a Duplicant.",
     "dlc": [
       "DLC2_ID"
@@ -3088,7 +3088,7 @@
     "id": "wood_burner",
     "gameId": "WoodGasGenerator",
     "name": "Wood Burner",
-    "image": "WoodBurner.png",
+    "image": "WoodBurner.webp",
     "description": "Burns Lumber to produce electrical Power.\n\nProduces Carbon Dioxide and Heat.",
     "power_generation": 300.0
   },
@@ -3096,7 +3096,7 @@
     "id": "wood_heater",
     "gameId": "Campfire",
     "name": "Wood Heater",
-    "image": "WoodHeater.png",
+    "image": "WoodHeater.webp",
     "description": "Consumes Wood in order to Heat chilly surroundings.",
     "dlc": [
       "DLC2_ID"
@@ -3106,7 +3106,7 @@
     "id": "wood_tile",
     "gameId": "WoodTile",
     "name": "Wood Tile",
-    "image": "WoodTile.png",
+    "image": "WoodTile.webp",
     "description": "Used to build the walls and floors of rooms.\n\nProvides good insulation and boosts Decor, contributing to Morale.",
     "dlc": [
       "DLC2_ID"
@@ -3116,14 +3116,14 @@
     "id": "workshop_tools",
     "gameId": "WorkshopTools",
     "name": "Workshop Tools",
-    "image": "WorkshopTools.png",
+    "image": "WorkshopTools.webp",
     "description": "Increases the fabrication speed for compatible buildings placed nearby.\n\nThis building does not require Duplicant operation."
   },
   {
     "id": "xor_gate",
     "gameId": "LogicGateXOR",
     "name": "XOR Gate",
-    "image": "XORGate.png",
+    "image": "XORGate.webp",
     "description": "Outputs a Green Signal if exactly one of its Inputs is receiving Green.\n\nOutputs a Red Signal if both or neither Inputs are receiving a Green Signal."
   }
 ]

@@ -3,7 +3,7 @@
     "id": "abyss_bug_egg",
     "gameId": "LightBugBlackEgg",
     "name": "Abyss Bug Egg",
-    "image": "AbyssNymphEgg.png",
+    "image": "AbyssNymphEgg.webp",
     "description": "This Shine Bug emits no Light, but it makes up for it by having an excellent personality.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
     "mass": 1000.0,
     "tags": [
@@ -14,7 +14,7 @@
     "id": "azure_bug_egg",
     "gameId": "LightBugBlueEgg",
     "name": "Azure Bug Egg",
-    "image": "AzureNymphEgg.png",
+    "image": "AzureNymphEgg.webp",
     "description": "Azure Bugs emit a soft blue Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
     "mass": 1000.0,
     "tags": [
@@ -25,7 +25,7 @@
     "id": "bammoth_egg",
     "gameId": "IceBellyEgg",
     "name": "Bammoth Egg",
-    "image": "BamminiEgg.png",
+    "image": "BamminiEgg.webp",
     "description": "Bammoths are lumbering, nonhostile creatures that subsist on Plume Squash, Nosh Beans and Squash Fries.\n\nTheir thick overcoats can be shorn for Reed Fiber used in Clothing production.",
     "mass": 8000.0,
     "dlc": [
@@ -39,7 +39,7 @@
     "id": "beakon_egg",
     "gameId": "ParrotFishEgg",
     "name": "Beakon Egg",
-    "image": "BeakonEgg.png",
+    "image": "BeakonEgg.webp",
     "description": "Beakons are aquatic critters who feast on Phosphorite and Starnacle, and excrete Lime.\n\nThey produce Light when Happy, and enjoy consuming Oxygen.",
     "mass": 750.0,
     "dlc": [
@@ -53,7 +53,7 @@
     "id": "blowter_egg",
     "gameId": "PufferFishEgg",
     "name": "Blowter Egg",
-    "image": "BlowterEgg.png",
+    "image": "BlowterEgg.webp",
     "description": "Blowters are aquatic critters who produce Oxygen after eating leaves from Waterweed plants.",
     "mass": 2000.0,
     "dlc": [
@@ -67,7 +67,7 @@
     "id": "blum_lumb_egg",
     "gameId": "AlgaeStegoEgg",
     "name": "Blum Lumb Egg",
-    "image": "Blum_Lumb_Egg.png",
+    "image": "Blum_Lumb_Egg.webp",
     "description": "Blum Lumbs are non-hostile critters that produce Algae.\n\nWhen they stomp heavily near plants, the commotion causes harvestable items to fall to the ground.",
     "mass": 8000.0,
     "dlc": [
@@ -81,7 +81,7 @@
     "id": "coral_bug_egg",
     "gameId": "LightBugPinkEgg",
     "name": "Coral Bug Egg",
-    "image": "CoralNymphEgg.png",
+    "image": "CoralNymphEgg.webp",
     "description": "Coral Bugs emit a soft pink Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
     "mass": 1000.0,
     "tags": [
@@ -92,7 +92,7 @@
     "id": "cuddle_pip_egg",
     "gameId": "SquirrelHugEgg",
     "name": "Cuddle Pip Egg",
-    "image": "CuddlePipEgg.png",
+    "image": "CuddlePipEgg.webp",
     "description": "Cuddle Pips are affectionate critters who are known to cuddle eggs, increasing their incubation rate.\n\nThis instinct is amplified when these critters are hugged by a passing Duplicant.",
     "mass": 2000.0,
     "tags": [
@@ -103,7 +103,7 @@
     "id": "dartle_egg",
     "gameId": "ChameleonEgg",
     "name": "Dartle Egg",
-    "image": "Dartle_Egg.png",
+    "image": "Dartle_Egg.webp",
     "description": "Dartles are non-hostile critters who eat Dewdrips and excrete Bleach Stone and Chlorine Gas.\n\nThey are preyed on by Rhexes.",
     "mass": 2000.0,
     "dlc": [
@@ -117,7 +117,7 @@
     "id": "delecta_vole_egg",
     "gameId": "MoleDelicacyEgg",
     "name": "Delecta Vole Egg",
-    "image": "DelectaVoleEgg.png",
+    "image": "DelectaVoleEgg.webp",
     "description": "Delecta Voles are burrowing critters whose bodies sprout shearable Tonic Root when Regolith is ingested at preferred temperatures.\n\nThey cannot burrow through Refined Metals.",
     "mass": 2000.0,
     "tags": [
@@ -128,7 +128,7 @@
     "id": "dense_puft_egg",
     "gameId": "PuftOxyliteEgg",
     "name": "Dense Puft Egg",
-    "image": "DensePuftletEgg.png",
+    "image": "DensePuftletEgg.webp",
     "description": "Dense Pufts are non-aggressive critters that excrete condensed Oxylite with each breath.",
     "mass": 500.0,
     "tags": [
@@ -139,7 +139,7 @@
     "id": "drecko_egg",
     "gameId": "DreckoEgg",
     "name": "Drecko Egg",
-    "image": "DreckletEgg.png",
+    "image": "DreckletEgg.webp",
     "description": "Dreckos are nonhostile critters that graze on Pincha Pepperplants, Balm Lily or Mealwood Plants.\n\nTheir backsides are covered in thick woolly fibers that only grow in Hydrogen climates.",
     "mass": 2000.0,
     "tags": [
@@ -150,7 +150,7 @@
     "id": "flox_egg",
     "gameId": "WoodDeerEgg",
     "name": "Flox Egg",
-    "image": "FloxFawnEgg.png",
+    "image": "FloxFawnEgg.webp",
     "description": "Floxes are nonhostile critters that graze on Bristle Blossoms and Pikeapples.\n\nWhen Flox antlers are fully grown, they harden into shearable Wood.",
     "mass": 2000.0,
     "dlc": [
@@ -164,7 +164,7 @@
     "id": "gildgo_egg",
     "gameId": "SnailIronEgg",
     "name": "Gildgo Egg",
-    "image": "GildgoEgg.png",
+    "image": "GildgoEgg.webp",
     "description": "Gildgos are nonhostile critters that consume Sulfur and excrete Obsidian.\n\nThe shells they leave behind after molting can be crushed into Gold Amalgam.\n\nThey also leave large amounts of Mucin in their wake.",
     "mass": 500.0,
     "dlc": [
@@ -178,7 +178,7 @@
     "id": "glo_squid_egg",
     "gameId": "SquidEgg",
     "name": "Glo Squid Egg",
-    "image": "GloSquidEgg.png",
+    "image": "GloSquidEgg.webp",
     "description": "Glo Squids are nonhostile critters unless their eggs are nearby.\n\nThey eat Tublia and excrete Abyssalite .\n\nThey can be milked for Squid Ink.",
     "mass": 2000.0,
     "dlc": [
@@ -189,7 +189,7 @@
     "id": "glossy_drecko_egg",
     "gameId": "DreckoPlasticEgg",
     "name": "Glossy Drecko Egg",
-    "image": "GlossyDreckletEgg.png",
+    "image": "GlossyDreckletEgg.webp",
     "description": "Glossy Dreckos are nonhostile critters that graze on live Mealwood Plants and Bristle Blossoms.\n\nTheir backsides are covered in bioplastic scales that only grow in Hydrogen Gas climates.",
     "mass": 2000.0,
     "tags": [
@@ -200,7 +200,7 @@
     "id": "gnit_egg",
     "gameId": "MosquitoEgg",
     "name": "Gnit Egg",
-    "image": "Gnit_Egg.png",
+    "image": "Gnit_Egg.webp",
     "description": "Gnits are hostile airborne critters primarily bred as food for the carnivorous Lura Plants to produce Amber.\n\nTheir offspring must be exposed to Liquid in order to survive.",
     "mass": 1000.0,
     "dlc": [
@@ -211,7 +211,7 @@
     "id": "grubgrub_egg",
     "gameId": "DivergentWormEgg",
     "name": "Grubgrub Egg",
-    "image": "GrubgrubEgg.png",
+    "image": "GrubgrubEgg.webp",
     "description": "Grubgrubs form symbiotic relationships with plants, especially Grubfruit Plants, and instinctually tend to them.\n\nGrubgrubs are closely related to Sweetles.",
     "mass": 2000.0,
     "dlc": [
@@ -225,7 +225,7 @@
     "id": "gulp_fish_egg",
     "gameId": "PacuCleanerEgg",
     "name": "Gulp Fish Egg",
-    "image": "GulpFryEgg.png",
+    "image": "GulpFryEgg.webp",
     "description": "Gulp Fishes are aquatic critters who inhabit cold liquid pools.\n\nTheir gills filter Polluted Water into Water.",
     "mass": 750.0,
     "tags": [
@@ -236,7 +236,7 @@
     "id": "hatch_egg",
     "gameId": "HatchEgg",
     "name": "Hatch Egg",
-    "image": "HatchlingEgg.png",
+    "image": "HatchlingEgg.webp",
     "description": "Hatches excrete solid Coal as waste and may be uncovered by digging up Buried Objects.",
     "mass": 2000.0,
     "tags": [
@@ -247,7 +247,7 @@
     "id": "jawbo_egg",
     "gameId": "PrehistoricPacuEgg",
     "name": "Jawbo Egg",
-    "image": "Jawbo_Egg.png",
+    "image": "Jawbo_Egg.webp",
     "description": "Jawbos are carnivorous aquatic critters that feed on Pacus and produce Rust.\n\nThey pose no danger to Duplicants.",
     "mass": 3000.0,
     "dlc": [
@@ -261,7 +261,7 @@
     "id": "longhair_slickster_egg",
     "gameId": "OilfloaterDecorEgg",
     "name": "Longhair Slickster Egg",
-    "image": "LonghairLarvaEgg.png",
+    "image": "LonghairLarvaEgg.webp",
     "description": "Longhair Slicksters are friendly critters that consume Oxygen and thrive in close contact with Duplicant companions.\n\nLonghairs have extremely beautiful and luxurious coats.",
     "mass": 2000.0,
     "tags": [
@@ -272,7 +272,7 @@
     "id": "lumb_egg",
     "gameId": "StegoEgg",
     "name": "Lumb Egg",
-    "image": "Lumb_Egg.png",
+    "image": "Lumb_Egg.webp",
     "description": "Lumbs are non-hostile critters that subsist on Ovagro vines and excrete Peat.\n\nWhen they stomp heavily near plants, the commotion causes harvestable items to fall to the ground.",
     "mass": 8000.0,
     "dlc": [
@@ -286,7 +286,7 @@
     "id": "merpip_egg",
     "gameId": "SquirrelAquaticEgg",
     "name": "Merpip Egg",
-    "image": "MerpipEgg.png",
+    "image": "MerpipEgg.webp",
     "description": "Merpips are nonhostile aquatic critters that subsist on Caviar and Critter Molt.\n\nThey are known to bury aquatic plant Seeds in Liquid environments whenever they can find a suitable area with enough space.",
     "mass": 2000.0,
     "dlc": [
@@ -300,7 +300,7 @@
     "id": "molten_slickster_egg",
     "gameId": "OilfloaterHighTempEgg",
     "name": "Molten Slickster Egg",
-    "image": "MoltenLarvaEgg.png",
+    "image": "MoltenLarvaEgg.webp",
     "description": "Molten Slicksters are slimy critters that consume Carbon Dioxide and exude Petroleum.",
     "mass": 2000.0,
     "tags": [
@@ -311,7 +311,7 @@
     "id": "oakshell_roe",
     "gameId": "CrabWoodEgg",
     "name": "Oakshell Roe",
-    "image": "OakshellRoe.png",
+    "image": "OakshellRoe.webp",
     "description": "Oakshells are nonhostile critters unless their eggs are nearby.\n\nThey eat Polluted Dirt, Slime and Rot Piles.\n\nThe shells they leave behind after molting can be crushed into Wood.\n\nOakshells thrive in Ethanol.",
     "mass": 2000.0,
     "tags": [
@@ -322,7 +322,7 @@
     "id": "orehull_egg",
     "gameId": "SeaTurtleEgg",
     "name": "Orehull Egg",
-    "image": "OrehullEgg.png",
+    "image": "OrehullEgg.webp",
     "description": "Orehulls are shy aquatic critters that eat Kelpoles and excrete Polluted Mud.\n\nThey can be sheared for Iron Ore.",
     "mass": 3000.0,
     "dlc": [
@@ -336,7 +336,7 @@
     "id": "pacu_egg",
     "gameId": "PacuEgg",
     "name": "Pacu Egg",
-    "image": "PacuEgg.png",
+    "image": "PacuEgg.webp",
     "description": "Pacus are aquatic creatures that can live in any liquid, such as Water or Polluted Water.\n\nEvery organism in the known universe finds the Pacu extremely delicious.",
     "mass": 750.0,
     "tags": [
@@ -347,7 +347,7 @@
     "id": "pip_egg",
     "gameId": "SquirrelEgg",
     "name": "Pip Egg",
-    "image": "PipEgg.png",
+    "image": "PipEgg.webp",
     "description": "Pips are pesky, nonhostile critters that subsist on Thimble Reeds and Arbor Tree branches.\n\nThey are known to bury Seeds in the ground whenever they can find a suitable area with enough space.",
     "mass": 2000.0,
     "tags": [
@@ -358,7 +358,7 @@
     "id": "plug_slug_egg",
     "gameId": "StaterpillarEgg",
     "name": "Plug Slug Egg",
-    "image": "PlugSlugEgg.png",
+    "image": "PlugSlugEgg.webp",
     "description": "Plug Slugs are dynamic creatures that generate electrical Power during the night.\n\nTheir power can be harnessed by leaving an exposed wire near areas where they like to sleep.",
     "mass": 2000.0,
     "dlc": [
@@ -372,7 +372,7 @@
     "id": "pokeshell_roe",
     "gameId": "CrabEgg",
     "name": "Pokeshell Roe",
-    "image": "PokeshellRoe.png",
+    "image": "PokeshellRoe.webp",
     "description": "Pokeshells are nonhostile critters unless their eggs are nearby.\n\nThey eat Polluted Dirt and Rot Piles.\n\nThe shells they leave behind after molting can be crushed into Lime.",
     "mass": 2000.0,
     "tags": [
@@ -383,7 +383,7 @@
     "id": "puft_egg",
     "gameId": "PuftEgg",
     "name": "Puft Egg",
-    "image": "PuftletEgg.png",
+    "image": "PuftletEgg.webp",
     "description": "Pufts are non-aggressive critters that excrete lumps of Slime with each breath.",
     "mass": 500.0,
     "tags": [
@@ -394,7 +394,7 @@
     "id": "puft_prince_egg",
     "gameId": "PuftAlphaEgg",
     "name": "Puft Prince Egg",
-    "image": "PuftletPrinceEgg.png",
+    "image": "PuftletPrinceEgg.webp",
     "description": "The Puft Prince is a lazy critter that excretes little Solid lumps of whatever it has been breathing.",
     "mass": 500.0,
     "tags": [
@@ -405,7 +405,7 @@
     "id": "radiant_bug_egg",
     "gameId": "LightBugCrystalEgg",
     "name": "Radiant Bug Egg",
-    "image": "RadiantNymphEgg.png",
+    "image": "RadiantNymphEgg.webp",
     "description": "Radiant Bugs emit an extra-bright Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
     "mass": 1000.0,
     "tags": [
@@ -416,7 +416,7 @@
     "id": "regal_bammoth_egg",
     "gameId": "GoldBellyEgg",
     "name": "Regal Bammoth Egg",
-    "image": "RegalBamminiEgg.png",
+    "image": "RegalBamminiEgg.webp",
     "description": "Regal Bammoths are nonhostile creatures that subsist on Plume Squash and Nosh Beans.\n\nTheir ornate crests grow only when they are fed Squash Fries.",
     "mass": 8000.0,
     "dlc": [
@@ -430,7 +430,7 @@
     "id": "rhex_egg",
     "gameId": "RaptorEgg",
     "name": "Rhex Egg",
-    "image": "Rhex_Egg.png",
+    "image": "Rhex_Egg.webp",
     "description": "Rhexes are carnivorous critters that feed on smaller Critters and produce Brine Ice.\n\nTheir tailfeathers can be shorn for Feather Fiber used in Clothing production.",
     "mass": 8000.0,
     "dlc": [
@@ -444,7 +444,7 @@
     "id": "royal_bug_egg",
     "gameId": "LightBugPurpleEgg",
     "name": "Royal Bug Egg",
-    "image": "RoyalNymphEgg.png",
+    "image": "RoyalNymphEgg.webp",
     "description": "Royal Bugs emit a soft purple Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
     "mass": 1000.0,
     "tags": [
@@ -455,7 +455,7 @@
     "id": "sage_hatch_egg",
     "gameId": "HatchVeggieEgg",
     "name": "Sage Hatch Egg",
-    "image": "SageHatchlingEgg.png",
+    "image": "SageHatchlingEgg.webp",
     "description": "Sage Hatches excrete solid Coal as waste and enjoy burrowing into the ground.",
     "mass": 2000.0,
     "tags": [
@@ -466,7 +466,7 @@
     "id": "sanishell_roe",
     "gameId": "CrabFreshWaterEgg",
     "name": "Sanishell Roe",
-    "image": "SanishellRoe.png",
+    "image": "SanishellRoe.webp",
     "description": "Sanishells are nonhostile critters unless their eggs are nearby.\n\nThey thrive in Water and eliminate Germs from any liquid they inhabit.\n\nThey eat Polluted Dirt, Slime and Rot Piles.",
     "mass": 2000.0,
     "tags": [
@@ -477,7 +477,7 @@
     "id": "seaquine_egg",
     "gameId": "SeaHorseEgg",
     "name": "Seaquine Egg",
-    "image": "SeaquineEgg.png",
+    "image": "SeaquineEgg.webp",
     "description": "Seaquines are aquatic critters that live in liquid pools.\n\nThey feed on Pearl and produce Ovolene at the Aquatic Milking Station when Happy.",
     "mass": 2000.0,
     "dlc": [
@@ -491,7 +491,7 @@
     "id": "shatter_flox_egg",
     "gameId": "GlassDeerEgg",
     "name": "Shatter Flox Egg",
-    "image": "ShatterFloxEgg.png",
+    "image": "ShatterFloxEgg.webp",
     "description": "Shatter Floxes are nonhostile critters that can subsist on Bristle Blossom and Pikeapple Bush.\n\nTheir shearable Glass antlers grow only when they are fed Abyssalite.",
     "mass": 2000.0,
     "dlc": [
@@ -505,7 +505,7 @@
     "id": "shine_bug_egg",
     "gameId": "LightBugEgg",
     "name": "Shine Bug Egg",
-    "image": "ShineNymphEgg.png",
+    "image": "ShineNymphEgg.webp",
     "description": "Shine Bugs emit a soft Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
     "mass": 1000.0,
     "tags": [
@@ -516,7 +516,7 @@
     "id": "shove_vole_egg",
     "gameId": "MoleEgg",
     "name": "Shove Vole Egg",
-    "image": "ShoveVoleEgg.png",
+    "image": "ShoveVoleEgg.webp",
     "description": "Shove Voles are burrowing critters that eat the Regolith collected on terrestrial surfaces.\n\nThey cannot burrow through Refined Metals.",
     "mass": 2000.0,
     "tags": [
@@ -527,7 +527,7 @@
     "id": "slickster_egg",
     "gameId": "OilfloaterEgg",
     "name": "Slickster Egg",
-    "image": "SlicksterEgg.png",
+    "image": "SlicksterEgg.webp",
     "description": "Slicksters are slimy critters that consume Carbon Dioxide and exude Crude Oil.",
     "mass": 2000.0,
     "tags": [
@@ -538,7 +538,7 @@
     "id": "slogo_egg",
     "gameId": "SnailEgg",
     "name": "Slogo Egg",
-    "image": "SlogoEgg.png",
+    "image": "SlogoEgg.webp",
     "description": "Slogos are nonhostile critters that consume Salt and excrete Dirt.\n\nThe shells they leave behind after molting can be crushed into Lime.\n\nThey also leave large amounts of Mucin in their wake.",
     "mass": 500.0,
     "dlc": [
@@ -552,7 +552,7 @@
     "id": "smog_slug_egg",
     "gameId": "StaterpillarGasEgg",
     "name": "Smog Slug Egg",
-    "image": "SmogSlugEgg.png",
+    "image": "SmogSlugEgg.webp",
     "description": "Smog Slugs are porous creatures that draw in unbreathable Gases during the day.\n\nAt night, they sleep near exposed Gas Pipes, where they deposit their cache.",
     "mass": 2000.0,
     "dlc": [
@@ -566,7 +566,7 @@
     "id": "smooth_hatch_egg",
     "gameId": "HatchMetalEgg",
     "name": "Smooth Hatch Egg",
-    "image": "SmoothHatchlingEgg.png",
+    "image": "SmoothHatchlingEgg.webp",
     "description": "Smooth Hatches enjoy burrowing into the ground and excrete Refined Metal when fed Metal Ore.",
     "mass": 2000.0,
     "tags": [
@@ -577,7 +577,7 @@
     "id": "spigot_seal_egg",
     "gameId": "SealEgg",
     "name": "Spigot Seal Egg",
-    "image": "SpigotPupEgg.png",
+    "image": "SpigotPupEgg.webp",
     "description": "Spigot Seals are charismatic creatures who produce Ethanol.\n\nThey eat Sucrose, and drink Nectar straight from the Bonbon Tree.",
     "mass": 2000.0,
     "dlc": [
@@ -591,7 +591,7 @@
     "id": "sponge_slug_egg",
     "gameId": "StaterpillarLiquidEgg",
     "name": "Sponge Slug Egg",
-    "image": "SpongeSlugEgg.png",
+    "image": "SpongeSlugEgg.webp",
     "description": "Sponge Slugs are thirsty creatures that soak up Liquids during the day.\n\nThey deposit their stored Liquids into the exposed Liquid Pipes they sleep next to at night.",
     "mass": 2000.0,
     "dlc": [
@@ -605,7 +605,7 @@
     "id": "squeaky_puft_egg",
     "gameId": "PuftBleachstoneEgg",
     "name": "Squeaky Puft Egg",
-    "image": "SqueakyPuftletEgg.png",
+    "image": "SqueakyPuftletEgg.webp",
     "description": "Squeaky Pufts are non-aggressive critters that excrete lumps of Bleach Stone with each breath.",
     "mass": 500.0,
     "tags": [
@@ -616,7 +616,7 @@
     "id": "stone_hatch_egg",
     "gameId": "HatchHardEgg",
     "name": "Stone Hatch Egg",
-    "image": "StoneHatchlingEgg.png",
+    "image": "StoneHatchlingEgg.webp",
     "description": "Stone Hatches excrete solid Coal as waste and enjoy burrowing into the ground.",
     "mass": 2000.0,
     "tags": [
@@ -627,7 +627,7 @@
     "id": "sun_bug_egg",
     "gameId": "LightBugOrangeEgg",
     "name": "Sun Bug Egg",
-    "image": "SunNymphEgg.png",
+    "image": "SunNymphEgg.webp",
     "description": "Sun Bugs emit a soft orange Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
     "mass": 1000.0,
     "tags": [
@@ -638,7 +638,7 @@
     "id": "sweetle_egg",
     "gameId": "DivergentBeetleEgg",
     "name": "Sweetle Egg",
-    "image": "SweetleEgg.png",
+    "image": "SweetleEgg.webp",
     "description": "Sweetles are nonhostile critters that excrete large amounts of Sucrose.\n\nThey are closely related to the Grubgrub and exhibit similar, albeit less effective farming behaviors.",
     "mass": 2000.0,
     "dlc": [
@@ -652,7 +652,7 @@
     "id": "tropical_pacu_egg",
     "gameId": "PacuTropicalEgg",
     "name": "Tropical Pacu Egg",
-    "image": "TropicalFryEgg.png",
+    "image": "TropicalFryEgg.webp",
     "description": "Tropical Pacus are aquatic critters who inhabit warm liquid pools.\n\nTheir vibrant colors provide a significant Decor boost to their environment.",
     "mass": 750.0,
     "tags": [

@@ -1,6 +1,6 @@
-import { renderCanvas } from './pages/canvas.js?v=9';
-import { renderRecipes } from './pages/recipes.js?v=15';
-import { renderCalculator } from './pages/calculator.js?v=15';
+import { renderCanvas } from './pages/canvas.js?v=10';
+import { renderRecipes } from './pages/recipes.js?v=16';
+import { renderCalculator } from './pages/calculator.js?v=16';
 
 const routes = {
     '/': renderRecipes,

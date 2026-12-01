@@ -2,16 +2,16 @@
   {
     "id": "cool",
     "name": "cool",
-    "image": "cool.png"
+    "image": "cool.webp"
   },
   {
     "id": "emit",
     "name": "emit",
-    "image": "emit.png"
+    "image": "emit.webp"
   },
   {
     "id": "heat",
     "name": "heat",
-    "image": "heat.png"
+    "image": "heat.webp"
   }
 ]

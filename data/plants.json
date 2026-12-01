@@ -3,7 +3,7 @@
     "id": "alveo_vera",
     "gameId": "BlueGrass",
     "name": "Alveo Vera",
-    "image": "AlveoVera.png",
+    "image": "AlveoVera.webp",
     "description": "Alveo Veras consume Carbon Dioxide and Ice, and form harvestable Oxylite deposits.",
     "dlc": [
       "DLC2_ID"
@@ -13,21 +13,21 @@
     "id": "arbor_tree",
     "gameId": "ForestTree",
     "name": "Arbor Tree",
-    "image": "ArborTree.png",
+    "image": "ArborTree.webp",
     "description": "Arbor Trees grow Arbor Tree Branches and can be harvested for Wood."
   },
   {
     "id": "balm_lily",
     "gameId": "SwampLily",
     "name": "Balm Lily",
-    "image": "BalmLily.png",
+    "image": "BalmLily.webp",
     "description": "Balm Lilies produce Balm Lily Flower, a lovely bloom with medicinal properties."
   },
   {
     "id": "bliss_burst",
     "gameId": "Cylindrica",
     "name": "Bliss Burst",
-    "image": "BlissBurst.png",
+    "image": "BlissBurst.webp",
     "description": "Bliss Bursts release an explosion of Decor into otherwise dull environments.",
     "dlc": [
       "EXPANSION1_ID"
@@ -37,14 +37,14 @@
     "id": "bluff_briar",
     "gameId": "PrickleGrass",
     "name": "Bluff Briar",
-    "image": "BluffBriar.png",
+    "image": "BluffBriar.webp",
     "description": "Bluff Briars exude pheromones causing critters to view them as especially beautiful."
   },
   {
     "id": "bog_bucket",
     "gameId": "SwampHarvestPlant",
     "name": "Bog Bucket",
-    "image": "BogBucket.png",
+    "image": "BogBucket.webp",
     "description": "Bog Buckets produce juicy, sweet Bog Jellies for Food.",
     "dlc": [
       "EXPANSION1_ID"
@@ -54,7 +54,7 @@
     "id": "bonbon_tree",
     "gameId": "SpaceTree",
     "name": "Bonbon Tree",
-    "image": "BonbonTree.png",
+    "image": "BonbonTree.webp",
     "description": "Bonbon Tree branches synthesize Light to produce Nectar.\n\nBranches can be harvested for Wood.\n\nBonbon Trees can shed most environmental debris, and rarely become entombed.",
     "dlc": [
       "DLC2_ID"
@@ -64,21 +64,21 @@
     "id": "bristle_blossom",
     "gameId": "PrickleFlower",
     "name": "Bristle Blossom",
-    "image": "BristleBlossom.png",
+    "image": "BristleBlossom.webp",
     "description": "Bristle Blossoms produce Bristle Berry, a prickly edible bud."
   },
   {
     "id": "buddy_bud",
     "gameId": "BulbPlant",
     "name": "Buddy Bud",
-    "image": "BuddyBud.png",
+    "image": "BuddyBud.webp",
     "description": "Buddy Buds are leafy plants that have a positive effect on Morale, much like a friend."
   },
   {
     "id": "bulbloom",
     "gameId": "Bulbloom",
     "name": "Bulbloom",
-    "image": "Bulbloom.png",
+    "image": "Bulbloom.webp",
     "description": "Bulblooms emit a bioluminescent Light that enhances Decor.",
     "dlc": [
       "DLC5_ID"
@@ -88,14 +88,14 @@
     "id": "buried_muckroot",
     "gameId": "BasicForagePlantPlanted",
     "name": "Buried Muckroot",
-    "image": "BuriedMuckroot.png",
+    "image": "BuriedMuckroot.webp",
     "description": "Muckroots are incapable of propagating but can be harvested for a single Food serving."
   },
   {
     "id": "clampum",
     "gameId": "Clam",
     "name": "Clampum",
-    "image": "Clampum.png",
+    "image": "Clampum.webp",
     "description": "Clampums are aquatic bivalves that transform Sand into Pearl.\n\nDue to their size, they can only be planted in a Wide Hydroponic Farm.",
     "dlc": [
       "DLC5_ID"
@@ -105,14 +105,14 @@
     "id": "dasha_saltvine",
     "gameId": "SaltPlant",
     "name": "Dasha Saltvine",
-    "image": "DashaSaltvine.png",
+    "image": "DashaSaltvine.webp",
     "description": "Dasha Saltvines consume small amounts of Chlorine Gas and form sodium deposits as they grow, producing harvestable Salt."
   },
   {
     "id": "dew_dripper",
     "gameId": "DewDripperPlant",
     "name": "Dew Dripper",
-    "image": "Dew_Dripper.png",
+    "image": "Dew_Dripper.webp",
     "description": "Dew Drippers produce Dewdrips that can be crushed into Brackene.",
     "dlc": [
       "DLC4_ID"
@@ -122,14 +122,14 @@
     "id": "dusk_cap",
     "gameId": "MushroomPlant",
     "name": "Dusk Cap",
-    "image": "DuskCap.png",
+    "image": "DuskCap.webp",
     "description": "Dusk Caps produce Mushrooms, fungal growths that can be harvested for Food."
   },
   {
     "id": "experiment_52b",
     "gameId": "SapTree",
     "name": "Experiment 52B",
-    "image": "Experiment52B.png",
+    "image": "Experiment52B.webp",
     "description": "A Sap-producing cybernetic tree that shows signs of sentience.\n\nIt is rooted firmly in place, and is waiting for some brave soul to bring it food.",
     "dlc": [
       "EXPANSION1_ID"
@@ -139,7 +139,7 @@
     "id": "flue_coral",
     "gameId": "OxyCoral",
     "name": "Flue Coral",
-    "image": "FlueCoral.png",
+    "image": "FlueCoral.webp",
     "description": "Flue Corals are aquatic organisms that use Light to produce Oxygen.\n\nDue to their size, they can only be planted in a Wide Hydroponic Farm.",
     "dlc": [
       "DLC5_ID"
@@ -149,14 +149,14 @@
     "id": "gas_grass",
     "gameId": "GasGrass",
     "name": "Gas Grass",
-    "image": "GasGrass.png",
+    "image": "GasGrass.webp",
     "description": "Gas Grass is an alien lifeform tentatively categorized as a \"plant.\"\n\nIt can be harvested for Plant Husk or eaten as-is by Moos."
   },
   {
     "id": "grubfruit_plant",
     "gameId": "SuperWormPlant",
     "name": "Grubfruit Plant",
-    "image": "GrubfruitPlant.png",
+    "image": "GrubfruitPlant.webp",
     "description": "A Grubfruit Plant that has flourished after being tended by a Divergent critter.\n\nIt will produce high quality Grubfruits.",
     "dlc": [
       "EXPANSION1_ID"
@@ -166,7 +166,7 @@
     "id": "gum_palm",
     "gameId": "DewPalm",
     "name": "Gum Palm",
-    "image": "GumPalm.png",
+    "image": "GumPalm.webp",
     "description": "Gum Palms can be harvested for Gum Wood, which can be processed into Latex at the Plant Pulverizer.\n\nDue to their size, they can only be planted in a Wide Hydroponic Farm.",
     "dlc": [
       "DLC5_ID"
@@ -176,14 +176,14 @@
     "id": "hexalent",
     "gameId": "ForestForagePlantPlanted",
     "name": "Hexalent",
-    "image": "Hexalent.png",
+    "image": "Hexalent.webp",
     "description": "Hexalents are incapable of propagating but can be harvested for a single, calorie dense Food serving."
   },
   {
     "id": "husha_cups",
     "gameId": "WaterCups",
     "name": "Husha Cups",
-    "image": "HushaCups.png",
+    "image": "HushaCups.webp",
     "description": "Husha Cups are Decorative Plants with a temper-cooling blue hue.\n\nTheir presence provides a Morale-boosting \"cup half-full\" energy.",
     "dlc": [
       "DLC5_ID"
@@ -193,7 +193,7 @@
     "id": "hydrocactus",
     "gameId": "FilterPlant",
     "name": "Hydrocactus",
-    "image": "Hydrocactus.png",
+    "image": "Hydrocactus.webp",
     "description": "Hydrocacti act as natural Water filters when given access to Sand.",
     "dlc": [
       "EXPANSION1_ID"
@@ -203,7 +203,7 @@
     "id": "idylla_flower",
     "gameId": "IceFlower",
     "name": "Idylla Flower",
-    "image": "IdyllaFlower.png",
+    "image": "IdyllaFlower.webp",
     "description": "Idyllas are Decorative Plants with soft, pompom-shaped blossoms.\n\nGazing dreamily at them has a positive effect on Morale.",
     "dlc": [
       "DLC2_ID"
@@ -213,14 +213,14 @@
     "id": "jumping_joya",
     "gameId": "CactusPlant",
     "name": "Jumping Joya",
-    "image": "JumpingJoya.png",
+    "image": "JumpingJoya.webp",
     "description": "Joyas are Decorative Plants that are colloquially said to make gardeners \"jump for joy\"."
   },
   {
     "id": "lura_plant",
     "gameId": "FlyTrapPlant",
     "name": "Lura Plant",
-    "image": "Lura_Plant.png",
+    "image": "Lura_Plant.webp",
     "description": "Lura plants are carnivorous plants that trap flying critters, such as Gnits.\n\nTheir digestive processes produce harvestable Amber.",
     "dlc": [
       "DLC4_ID"
@@ -230,14 +230,14 @@
     "id": "mealwood",
     "gameId": "BasicSingleHarvestPlant",
     "name": "Mealwood",
-    "image": "Mealwood.png",
+    "image": "Mealwood.webp",
     "description": "Mealwoods produce Meal Lice, an oddly wriggly grain that can be harvested for Food."
   },
   {
     "id": "megafrond",
     "gameId": "Dinofern",
     "name": "Megafrond",
-    "image": "Megafrond.png",
+    "image": "Megafrond.webp",
     "description": "Megafronds produce Megafrond Grain, an ancient grain that can be processed into Food.",
     "dlc": [
       "DLC4_ID"
@@ -247,7 +247,7 @@
     "id": "mellow_mallow",
     "gameId": "WineCups",
     "name": "Mellow Mallow",
-    "image": "MellowMallow.png",
+    "image": "MellowMallow.webp",
     "description": "Mellow Mallows heighten Decor and alleviate Stress with their calming color and cradle shape.",
     "dlc": [
       "EXPANSION1_ID"
@@ -257,7 +257,7 @@
     "id": "mimika_bud",
     "gameId": "ButterflyPlant",
     "name": "Mimika Bud",
-    "image": "Mimika_Bud.png",
+    "image": "Mimika_Bud.webp",
     "description": "Mimika Buds are self-harvesting plants that produce airborne Mimikas.\n\nMimikas boost growth for nearby Plants before hardening into Mimillet.",
     "dlc": [
       "DLC4_ID"
@@ -267,14 +267,14 @@
     "id": "mirth_leaf",
     "gameId": "LeafyPlant",
     "name": "Mirth Leaf",
-    "image": "MirthLeaf.png",
+    "image": "MirthLeaf.webp",
     "description": "Mirth Leaves sport a calm green hue known for alleviating Stress and improving Morale."
   },
   {
     "id": "mussel_sprout",
     "gameId": "MusselSprout",
     "name": "Mussel Sprout",
-    "image": "MusselSprout.png",
+    "image": "MusselSprout.webp",
     "description": "Mussel Sprouts are incapable of propagating but can be harvested for a single low quality Food serving.",
     "dlc": [
       "DLC5_ID"
@@ -284,14 +284,14 @@
     "id": "nosh_sprout",
     "gameId": "BeanPlant",
     "name": "Nosh Sprout",
-    "image": "NoshSprout.png",
+    "image": "NoshSprout.webp",
     "description": "Nosh Sprouts thrive in colder climates and produce edible Nosh Beans."
   },
   {
     "id": "ovagro_node",
     "gameId": "VineMother",
     "name": "Ovagro Node",
-    "image": "Ovagro_Node.png",
+    "image": "Ovagro_Node.webp",
     "description": "Ovagro Nodes are trellis plants that spread onto nearby available surfaces.\n\nA single Ovagro Node can support several Ovagro Vines without any increase in its Water requirements.",
     "dlc": [
       "DLC4_ID"
@@ -301,7 +301,7 @@
     "id": "ovagro_vine",
     "gameId": "VineBranch",
     "name": "Ovagro Vine",
-    "image": "OvagroVine.png",
+    "image": "OvagroVine.webp",
     "description": "Ovagro Vines are plants that produce edible Ovagro Fig.\n\nIf a vine is cut off from its Ovagro Node, it will perish.",
     "dlc": [
       "DLC4_ID"
@@ -311,14 +311,14 @@
     "id": "oxyfern",
     "gameId": "Oxyfern",
     "name": "Oxyfern",
-    "image": "Oxyfern.png",
+    "image": "Oxyfern.webp",
     "description": "Oxyferns absorb Carbon Dioxide Gas and exude breathable Oxygen."
   },
   {
     "id": "petta_pouf",
     "gameId": "FilamentPlant",
     "name": "Petta Pouf",
-    "image": "PettaPouf.png",
+    "image": "PettaPouf.webp",
     "description": "Petta Poufs are Decorative aquatic Plants.\n\nThe gentle touch of their blooms soothes passing Duplicants' nerves.",
     "dlc": [
       "DLC5_ID"
@@ -328,7 +328,7 @@
     "id": "pikeapple_bush",
     "gameId": "HardSkinBerryPlant",
     "name": "Pikeapple Bush",
-    "image": "PikeappleBush.png",
+    "image": "PikeappleBush.webp",
     "description": "Pikeapple bushes produce Pikeapple, a useful yet almost unbearably fragrant Food.",
     "dlc": [
       "DLC2_ID"
@@ -338,14 +338,14 @@
     "id": "pincha_pepperplant",
     "gameId": "SpiceVine",
     "name": "Pincha Pepperplant",
-    "image": "PinchaPepperplant.png",
+    "image": "PinchaPepperplant.webp",
     "description": "Pincha Pepperplants produce flavorful Pincha Peppernut for spicing Food."
   },
   {
     "id": "pinpoket",
     "gameId": "UrchinPlant",
     "name": "Pinpoket",
-    "image": "Pinpoket.png",
+    "image": "Pinpoket.webp",
     "description": "Pinpokets produce Pinpoki, which can be processed into Uni or Diamond.",
     "dlc": [
       "DLC5_ID"
@@ -355,7 +355,7 @@
     "id": "plume_squash_plant",
     "gameId": "CarrotPlant",
     "name": "Plume Squash Plant",
-    "image": "PlumeSquashPlant.png",
+    "image": "PlumeSquashPlant.webp",
     "description": "Plume Squashes are sweet, nutrient-rich tubers that can be harvested for Food.",
     "dlc": [
       "DLC2_ID"
@@ -365,7 +365,7 @@
     "id": "ring_rosebush",
     "gameId": "GardenDecorPlant",
     "name": "Ring Rosebush",
-    "image": "Ring_Rosebush.png",
+    "image": "Ring_Rosebush.webp",
     "description": "Ring Rosebushes are Decorative Plants that add a touch of whimsy wherever they are planted.",
     "dlc": [
       "DLC4_ID"
@@ -375,7 +375,7 @@
     "id": "saturn_critter_trap",
     "gameId": "CritterTrapPlant",
     "name": "Saturn Critter Trap",
-    "image": "SaturnCritterTrap.png",
+    "image": "SaturnCritterTrap.webp",
     "description": "Critter Traps are carnivorous plants that consume small-to-medium-sized critters and release Hydrogen Gas as waste.",
     "dlc": [
       "EXPANSION1_ID"
@@ -385,7 +385,7 @@
     "id": "seakomb",
     "gameId": "KelpPlant",
     "name": "Seakomb",
-    "image": "Seakomb.png",
+    "image": "Seakomb.webp",
     "description": "Seakombs consume Polluted Dirt.\n\nTheir leaves can be processed to extract Phyto Oil.",
     "dlc": [
       "DLC4_ID"
@@ -395,7 +395,7 @@
     "id": "sherberry_plant",
     "gameId": "IceCavesForagePlantPlanted",
     "name": "Sherberry Plant",
-    "image": "SherberryPlant.png",
+    "image": "SherberryPlant.webp",
     "description": "Sherberries are incapable of propagating, but can be harvested for a single Food serving.",
     "dlc": [
       "DLC2_ID"
@@ -405,14 +405,14 @@
     "id": "sleet_wheat",
     "gameId": "ColdWheat",
     "name": "Sleet Wheat",
-    "image": "SleetWheat.png",
+    "image": "SleetWheat.webp",
     "description": "Sleet Wheat produces Sleet Wheat Grain, a chilly grain that can be processed into Food."
   },
   {
     "id": "snactus",
     "gameId": "GardenForagePlantPlanted",
     "name": "Snactus",
-    "image": "Snactus.png",
+    "image": "Snactus.webp",
     "description": "Snacti are incapable of propagating but can be harvested for a single Food serving.",
     "dlc": [
       "DLC4_ID"
@@ -422,7 +422,7 @@
     "id": "sodicane",
     "gameId": "SaltySticksPlant",
     "name": "Sodicane",
-    "image": "Sodicane.png",
+    "image": "Sodicane.webp",
     "description": "Sodicane produces Salty Sticks, a sodium-rich Food that leaves Duplicants feeling quite parched.",
     "dlc": [
       "DLC5_ID"
@@ -432,7 +432,7 @@
     "id": "spindly_grubfruit_plant",
     "gameId": "WormPlant",
     "name": "Spindly Grubfruit Plant",
-    "image": "SpindlyGrubfruitPlant.png",
+    "image": "SpindlyGrubfruitPlant.webp",
     "description": "Spindly Grubfruit Plants produce Spindly Grubfruit for Food.\n\nIf it is tended by a Divergent critter, it will produce high quality fruits instead.",
     "dlc": [
       "EXPANSION1_ID"
@@ -442,14 +442,14 @@
     "id": "sporechid",
     "gameId": "EvilFlower",
     "name": "Sporechid",
-    "image": "Sporechid.png",
+    "image": "Sporechid.webp",
     "description": "Sporechids have an eerily alluring appearance to mask the fact that they host particularly nasty strain of brain fungus."
   },
   {
     "id": "starnacle",
     "gameId": "PlanktonCoral",
     "name": "Starnacle",
-    "image": "Starnacle.png",
+    "image": "Starnacle.webp",
     "description": "Starnacles are aquatic organisms that consume Coquina.\n\n Its Phosphorite build-up can be consumed by Beakons or harvested by Duplicants.",
     "dlc": [
       "DLC5_ID"
@@ -459,7 +459,7 @@
     "id": "swamp_chard",
     "gameId": "SwampForagePlantPlanted",
     "name": "Swamp Chard",
-    "image": "SwampChard.png",
+    "image": "SwampChard.webp",
     "description": "Swamp Chards are incapable of propagating but can be harvested for a single low quality and calorie dense Food serving.",
     "dlc": [
       "EXPANSION1_ID"
@@ -469,7 +469,7 @@
     "id": "sweatcorn_stalk",
     "gameId": "GardenFoodPlant",
     "name": "Sweatcorn Stalk",
-    "image": "Sweatcorn_Stalk.png",
+    "image": "Sweatcorn_Stalk.webp",
     "description": "Sweatcorn Stalks produce Sweatcorn, a crisp vegetable that can be harvested for Food.",
     "dlc": [
       "DLC4_ID"
@@ -479,14 +479,14 @@
     "id": "thimble_reed",
     "gameId": "BasicFabricPlant",
     "name": "Thimble Reed",
-    "image": "ThimbleReed.png",
+    "image": "ThimbleReed.webp",
     "description": "Thimble Reeds produce indescribably soft Reed Fiber for Clothing production."
   },
   {
     "id": "tower_kelp",
     "gameId": "SeaTree",
     "name": "Tower Kelp",
-    "image": "TowerKelp.png",
+    "image": "TowerKelp.webp",
     "description": "Tower Kelp is an aquatic plant that grows in temperate pools.\n\nIt can be harvested for Nori.",
     "dlc": [
       "DLC5_ID"
@@ -496,7 +496,7 @@
     "id": "tranquil_toes",
     "gameId": "ToePlant",
     "name": "Tranquil Toes",
-    "image": "TranquilToes.png",
+    "image": "TranquilToes.webp",
     "description": "Tranquil Toes improve Decor by giving their surroundings the visual equivalent of a foot rub.",
     "dlc": [
       "EXPANSION1_ID"
@@ -506,7 +506,7 @@
     "id": "tublia",
     "gameId": "TubeWorm",
     "name": "Tublia",
-    "image": "Tublia.png",
+    "image": "Tublia.webp",
     "description": "Tublias are aquatic organisms that sprout in Hot liquid environments.\n\nThey can be harvested for Plastic.",
     "dlc": [
       "DLC5_ID"
@@ -516,14 +516,14 @@
     "id": "waterweed",
     "gameId": "SeaLettuce",
     "name": "Waterweed",
-    "image": "Waterweed.png",
+    "image": "Waterweed.webp",
     "description": "Waterweeds thrive in liquid environments and can be harvested for fresh, edible Lettuce."
   },
   {
     "id": "wheezewort",
     "gameId": "ColdBreather",
     "name": "Wheezewort",
-    "image": "Wheezewort.png",
+    "image": "Wheezewort.webp",
     "description": "Wheezeworts can be planted in Planter Boxes, Farm Tiles or Hydroponic Farms, and absorb Heat by respiring through their porous outer membranes."
   }
 ]

@@ -3,7 +3,7 @@
     "id": "advanced_construction_booster",
     "gameId": "Booster_Op2",
     "name": "Advanced Construction Booster",
-    "image": "AdvancedConstructionBooster.png",
+    "image": "AdvancedConstructionBooster.webp",
     "description": "Grants a Bionic Duplicant mastery of infrastructural construction skills.",
     "dlc": [
       "DLC3_ID"
@@ -16,7 +16,7 @@
     "id": "advanced_medical_booster",
     "gameId": "Booster_Medicine1",
     "name": "Advanced Medical Booster",
-    "image": "Advanced_Medical_Booster.png",
+    "image": "Advanced_Medical_Booster.webp",
     "description": "Grants a Bionic Duplicant the ability to perform all doctoring errands.",
     "dlc": [
       "DLC3_ID"
@@ -29,14 +29,14 @@
     "id": "allergy_medication",
     "gameId": "Antihistamine",
     "name": "Allergy Medication",
-    "image": "AllergyMedication.png",
+    "image": "AllergyMedication.webp",
     "description": "Suppresses and prevents allergic reactions."
   },
   {
     "id": "applied_sciences_booster",
     "gameId": "Booster_Research3",
     "name": "Applied Sciences Booster",
-    "image": "Applied_Sciences_Booster.png",
+    "image": "Applied_Sciences_Booster.webp",
     "description": "Grants a Bionic Duplicant a deeply pragmatic approach to scientific research.",
     "dlc": [
       "DLC3_ID"
@@ -49,7 +49,7 @@
     "id": "astronomy_booster",
     "gameId": "Booster_Research2",
     "name": "Astronomy Booster",
-    "image": "Astronomy_Booster.png",
+    "image": "Astronomy_Booster.webp",
     "description": "Grants a Bionic Duplicant a keen grasp of science and usage of space-research buildings.",
     "dlc": [
       "DLC3_ID"
@@ -62,14 +62,14 @@
     "id": "atmo_suit",
     "gameId": "Atmo_Suit",
     "name": "Atmo Suit",
-    "image": "AtmoSuit.png",
+    "image": "AtmoSuit.webp",
     "description": "Supplies Duplicants with Oxygen in toxic and low breathability environments."
   },
   {
     "id": "atomic_power_bank",
     "gameId": "SelfChargingElectrobank",
     "name": "Atomic Power Bank",
-    "image": "Atomic_Power_Bank.png",
+    "image": "Atomic_Power_Bank.webp",
     "description": "A self-charging Power Bank made with Enriched Uranium.\n\nIt can power buildings via Large Dischargers or Compact Dischargers.\n\nIts low wattage and high Radioactivity make it unsuitable for Bionic Duplicant use.",
     "dlc": [
       "EXPANSION1_ID",
@@ -83,20 +83,20 @@
     "id": "balloon_friend",
     "gameId": "EquippableBalloon",
     "name": "Balloon Friend",
-    "image": "BalloonFriend.png"
+    "image": "BalloonFriend.webp"
   },
   {
     "id": "balm_lily_flower",
     "gameId": "SwampLilyFlower",
     "name": "Balm Lily Flower",
-    "image": "BalmLilyFlower.png",
+    "image": "BalmLilyFlower.webp",
     "description": "A medicinal flower that soothes most minor maladies.\n\nIt is exceptionally fragrant."
   },
   {
     "id": "bammoth_patty",
     "gameId": "IceBellyPoop",
     "name": "Bammoth Patty",
-    "image": "BammothPatty.png",
+    "image": "BammothPatty.webp",
     "description": "A little treat left behind by a very large critter.\n\nIt can be crushed to extract Phosphorite and Clay.",
     "dlc": [
       "DLC2_ID"
@@ -106,7 +106,7 @@
     "id": "basic_rad_pill",
     "gameId": "BasicRadPill",
     "name": "Basic Rad Pill",
-    "image": "BasicRadPill.png",
+    "image": "BasicRadPill.webp",
     "description": "Increases a Duplicant's natural radiation absorption rate.",
     "dlc": [
       "EXPANSION1_ID"
@@ -116,28 +116,28 @@
     "id": "biobot",
     "gameId": "MorbRover",
     "name": "Biobot",
-    "image": "Biobot.png",
+    "image": "Biobot.webp",
     "description": "A Pathogen-Fueled Extravehicular Geo-Exploratory Guidebot (model Y), aka \"P.E.G.G.Y.\"\n\nIt can be assigned basic building tasks and digging duties in hazardous environments."
   },
   {
     "id": "blastshot",
     "gameId": "MissileBasic",
     "name": "Blastshot",
-    "image": "Blastshot.png",
+    "image": "Blastshot.webp",
     "description": "An explosive projectile designed to defend against meteor showers.\n\nMust be launched by a Meteor Blaster."
   },
   {
     "id": "brawny_spice",
     "gameId": "STRENGTH_SPICE",
     "name": "Brawny Spice",
-    "image": "BrawnySpice.png",
+    "image": "BrawnySpice.webp",
     "description": "Grants +3 Strength when applied at the Spice Grinder."
   },
   {
     "id": "carved_lumen_quartz",
     "gameId": "PinkRockCarved",
     "name": "Carved Lumen Quartz",
-    "image": "CarvedLumenQuartz.png",
+    "image": "CarvedLumenQuartz.webp",
     "description": "A Duplicant has carved this Lumen quartz in a way that really maximizes its Decor value and brightness.",
     "dlc": [
       "DLC2_ID"
@@ -147,7 +147,7 @@
     "id": "construction_booster",
     "gameId": "Booster_Construct1",
     "name": "Construction Booster",
-    "image": "Construction_Booster.png",
+    "image": "Construction_Booster.webp",
     "description": "Grants a Bionic Duplicant the ability to build fast, and demolish buildings that others cannot.",
     "dlc": [
       "DLC3_ID"
@@ -160,7 +160,7 @@
     "id": "crop_tending_booster",
     "gameId": "Booster_Farm1",
     "name": "Crop Tending Booster",
-    "image": "Crop_Tending_Booster.png",
+    "image": "Crop_Tending_Booster.webp",
     "description": "Grants a Bionic Duplicant unparalleled farming and botanical analysis skills.",
     "dlc": [
       "DLC3_ID"
@@ -173,21 +173,21 @@
     "id": "curative_tablet",
     "gameId": "BasicCure",
     "name": "Curative Tablet",
-    "image": "CurativeTablet.png",
+    "image": "CurativeTablet.webp",
     "description": "A simple, easy-to-take remedy for minor germ-based diseases."
   },
   {
     "id": "custom_parts",
     "gameId": "MachineParts",
     "name": "Custom Parts",
-    "image": "CustomParts.png",
+    "image": "CustomParts.webp",
     "description": "Specialized Parts crafted by a professional engineer.\n\nJerry Rig machine buildings to increase their efficiency."
   },
   {
     "id": "data_bank",
     "gameId": "OrbitalResearchDatabank",
     "name": "Data Bank",
-    "image": "DataBank.png",
+    "image": "DataBank.webp",
     "description": "Raw Data that can be processed into Data Analysis Research points.",
     "dlc": [
       "EXPANSION1_ID"
@@ -197,7 +197,7 @@
     "id": "dewdrip",
     "gameId": "DewDrip",
     "name": "Dewdrip",
-    "image": "Dewdrip.png",
+    "image": "Dewdrip.webp",
     "description": "A crystallized blob of Brackene from the Dew Dripper.",
     "dlc": [
       "DLC4_ID"
@@ -207,7 +207,7 @@
     "id": "digging_booster",
     "gameId": "Booster_Dig1",
     "name": "Digging Booster",
-    "image": "Digging_Booster.png",
+    "image": "Digging_Booster.webp",
     "description": "Grants a Bionic Duplicant the skill required to dig hard things.",
     "dlc": [
       "DLC3_ID"
@@ -220,14 +220,14 @@
     "id": "dream_journal",
     "gameId": "DreamJournal",
     "name": "Dream Journal",
-    "image": "DreamJournal.png",
+    "image": "DreamJournal.webp",
     "description": "A hand-scrawled account of Pajama-induced dreams.\n\nCan be analyzed using a Somnium Synthesizer."
   },
   {
     "id": "dried_berry_pie",
     "gameId": "DehydratedBerryPie",
     "name": "Dried Berry Pie",
-    "image": "DriedBerryPie.png",
+    "image": "DriedBerryPie.webp",
     "description": "A dehydrated Mixed Berry Pie ration. It must be rehydrated in order to be considered Food.\n\nDry rations have no expiry date.",
     "dlc": [
       "EXPANSION1_ID"
@@ -240,7 +240,7 @@
     "id": "dried_curried_beans",
     "gameId": "DehydratedCurry",
     "name": "Dried Curried Beans",
-    "image": "DriedCurriedBeans.png",
+    "image": "DriedCurriedBeans.webp",
     "description": "A dehydrated Curried Beans ration. It must be rehydrated in order to be considered Food.\n\nDry rations have no expiry date.",
     "tags": [
       "dehydrated_food"
@@ -250,7 +250,7 @@
     "id": "dried_frost_burger",
     "gameId": "DehydratedFoodPackage",
     "name": "Dried Frost Burger",
-    "image": "DriedFrostBurger.png",
+    "image": "DriedFrostBurger.webp",
     "description": "A dehydrated Frost Burger ration. It must be rehydrated in order to be considered Food.\n\nDry rations have no expiry date.",
     "tags": [
       "dehydrated_food"
@@ -260,7 +260,7 @@
     "id": "dried_mushroom_quiche",
     "gameId": "DehydratedQuiche",
     "name": "Dried Mushroom Quiche",
-    "image": "DriedMushroomQuiche.png",
+    "image": "DriedMushroomQuiche.webp",
     "description": "A dehydrated Mushroom Quiche ration. It must be rehydrated in order to be considered Food.\n\nDry rations have no expiry date.",
     "tags": [
       "dehydrated_food"
@@ -270,7 +270,7 @@
     "id": "dried_mushroom_wrap",
     "gameId": "DehydratedMushroomWrap",
     "name": "Dried Mushroom Wrap",
-    "image": "DriedMushroomWrap.png",
+    "image": "DriedMushroomWrap.webp",
     "description": "A dehydrated Mushroom Wrap ration. It must be rehydrated in order to be considered Food.\n\nDry rations have no expiry date.",
     "tags": [
       "dehydrated_food"
@@ -280,7 +280,7 @@
     "id": "dried_pepper_bread",
     "gameId": "DehydratedSpiceBread",
     "name": "Dried Pepper Bread",
-    "image": "DriedPepperBread.png",
+    "image": "DriedPepperBread.webp",
     "description": "A dehydrated Pepper Bread ration. It must be rehydrated in order to be considered Food.\n\nDry rations have no expiry date.",
     "tags": [
       "dehydrated_food"
@@ -290,7 +290,7 @@
     "id": "dried_spicy_tofu",
     "gameId": "DehydratedSpicyTofu",
     "name": "Dried Spicy Tofu",
-    "image": "DriedSpicyTofu.png",
+    "image": "DriedSpicyTofu.webp",
     "description": "A dehydrated Spicy Tofu ration. It must be rehydrated in order to be considered Food.\n\nDry rations have no expiry date.",
     "tags": [
       "dehydrated_food"
@@ -300,7 +300,7 @@
     "id": "dried_stuffed_berry",
     "gameId": "DehydratedSalsa",
     "name": "Dried Stuffed Berry",
-    "image": "DriedStuffedBerry.png",
+    "image": "DriedStuffedBerry.webp",
     "description": "A dehydrated Stuffed Berry ration. It must be rehydrated in order to be considered Food.\n\nDry rations have no expiry date.",
     "tags": [
       "dehydrated_food"
@@ -310,7 +310,7 @@
     "id": "dried_surf_n_turf",
     "gameId": "DehydratedSurfAndTurf",
     "name": "Dried Surf'n'Turf",
-    "image": "DriedSurfnTurf.png",
+    "image": "DriedSurfnTurf.webp",
     "description": "A dehydrated Surf'n'Turf ration. It must be rehydrated in order to be considered Food.\n\nDry rations have no expiry date.",
     "tags": [
       "dehydrated_food"
@@ -320,7 +320,7 @@
     "id": "eco_power_bank",
     "gameId": "Electrobank",
     "name": "Eco Power Bank",
-    "image": "Eco_Power_Bank.png",
+    "image": "Eco_Power_Bank.webp",
     "description": "A rechargeable Power Bank.\n\nIt can power buildings via Large Dischargers or Compact Dischargers.\n\nDuplicants can produce new Eco Power Banks at the Soldering Station.\n\nMust be kept dry.",
     "dlc": [
       "DLC3_ID"
@@ -333,14 +333,14 @@
     "id": "egg_shell",
     "gameId": "EggShell",
     "name": "Egg Shell",
-    "image": "EggShell.png",
+    "image": "EggShell.webp",
     "description": "Can be crushed to produce Lime."
   },
   {
     "id": "empty_eco_power_bank",
     "gameId": "EmptyElectrobank",
     "name": "Empty Eco Power Bank",
-    "image": "EmptyEcoPowerBank.png",
+    "image": "EmptyEcoPowerBank.webp",
     "description": "A depleted Power Bank.\n\nIt must be recharged at a Power Bank Charger before it can be reused.",
     "dlc": [
       "DLC3_ID"
@@ -350,7 +350,7 @@
     "id": "engineering_booster",
     "gameId": "Booster_Op1",
     "name": "Engineering Booster",
-    "image": "EngineeringBooster.png",
+    "image": "EngineeringBooster.webp",
     "description": "Grants a Bionic Duplicant the skills requried to tinker and solder to their heart's content.",
     "dlc": [
       "DLC3_ID"
@@ -363,7 +363,7 @@
     "id": "extreme_digging_booster",
     "gameId": "Booster_Dig2",
     "name": "Extreme Digging Booster",
-    "image": "Extreme_Digging_Booster.png",
+    "image": "Extreme_Digging_Booster.webp",
     "description": "Grants a Bionic Duplicant the digging skill required to get through anything.",
     "dlc": [
       "DLC3_ID"
@@ -376,7 +376,7 @@
     "id": "feather_fiber",
     "gameId": "FeatherFabric",
     "name": "Feather Fiber",
-    "image": "Feather_Fiber.png",
+    "image": "Feather_Fiber.webp",
     "description": "A stalk of raw keratin used in the production of Clothing and textiles.",
     "dlc": [
       "DLC4_ID"
@@ -389,7 +389,7 @@
     "id": "flydo",
     "gameId": "FetchDrone",
     "name": "Flydo",
-    "image": "Flydo.png",
+    "image": "Flydo.webp",
     "description": "A programmable delivery robot.\n\nPicks up Solid objects for delivery to selected destinations.",
     "dlc": [
       "DLC3_ID"
@@ -399,14 +399,14 @@
     "id": "freshener_spice",
     "gameId": "PRESERVING_SPICE",
     "name": "Freshener Spice",
-    "image": "FreshenerSpice.png",
+    "image": "FreshenerSpice.webp",
     "description": "Slows food spoilage when applied at the Spice Grinder."
   },
   {
     "id": "gear_balm",
     "gameId": "LubricationStick",
     "name": "Gear Balm",
-    "image": "Gear_Balm.png",
+    "image": "Gear_Balm.webp",
     "description": "Provides a small amount of lubricating Gear Oil.\n\nCan be produced at the Apothecary.",
     "dlc": [
       "DLC3_ID"
@@ -419,7 +419,7 @@
     "id": "gildgo_molt",
     "gameId": "SnailIronShell",
     "name": "Gildgo Molt",
-    "image": "GildgoMolt.png",
+    "image": "GildgoMolt.webp",
     "description": "Can be crushed to produce Gold Amalgam.",
     "dlc": [
       "DLC5_ID"
@@ -432,7 +432,7 @@
     "id": "grilling_booster",
     "gameId": "Booster_Cook1",
     "name": "Grilling Booster",
-    "image": "Grilling_Booster.png",
+    "image": "Grilling_Booster.webp",
     "description": "Grants a Bionic Duplicant deliciously professional culinary skills.",
     "dlc": [
       "DLC3_ID"
@@ -445,21 +445,21 @@
     "id": "heat_cube",
     "gameId": "HeatCube",
     "name": "Heat Cube",
-    "image": "HeatCube.png",
+    "image": "HeatCube.webp",
     "description": "A cube that holds heat."
   },
   {
     "id": "immuno_booster",
     "gameId": "IntermediateBooster",
     "name": "Immuno Booster",
-    "image": "ImmunoBooster.png",
+    "image": "ImmunoBooster.webp",
     "description": "Significantly reduces the chance of becoming sick."
   },
   {
     "id": "intermediate_rad_pill",
     "gameId": "IntermediateRadPill",
     "name": "Intermediate Rad Pill",
-    "image": "IntermediateRadPill.png",
+    "image": "IntermediateRadPill.webp",
     "description": "Increases a Duplicant's natural radiation absorption rate.",
     "dlc": [
       "EXPANSION1_ID"
@@ -469,7 +469,7 @@
     "id": "interplanetary_payload",
     "gameId": "RailGunPayload",
     "name": "Interplanetary Payload",
-    "image": "InterplanetaryPayload.png",
+    "image": "InterplanetaryPayload.webp",
     "description": "Contains resources packed for interstellar shipping.\n\nCan be launched by a Interplanetary Launcher or unpacked with a Payload Opener.",
     "dlc": [
       "EXPANSION1_ID"
@@ -479,35 +479,35 @@
     "id": "intracosmic_blastshot",
     "gameId": "MissileLongRange",
     "name": "Intracosmic Blastshot",
-    "image": "IntracosmicBlastshot.png",
+    "image": "IntracosmicBlastshot.webp",
     "description": "A long-range explosive projectile that defends against distant space objects.\n\nMust be launched by Meteor Blaster."
   },
   {
     "id": "jet_suit",
     "gameId": "Jet_Suit",
     "name": "Jet Suit",
-    "image": "JetSuit.png",
+    "image": "JetSuit.webp",
     "description": "Supplies Duplicants with Oxygen in toxic and low breathability environments.\n\nAllows Duplicant flight."
   },
   {
     "id": "lead_suit",
     "gameId": "Lead_Suit",
     "name": "Lead Suit",
-    "image": "LeadSuit.png",
+    "image": "LeadSuit.webp",
     "description": "Supplies Duplicants with Oxygen in toxic and low breathability environments.\n\nProtects Duplicants from Radiation."
   },
   {
     "id": "machinist_spice",
     "gameId": "MACHINERY_SPICE",
     "name": "Machinist Spice",
-    "image": "MachinistSpice.png",
+    "image": "MachinistSpice.webp",
     "description": "Grants +3 Machinery when applied at the Spice Grinder."
   },
   {
     "id": "masterworks_art_booster",
     "gameId": "Booster_Art1",
     "name": "Masterworks Art Booster",
-    "image": "Masterworks_Art_Booster.png",
+    "image": "Masterworks_Art_Booster.webp",
     "description": "Grants a Bionic Duplicant flawless decorating skills.",
     "dlc": [
       "DLC3_ID"
@@ -520,14 +520,14 @@
     "id": "medical_pack",
     "gameId": "IntermediateCure",
     "name": "Medical Pack",
-    "image": "MedicalPack.png",
+    "image": "MedicalPack.webp",
     "description": "A doctor-administered cure for moderate ailments."
   },
   {
     "id": "metal_power_bank",
     "gameId": "DisposableElectrobank_RawMetal",
     "name": "Metal Power Bank",
-    "image": "Metal_Power_Bank.png",
+    "image": "Metal_Power_Bank.webp",
     "description": "A disposable Power Bank made with Metal Ore.\n\nIt can power buildings via Large Dischargers or Compact Dischargers.\n\nDuplicants can produce new Metal Power Banks at the Crafting Station.\n\nMust be kept dry.",
     "dlc": [
       "DLC3_ID"
@@ -541,21 +541,21 @@
     "id": "microchip",
     "gameId": "PowerStationTools",
     "name": "Microchip",
-    "image": "Microchip.png",
+    "image": "Microchip.webp",
     "description": "A specialized Microchip created by a professional engineer.\n\nTunes up Generators to increase their Power output.\n\nAlso used in the production of Boosters for Bionic Duplicants."
   },
   {
     "id": "micronutrient_fertilizer",
     "gameId": "FarmStationTools",
     "name": "Micronutrient Fertilizer",
-    "image": "MicronutrientFertilizer.png",
+    "image": "MicronutrientFertilizer.webp",
     "description": "Specialized Fertilizer mixed by a Duplicant with the Crop Tending Skill.\n\nIncreases the Growth Rate of one Plant."
   },
   {
     "id": "oakshell_molt",
     "gameId": "CrabWoodShell",
     "name": "Oakshell Molt",
-    "image": "OakshellMolt.png",
+    "image": "OakshellMolt.webp",
     "description": "Can be crushed to produce Wood.",
     "tags": [
       "merpip_diet_coquina"
@@ -565,28 +565,28 @@
     "id": "oxygen_mask",
     "gameId": "Oxygen_Mask",
     "name": "Oxygen Mask",
-    "image": "OxygenMask.png",
+    "image": "OxygenMask.webp",
     "description": "Supplies Duplicants with Oxygen in toxic and low breathability environments."
   },
   {
     "id": "pacu_treat",
     "gameId": "FishFood",
     "name": "Pacu Treat",
-    "image": "PacuTreat.png",
+    "image": "PacuTreat.webp",
     "description": "A gourmet loaf of ground seeds and Water, formulated to delight Pacus."
   },
   {
     "id": "pajamas",
     "gameId": "SleepClinicPajamas",
     "name": "Pajamas",
-    "image": "Pajamas.png",
+    "image": "Pajamas.webp",
     "description": "A soft, fleecy ticket to dreamland.\n\nHelps Duplicants fall asleep by reducing Stamina.\n\nEnables the wearer to dream and produce Dream Journals."
   },
   {
     "id": "piloting_booster",
     "gameId": "Booster_Pilot1",
     "name": "Piloting Booster",
-    "image": "Piloting_Booster.png",
+    "image": "Piloting_Booster.webp",
     "description": "Grants a Bionic Duplicant the expertise required to explore the skies in person.",
     "dlc": [
       "DLC3_ID"
@@ -599,7 +599,7 @@
     "id": "pinpoki",
     "gameId": "Urchin",
     "name": "Pinpoki",
-    "image": "Pinpoki.png",
+    "image": "Pinpoki.webp",
     "description": "Pinpoki are aquatic organisms grown in Pinpokets.\n\nThey can be processed into Diamond or Uni, or used as Decor.",
     "dlc": [
       "DLC5_ID"
@@ -609,28 +609,28 @@
     "id": "plant_husk",
     "gameId": "PlantFiber",
     "name": "Plant Husk",
-    "image": "Plant_Husk.png",
+    "image": "Plant_Husk.webp",
     "description": "A bundle of dried plant matter.\n\nIt can be eaten by Moos, or processed into fuel or building materials."
   },
   {
     "id": "plastic_gasket",
     "gameId": "PlasticGasket",
     "name": "Plastic Gasket",
-    "image": "Plastic_Gasket.png",
+    "image": "Plastic_Gasket.webp",
     "description": "A flexible Plastic seal, made at the Crafting Station.\n\nPrevents unwanted Liquid leakage."
   },
   {
     "id": "pokeshell_molt",
     "gameId": "CrabShell",
     "name": "Pokeshell Molt",
-    "image": "PokeshellMolt.png",
+    "image": "PokeshellMolt.webp",
     "description": "Can be crushed to produce Lime."
   },
   {
     "id": "power_bank_scrap",
     "gameId": "GarbageElectrobank",
     "name": "Power Bank Scrap",
-    "image": "Power_Bank_Scrap.png",
+    "image": "Power_Bank_Scrap.webp",
     "description": "A Power Bank that has reached the end of its lifetime.\n\nIt can be salvaged for Abyssalite at the Rock Crusher.",
     "dlc": [
       "DLC3_ID"
@@ -640,21 +640,21 @@
     "id": "primo_garb",
     "gameId": "CustomClothing",
     "name": "Primo Garb",
-    "image": "PrimoGarb.png",
+    "image": "PrimoGarb.webp",
     "description": "Increases Decor in a small area effect around the wearer"
   },
   {
     "id": "radbolts",
     "gameId": "HighEnergyParticle",
     "name": "Radbolts",
-    "image": "Radbolt.png",
+    "image": "Radbolt.webp",
     "description": "High-energy particles used by radbolt buildings and engines."
   },
   {
     "id": "ranching_booster",
     "gameId": "Booster_Ranch1",
     "name": "Ranching Booster",
-    "image": "Ranching_Booster.png",
+    "image": "Ranching_Booster.webp",
     "description": "Grants a Bionic Duplicant the skills required to care for Critters in every way.",
     "dlc": [
       "DLC3_ID"
@@ -667,7 +667,7 @@
     "id": "reed_fiber",
     "gameId": "BasicFabric",
     "name": "Reed Fiber",
-    "image": "ReedFiber.png",
+    "image": "ReedFiber.webp",
     "description": "A ball of raw cellulose used in the production of Clothing and textiles.",
     "tags": [
       "fiber"
@@ -677,7 +677,7 @@
     "id": "regal_bammoth_crest",
     "gameId": "GoldBellyCrown",
     "name": "Regal Bammoth Crest",
-    "image": "RegalBammothCrest.png",
+    "image": "RegalBammothCrest.webp",
     "description": "Can be crushed to produce Gold Amalgam.",
     "dlc": [
       "DLC2_ID"
@@ -687,7 +687,7 @@
     "id": "remote_worker",
     "gameId": "RemoteWorker",
     "name": "Remote Worker",
-    "image": "RemoteWorker.png",
+    "image": "RemoteWorker.webp",
     "description": "A remotely operated work robot.\n\nIt performs chores as instructed by a Remote Controller on the same planetoid.",
     "dlc": [
       "DLC3_ID"
@@ -697,7 +697,7 @@
     "id": "researching_booster",
     "gameId": "Booster_Research1",
     "name": "Researching Booster",
-    "image": "Researching_Booster.png",
+    "image": "Researching_Booster.webp",
     "description": "Grants a Bionic Duplicant the expertise required to study geysers and other advanced topics.",
     "dlc": [
       "DLC3_ID"
@@ -710,7 +710,7 @@
     "id": "rocket_debris",
     "gameId": "DebrisPayload",
     "name": "Rocket Debris",
-    "image": "RocketDebris.png",
+    "image": "RocketDebris.webp",
     "description": "Whatever is left over from a Rocket Self-Destruct can be recovered once it has crash-landed.",
     "dlc": [
       "EXPANSION1_ID"
@@ -720,7 +720,7 @@
     "id": "rocketeer_spice",
     "gameId": "PILOTING_SPICE",
     "name": "Rocketeer Spice",
-    "image": "RocketeerSpice.png",
+    "image": "RocketeerSpice.webp",
     "description": "Grants +3 Piloting when applied at the Spice Grinder.",
     "dlc": [
       "EXPANSION1_ID"
@@ -730,7 +730,7 @@
     "id": "rot_pile",
     "gameId": "RotPile",
     "name": "Rot Pile",
-    "image": "RotPile.png",
+    "image": "RotPile.webp",
     "description": "An inedible glop of former foodstuff.\n\nRot Piles break down into Polluted Dirt over time.",
     "tags": [
       "compostable",
@@ -741,7 +741,7 @@
     "id": "rover",
     "gameId": "ScoutRover",
     "name": "Rover",
-    "image": "Rover.png",
+    "image": "Rover.webp",
     "description": "A curious bot that can remotely explore new Planetoid locations.",
     "dlc": [
       "EXPANSION1_ID"
@@ -751,14 +751,14 @@
     "id": "rubber_boots",
     "gameId": "RubberBoots",
     "name": "Rubber Boots",
-    "image": "RubberBoots.png",
+    "image": "RubberBoots.webp",
     "description": "Protects the wearer from Soggy Feet and Slippery floors.\n\nEnables Bionic Duplicants to cross small puddles without Liquid Exposure damage."
   },
   {
     "id": "rubber_gasket",
     "gameId": "RubberGasket",
     "name": "Rubber Gasket",
-    "image": "Rubber_Gasket.png",
+    "image": "Rubber_Gasket.webp",
     "description": "A flexible Rubber seal, made at the Crafting Station.\n\nPrevents unwanted Liquid leakage.",
     "dlc": [
       "DLC5_ID"
@@ -768,7 +768,7 @@
     "id": "seakomb_leaf",
     "gameId": "Kelp",
     "name": "Seakomb Leaf",
-    "image": "Seakomb_Leaf.png",
+    "image": "Seakomb_Leaf.webp",
     "description": "The leaf of a Seakomb.\n\nIt can be processed into Phyto Oil or used as an ingredient in Allergy Medication.",
     "dlc": [
       "DLC4_ID"
@@ -778,14 +778,14 @@
     "id": "serum_vial",
     "gameId": "AdvancedCure",
     "name": "Serum Vial",
-    "image": "SerumVial.png",
+    "image": "SerumVial.webp",
     "description": "A doctor-administered cure for severe ailments."
   },
   {
     "id": "slogo_molt",
     "gameId": "SnailShell",
     "name": "Slogo Molt",
-    "image": "SlogoMolt.png",
+    "image": "SlogoMolt.webp",
     "description": "Can be crushed to produce Lime.",
     "dlc": [
       "DLC5_ID"
@@ -798,14 +798,14 @@
     "id": "snazzy_suit",
     "gameId": "Funky_Vest",
     "name": "Snazzy Suit",
-    "image": "SnazzySuit.png",
+    "image": "SnazzySuit.webp",
     "description": "Increases Decor in a small area effect around the wearer. Can be upgraded to Primo Garb at the Clothing Refashionator"
   },
   {
     "id": "strength_booster",
     "gameId": "Booster_Carry1",
     "name": "Strength Booster",
-    "image": "Strength_Booster.png",
+    "image": "Strength_Booster.webp",
     "description": "Grants a Bionic Duplicant increased carrying capacity and athletic prowess.",
     "dlc": [
       "DLC3_ID"
@@ -818,7 +818,7 @@
     "id": "suit_training_booster",
     "gameId": "Booster_Suits1",
     "name": "Suit Training Booster",
-    "image": "Suit_Training_Booster.png",
+    "image": "Suit_Training_Booster.webp",
     "description": "Enables a Bionic Duplicant to maximize durability of equipped Exosuits and maintain their runspeed.",
     "dlc": [
       "DLC3_ID"
@@ -831,14 +831,14 @@
     "id": "sweepy",
     "gameId": "SweepBot",
     "name": "Sweepy",
-    "image": "Sweepy.png",
+    "image": "Sweepy.webp",
     "description": "An automated sweeping robot.\n\nSweeps up Solid debris and Liquid spills and stores the material back in its Sweepy Dock."
   },
   {
     "id": "swim_hack_booster",
     "gameId": "Booster_Mod_Swim",
     "name": "Swim Hack Booster",
-    "image": "SwimHackBooster.png",
+    "image": "SwimHackBooster.webp",
     "description": "Overrides a Bionic Duplicant's safety protocols to enable swimming.\n\nWARNING:\nUsage stresses bionic systems and does not protect from liquid exposure.",
     "dlc": [
       "DLC3_ID"
@@ -848,21 +848,21 @@
     "id": "swimwear",
     "gameId": "DrySuit",
     "name": "Swimwear",
-    "image": "Swimwear.png",
+    "image": "Swimwear.webp",
     "description": "Protects the wearer from  Soggy Feet and Sopping Wet effects.\n\nEnables Bionic Duplicants to cross waist-deep pools without Liquid Exposure damage."
   },
   {
     "id": "table_salt",
     "gameId": "TableSalt",
     "name": "Table Salt",
-    "image": "TableSalt.png",
+    "image": "TableSalt.webp",
     "description": "A seasoning that Duplicants can add to their Food to boost Morale.\n\nDuplicants will automatically use Table Salt while sitting at a Mess Table during mealtime.\n\nOnly the finest grains are chosen."
   },
   {
     "id": "tallow_gear_balm",
     "gameId": "TallowLubricationStick",
     "name": "Tallow Gear Balm",
-    "image": "Tallow_Gear_Balm.png",
+    "image": "Tallow_Gear_Balm.webp",
     "description": "Provides a small amount of extra-silky lubricating Gear Oil.\n\nCan be produced at the Apothecary.",
     "dlc": [
       "DLC3_ID"
@@ -875,7 +875,7 @@
     "id": "tidying_booster",
     "gameId": "Booster_Tidy1",
     "name": "Tidying Booster",
-    "image": "Tidying_Booster.png",
+    "image": "Tidying_Booster.webp",
     "description": "Grants a Bionic Duplicant the full range of tidying skills, including blasting unwanted meteors out of the sky.",
     "dlc": [
       "DLC3_ID"
@@ -888,14 +888,14 @@
     "id": "tonic_root",
     "gameId": "GingerConfig",
     "name": "Tonic Root",
-    "image": "TonicRoot.png",
+    "image": "TonicRoot.webp",
     "description": "A chewy, fibrous rhizome with a fiery aftertaste."
   },
   {
     "id": "uranium_ore_power_bank",
     "gameId": "DisposableElectrobank_UraniumOre",
     "name": "Uranium Ore Power Bank",
-    "image": "Uranium_Ore_Power_Bank.png",
+    "image": "Uranium_Ore_Power_Bank.webp",
     "description": "A disposable Power Bank made with Uranium Ore.\n\nIt can power buildings via Large Dischargers or Compact Dischargers.\n\nDuplicants can produce new Uranium Ore Power Banks at the Crafting Station.\n\nMust be kept dry.",
     "dlc": [
       "EXPANSION1_ID",
@@ -910,49 +910,49 @@
     "id": "vacillator_recharge",
     "gameId": "GeneShufflerRecharge",
     "name": "Vacillator Recharge",
-    "image": "VacillatorRecharge.png",
+    "image": "VacillatorRecharge.webp",
     "description": "Replenishes one charge to a depleted Neural Vacillator."
   },
   {
     "id": "vitamin_chews",
     "gameId": "BasicBooster",
     "name": "Vitamin Chews",
-    "image": "VitaminChews.png",
+    "image": "VitaminChews.webp",
     "description": "Minorly reduces the chance of becoming sick."
   },
   {
     "id": "warm_coat",
     "gameId": "Warm_Vest",
     "name": "Warm Coat",
-    "image": "WarmCoat.png",
+    "image": "WarmCoat.webp",
     "description": "Protects the wearer from Cold by increasing insulation"
   },
   {
     "id": "worn_atmo_suit",
     "gameId": "Worn_Atmo_Suit",
     "name": "Worn Atmo Suit",
-    "image": "WornAtmoSuit.png",
+    "image": "WornAtmoSuit.webp",
     "description": "A worn out Atmo Suit.\n\nSuits can be repaired at an Exosuit Forge."
   },
   {
     "id": "worn_jet_suit",
     "gameId": "Worn_Jet_Suit",
     "name": "Worn Jet Suit",
-    "image": "WornJetSuit.png",
+    "image": "WornJetSuit.webp",
     "description": "A worn out Jet Suit.\n\nSuits can be repaired at an Exosuit Forge."
   },
   {
     "id": "worn_lead_suit",
     "gameId": "Worn_Lead_Suit",
     "name": "Worn Lead Suit",
-    "image": "WornLeadSuit.png",
+    "image": "WornLeadSuit.webp",
     "description": "A worn out Lead Suit.\n\nSuits can be repaired at an Exosuit Forge."
   },
   {
     "id": "worn_oxygen_mask",
     "gameId": "Worn_Oxygen_Mask",
     "name": "Worn Oxygen Mask",
-    "image": "WornOxygenMask.png",
+    "image": "WornOxygenMask.webp",
     "description": "A worn out Oxygen Mask.\n\nMasks can be repaired at a Crafting Station."
   }
 ]

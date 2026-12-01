@@ -1,4 +1,4 @@
-import { CanvasEngine } from '../canvas/engine.js';
+import { CanvasEngine } from '../canvas/engine.js?v=2';
 import { createElement } from '../utils.js?v=6';
 import { createSvgIcon } from '../icons.js?v=9';
 
@@ -34,13 +34,13 @@ export async function renderCanvas(container, path) {
     }, [createSvgIcon('link', 'btn-svg-icon')]);
 
     const toolbar = createElement('div', { id: 'toolbar', class: 'canvas-toolbar' }, [
-        createToolButton('solid', 'Solid Tile', createToolSprite('/images/Tile.png', 'Solid Tile'), true),
-        createToolButton('sweeper', 'Auto-Sweeper', createToolSprite('/images/AutoSweeper.png', 'Auto-Sweeper')),
-        createToolButton('building', 'Building', createToolSprite('/images/StorageBin.png', 'Building')),
+        createToolButton('solid', 'Solid Tile', createToolSprite('/images/Tile.webp', 'Solid Tile'), true),
+        createToolButton('sweeper', 'Auto-Sweeper', createToolSprite('/images/AutoSweeper.webp', 'Auto-Sweeper')),
+        createToolButton('building', 'Building', createToolSprite('/images/StorageBin.webp', 'Building')),
         // Hidden to focus on Auto-Sweeper
-        createToolButton('pipe', 'Pipe', createToolSprite('/images/LiquidPipe.png', 'Pipe'), false, true),
-        createToolButton('bridge', 'Bridge', createToolSprite('/images/LiquidBridge.png', 'Bridge'), false, true),
-        createToolButton('spawn_liquid', 'Spawn Liquid', createToolSprite('/images/Water.png', 'Spawn Liquid'), false, true),
+        createToolButton('pipe', 'Pipe', createToolSprite('/images/LiquidPipe.webp', 'Pipe'), false, true),
+        createToolButton('bridge', 'Bridge', createToolSprite('/images/LiquidBridge.webp', 'Bridge'), false, true),
+        createToolButton('spawn_liquid', 'Spawn Liquid', createToolSprite('/images/Water.webp', 'Spawn Liquid'), false, true),
         createToolButton('erase', 'Eraser', createSvgIcon('eraser', 'tool-btn-svg')),
         createElement('div', { class: 'toolbar-spacer', style: 'flex-grow: 1;' }),
         copyLinkBtn
