@@ -2051,42 +2051,78 @@ a.calc-source-link:hover .calc-source-name {
     color: var(--primary-color);
 }
 
-.calc-geyser-popover-body {
-    padding: 0.75rem 0.85rem;
+/* Geyser / Volcano Tuning Modal */
+.calc-geyser-modal {
+    max-width: 30rem;
+    width: calc(100% - 2rem);
+}
+
+.calc-geyser-modal-title {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-width: 0;
+}
+
+.calc-geyser-modal-title h2 {
+    margin: 0;
+    font-size: 1.15rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.calc-geyser-modal-icon {
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.calc-geyser-body {
+    padding: 1rem 1.25rem 1.25rem;
     display: flex;
     flex-direction: column;
-    gap: 0.65rem;
-    font-size: 0.84rem;
+    gap: 0.85rem;
+    max-height: 75vh;
+    overflow-y: auto;
+    font-size: 0.88rem;
+}
+
+.calc-geyser-default-note {
+    font-size: 0.8rem;
+    line-height: 1.35;
 }
 
 .calc-geyser-field {
     display: flex;
     flex-direction: column;
-    gap: 0.25rem;
+    gap: 0.3rem;
     flex: 1;
     min-width: 0;
 }
 
 .calc-geyser-field-row {
     display: flex;
-    gap: 0.55rem;
+    gap: 0.75rem;
+    flex-wrap: wrap;
 }
 
 .calc-geyser-label {
-    font-size: 0.75rem;
+    font-size: 0.78rem;
     font-weight: 600;
     color: var(--text-muted, #888);
 }
 
 .calc-geyser-input {
     width: 100%;
-    padding: 0.38rem 0.5rem;
-    border-radius: 0.35rem;
-    border: 1px solid var(--border-color);
+    padding: 0.48rem 0.6rem;
+    border-radius: 0.375rem;
+    border: 1px solid var(--input-border, var(--border-color));
     background: var(--input-bg);
     color: var(--input-text);
     font: inherit;
-    font-size: 0.84rem;
+    font-size: 0.88rem;
     box-sizing: border-box;
     font-variant-numeric: tabular-nums;
 }
@@ -2096,17 +2132,23 @@ a.calc-source-link:hover .calc-source-name {
     border-color: var(--primary-color);
 }
 
-.calc-geyser-input.is-mini {
-    width: 4.4rem;
-    padding: 0.24rem 0.35rem;
-    font-size: 0.78rem;
+.calc-geyser-pair {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.calc-geyser-pair .calc-geyser-input {
+    flex: 1;
+    min-width: 0;
 }
 
 .calc-geyser-analyzer {
     border: 1px dashed var(--border-color);
-    border-radius: 0.4rem;
-    padding: 0.45rem 0.6rem;
-    font-size: 0.78rem;
+    border-radius: 0.45rem;
+    padding: 0.6rem 0.75rem;
+    background: var(--nav-bg);
+    font-size: 0.84rem;
 }
 
 .calc-geyser-analyzer summary {
@@ -2117,40 +2159,33 @@ a.calc-source-link:hover .calc-source-name {
 }
 
 .calc-geyser-analyzer-grid {
-    margin-top: 0.5rem;
+    margin-top: 0.7rem;
     display: flex;
     flex-direction: column;
-    gap: 0.4rem;
-}
-
-.calc-geyser-analyzer-row {
-    display: flex;
-    align-items: center;
-    gap: 0.35rem;
-    flex-wrap: wrap;
+    gap: 0.6rem;
 }
 
 .calc-geyser-summary {
-    padding: 0.45rem 0.6rem;
-    border-radius: 0.35rem;
+    padding: 0.65rem 0.8rem;
+    border-radius: 0.45rem;
     background: color-mix(in srgb, var(--primary-color) 8%, var(--card-bg));
-    border: 1px solid color-mix(in srgb, var(--primary-color) 25%, transparent);
+    border: 1px solid color-mix(in srgb, var(--primary-color) 28%, transparent);
     display: flex;
     flex-direction: column;
-    gap: 0.2rem;
-    font-size: 0.78rem;
+    gap: 0.25rem;
+    font-size: 0.82rem;
 }
 
 .calc-geyser-summary-line {
     font-weight: 600;
-    line-height: 1.3;
+    line-height: 1.35;
 }
 
 .calc-geyser-actions {
     display: flex;
     justify-content: flex-end;
-    gap: 0.45rem;
-    margin-top: 0.1rem;
+    gap: 0.55rem;
+    padding-top: 0.2rem;
 }
 
 .calc-cell {

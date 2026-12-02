@@ -734,7 +734,7 @@ function renderRecipeCategory(title, recipes, contextItem = null) {
 }
 
 function showDetailModal(item) {
-    const { recipesData, allTags } = getData();
+    const { recipesData, allTags, allItems } = getData();
     if (window.location.hash !== '#/recipes/' + item.id) {
         window.location.hash = '#/recipes/' + item.id;
     }

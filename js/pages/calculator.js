@@ -560,6 +560,28 @@ export async function renderCalculator(container, currentPath) {
         ])
     ]);
 
+    // Geyser / Volcano Tuning Dialog
+    const geyserDialogTitle = createElement('div', { class: 'calc-geyser-modal-title' });
+    const geyserDialogCloseBtn = createElement('button', {
+        type: 'button',
+        class: 'calc-popover-close',
+        'aria-label': 'Close geyser settings',
+        textContent: '×'
+    });
+    const geyserDialogBody = createElement('div', { class: 'calc-geyser-body' });
+    const geyserDialog = createElement('dialog', {
+        id: 'calc-geyser-dialog',
+        class: 'modal calc-geyser-modal'
+    }, [
+        createElement('div', { class: 'modal-content' }, [
+            createElement('div', { class: 'modal-header' }, [
+                geyserDialogTitle,
+                geyserDialogCloseBtn
+            ]),
+            geyserDialogBody
+        ])
+    ]);
+
     const layout = createElement('div', { class: 'container calculator-container' }, [
         header,
         buildBanner,
@@ -569,7 +591,8 @@ export async function renderCalculator(container, currentPath) {
         deficitPopover,
         statusToast,
         savedDialog,
-        resetDialog
+        resetDialog,
+        geyserDialog
     ]);
     container.appendChild(layout);
 
@@ -611,6 +634,10 @@ export async function renderCalculator(container, currentPath) {
 
     const closeSavedDialog = () => {
         if (savedDialog.open) savedDialog.close();
+    };
+
+    const closeGeyserDialog = () => {
+        if (geyserDialog.open) geyserDialog.close();
     };
 
     const renderBuildBanner = () => {
@@ -1484,11 +1511,9 @@ export async function renderCalculator(container, currentPath) {
         };
     };
 
-    const openGeyserPopover = (row, srcDisplay, anchorBtn) => {
+    const openGeyserDialog = (row, srcDisplay) => {
         closeDropdown();
-        activeDeficitAnchor = anchorBtn;
-        activePopoverNav = null;
-        deficitPopover.textContent = '';
+        closeDeficitPopover();
 
         const geyser = row.sourceItem;
         if (!geyser) return;
@@ -1501,27 +1526,25 @@ export async function renderCalculator(container, currentPath) {
         const curDuty = curParams.duty !== undefined ? curParams.duty : defDuty;
         const curGeotuners = curParams.geotuners || 0;
 
-        const headerClose = createElement('button', {
-            type: 'button',
-            class: 'calc-popover-close',
-            'aria-label': 'Close',
-            textContent: '×'
-        });
-        headerClose.addEventListener('click', closeDeficitPopover);
+        geyserDialogTitle.textContent = '';
+        if (srcDisplay.image) {
+            geyserDialogTitle.appendChild(attachImgFallback(createElement('img', {
+                src: `/images/${srcDisplay.image}`,
+                alt: srcDisplay.name,
+                class: 'calc-geyser-modal-icon'
+            })));
+        }
+        geyserDialogTitle.appendChild(createElement('h2', { textContent: srcDisplay.name }));
 
         const defaultRangeText = (geyser.min_output_g_s && geyser.max_output_g_s)
-            ? `Default avg: ${formatAmountNumber(defAvgGS * unitMeta.toDisplayFactor)} ${unitMeta.label} (${formatAmountNumber(geyser.min_output_g_s * unitMeta.toDisplayFactor)}–${formatAmountNumber(geyser.max_output_g_s * unitMeta.toDisplayFactor)})`
-            : `Default avg: ${formatAmountNumber(defAvgGS * unitMeta.toDisplayFactor)} ${unitMeta.label}`;
+            ? `Default average: ${formatAmountNumber(defAvgGS * unitMeta.toDisplayFactor)} ${unitMeta.label} (range ${formatAmountNumber(geyser.min_output_g_s * unitMeta.toDisplayFactor)}–${formatAmountNumber(geyser.max_output_g_s * unitMeta.toDisplayFactor)})`
+            : `Default average: ${formatAmountNumber(defAvgGS * unitMeta.toDisplayFactor)} ${unitMeta.label}`;
 
-        deficitPopover.appendChild(createElement('div', { class: 'calc-popover-header' }, [
-            createElement('div', { class: 'calc-popover-title-wrap' }, [
-                createElement('strong', { class: 'calc-popover-title', textContent: `Tune ${srcDisplay.name}` }),
-                createElement('span', { class: 'calc-popover-deficit muted', textContent: defaultRangeText })
-            ]),
-            headerClose
-        ]));
-
-        const body = createElement('div', { class: 'calc-geyser-popover-body' });
+        geyserDialogBody.textContent = '';
+        geyserDialogBody.appendChild(createElement('div', {
+            class: 'calc-geyser-default-note muted',
+            textContent: defaultRangeText
+        }));
 
         // 1. Direct Base Average Output (before Geotuning)
         const avgInput = createElement('input', {
@@ -1556,18 +1579,18 @@ export async function renderCalculator(container, currentPath) {
         }
         gtSelect.value = String(curGeotuners);
 
-        // 4. Optional In-Game Analyzed Geyser Helper (emit rate + eruption period + active period -> avg + duty)
+        // 4. In-Game Analyzed Geyser Calculator (emit rate + eruption period + active period -> avg + duty)
         const emitInput = createElement('input', {
             type: 'number',
-            class: 'calc-geyser-input is-mini',
+            class: 'calc-geyser-input',
             min: '0',
             step: 'any',
             placeholder: `e.g. ${formatAmountNumber((defAvgGS / Math.max(defDuty, 0.001)) * (unitMeta.isKg ? 0.001 : 1))}`
         });
-        const erupOnInput = createElement('input', { type: 'number', class: 'calc-geyser-input is-mini', min: '0', step: 'any', placeholder: 'on s' });
-        const erupTotInput = createElement('input', { type: 'number', class: 'calc-geyser-input is-mini', min: '0', step: 'any', placeholder: 'every s' });
-        const actOnInput = createElement('input', { type: 'number', class: 'calc-geyser-input is-mini', min: '0', step: 'any', placeholder: 'active cyc' });
-        const actTotInput = createElement('input', { type: 'number', class: 'calc-geyser-input is-mini', min: '0', step: 'any', placeholder: 'every cyc' });
+        const erupOnInput = createElement('input', { type: 'number', class: 'calc-geyser-input', min: '0', step: 'any', placeholder: 'Active s' });
+        const erupTotInput = createElement('input', { type: 'number', class: 'calc-geyser-input', min: '0', step: 'any', placeholder: 'Every s' });
+        const actOnInput = createElement('input', { type: 'number', class: 'calc-geyser-input', min: '0', step: 'any', placeholder: 'Active cycles' });
+        const actTotInput = createElement('input', { type: 'number', class: 'calc-geyser-input', min: '0', step: 'any', placeholder: 'Every cycles' });
 
         const summaryEl = createElement('div', { class: 'calc-geyser-summary' });
 
@@ -1629,14 +1652,14 @@ export async function renderCalculator(container, currentPath) {
             el.addEventListener('change', refreshSummary);
         });
 
-        body.appendChild(createElement('label', { class: 'calc-geyser-field' }, [
-            createElement('span', { class: 'calc-geyser-label', textContent: `Base average output (${unitMeta.label})` }),
+        geyserDialogBody.appendChild(createElement('label', { class: 'calc-geyser-field' }, [
+            createElement('span', { class: 'calc-geyser-label', textContent: `Base average output (${unitMeta.label}, before Geotuning)` }),
             avgInput
         ]));
 
         const row2 = createElement('div', { class: 'calc-geyser-field-row' }, [
             createElement('label', { class: 'calc-geyser-field' }, [
-                createElement('span', { class: 'calc-geyser-label', textContent: 'Eruption duty (%)' }),
+                createElement('span', { class: 'calc-geyser-label', textContent: 'Eruption duty (% of lifetime)' }),
                 dutyInput
             ]),
             ...(gt ? [createElement('label', { class: 'calc-geyser-field' }, [
@@ -1644,34 +1667,36 @@ export async function renderCalculator(container, currentPath) {
                 gtSelect
             ])] : [])
         ]);
-        body.appendChild(row2);
+        geyserDialogBody.appendChild(row2);
 
-        // Collapsible analyzed geyser calculator
+        // Analyzed geyser calculator box
         const analyzerDetails = createElement('details', { class: 'calc-geyser-analyzer' }, [
-            createElement('summary', { textContent: 'Calculate from analyzed geyser stats' }),
+            createElement('summary', { textContent: 'Calculate from analyzed in-game geyser stats' }),
             createElement('div', { class: 'calc-geyser-analyzer-grid' }, [
-                createElement('div', { class: 'calc-geyser-analyzer-row' }, [
-                    createElement('span', { class: 'muted', textContent: `Emit (${unitMeta.massUnit}/s):` }),
+                createElement('label', { class: 'calc-geyser-field' }, [
+                    createElement('span', { class: 'calc-geyser-label', textContent: `Emission rate while erupting (${unitMeta.massUnit}/s)` }),
                     emitInput
                 ]),
-                createElement('div', { class: 'calc-geyser-analyzer-row' }, [
-                    createElement('span', { class: 'muted', textContent: 'Eruption:' }),
-                    erupOnInput,
-                    createElement('span', { class: 'muted', textContent: '/' }),
-                    erupTotInput,
-                    createElement('span', { class: 'muted', textContent: 's' })
+                createElement('div', { class: 'calc-geyser-field' }, [
+                    createElement('span', { class: 'calc-geyser-label', textContent: 'Eruption period (seconds)' }),
+                    createElement('div', { class: 'calc-geyser-pair' }, [
+                        erupOnInput,
+                        createElement('span', { class: 'muted', textContent: 'every' }),
+                        erupTotInput
+                    ])
                 ]),
-                createElement('div', { class: 'calc-geyser-analyzer-row' }, [
-                    createElement('span', { class: 'muted', textContent: 'Active:' }),
-                    actOnInput,
-                    createElement('span', { class: 'muted', textContent: '/' }),
-                    actTotInput,
-                    createElement('span', { class: 'muted', textContent: 'cyc' })
+                createElement('div', { class: 'calc-geyser-field' }, [
+                    createElement('span', { class: 'calc-geyser-label', textContent: 'Active period (cycles)' }),
+                    createElement('div', { class: 'calc-geyser-pair' }, [
+                        actOnInput,
+                        createElement('span', { class: 'muted', textContent: 'every' }),
+                        actTotInput
+                    ])
                 ])
             ])
         ]);
-        body.appendChild(analyzerDetails);
-        body.appendChild(summaryEl);
+        geyserDialogBody.appendChild(analyzerDetails);
+        geyserDialogBody.appendChild(summaryEl);
 
         const applyGeyser = () => {
             const rawAvg = avgInput.value.trim();
@@ -1691,7 +1716,7 @@ export async function renderCalculator(container, currentPath) {
                 duty: nextDuty,
                 geotuners: nextGt
             }, data);
-            closeDeficitPopover();
+            closeGeyserDialog();
             renderTable();
             scheduleUrlSync();
         };
@@ -1710,24 +1735,22 @@ export async function renderCalculator(container, currentPath) {
         });
         resetGeyserBtn.addEventListener('click', () => {
             updateCalculatorRowParams(row.id, { rate: null, duty: null, geotuners: 0 }, data);
-            closeDeficitPopover();
+            closeGeyserDialog();
             renderTable();
             scheduleUrlSync();
         });
 
-        body.addEventListener('keydown', (e) => {
+        geyserDialogBody.onkeydown = (e) => {
             if (e.key === 'Enter') {
                 e.preventDefault();
                 applyGeyser();
             }
-        });
+        };
 
-        body.appendChild(createElement('div', { class: 'calc-geyser-actions' }, [resetGeyserBtn, applyBtn]));
+        geyserDialogBody.appendChild(createElement('div', { class: 'calc-geyser-actions' }, [resetGeyserBtn, applyBtn]));
         refreshSummary();
 
-        deficitPopover.appendChild(body);
-        deficitPopover.classList.remove('hidden');
-        positionDeficitPopover();
+        if (!geyserDialog.open) geyserDialog.showModal();
         setTimeout(() => {
             try { avgInput.focus(); } catch { /* ignore */ }
         }, 0);
@@ -2430,7 +2453,7 @@ export async function renderCalculator(container, currentPath) {
             });
             tuneBtn.addEventListener('click', (e) => {
                 e.stopPropagation();
-                openGeyserPopover(row, srcDisplay, tuneBtn);
+                openGeyserDialog(row, srcDisplay);
             });
             geyserRow.appendChild(tuneBtn);
             metaChildren.push(geyserRow);
@@ -2967,8 +2990,17 @@ export async function renderCalculator(container, currentPath) {
         if (!inDialog) closeResetDialog();
     });
 
+    geyserDialogCloseBtn.addEventListener('click', closeGeyserDialog);
+    geyserDialog.addEventListener('click', (e) => {
+        const rect = geyserDialog.getBoundingClientRect();
+        const inDialog = rect.top <= e.clientY && e.clientY <= rect.top + rect.height &&
+            rect.left <= e.clientX && e.clientX <= rect.left + rect.width;
+        if (!inDialog) closeGeyserDialog();
+    });
+
     const onSettingsUpdate = () => {
         closeDeficitPopover();
+        closeGeyserDialog();
         renderTable();
     };
     window.addEventListener('settingsupdated', onSettingsUpdate);
@@ -2979,6 +3011,7 @@ export async function renderCalculator(container, currentPath) {
             bannerDescExpanded = false;
             closeDeficitPopover();
             closeSavedDialog();
+            closeGeyserDialog();
             renderTable();
             await syncUrlNow();
         }
@@ -3035,6 +3068,7 @@ export async function renderCalculator(container, currentPath) {
         if (copyIconTimer) clearTimeout(copyIconTimer);
         closeResetDialog();
         closeSavedDialog();
+        closeGeyserDialog();
         closeDeficitPopover();
     };
 }
