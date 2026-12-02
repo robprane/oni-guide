@@ -1524,7 +1524,8 @@ export async function renderCalculator(container, currentPath) {
         const curParams = row.params || {};
         const curRateGS = curParams.rate !== undefined ? curParams.rate : null;
         const curDuty = curParams.duty !== undefined ? curParams.duty : defDuty;
-        const curGeotuners = curParams.geotuners || 0;
+        let selectedGeotuners = curParams.geotuners || 0;
+        let activeMode = 'avg'; // 'avg' | 'analyzed'
 
         geyserDialogTitle.textContent = '';
         if (srcDisplay.image) {
@@ -1536,17 +1537,30 @@ export async function renderCalculator(container, currentPath) {
         }
         geyserDialogTitle.appendChild(createElement('h2', { textContent: srcDisplay.name }));
 
-        const defaultRangeText = (geyser.min_output_g_s && geyser.max_output_g_s)
-            ? `Default average: ${formatAmountNumber(defAvgGS * unitMeta.toDisplayFactor)} ${unitMeta.label} (range ${formatAmountNumber(geyser.min_output_g_s * unitMeta.toDisplayFactor)}–${formatAmountNumber(geyser.max_output_g_s * unitMeta.toDisplayFactor)})`
-            : `Default average: ${formatAmountNumber(defAvgGS * unitMeta.toDisplayFactor)} ${unitMeta.label}`;
-
         geyserDialogBody.textContent = '';
-        geyserDialogBody.appendChild(createElement('div', {
-            class: 'calc-geyser-default-note muted',
-            textContent: defaultRangeText
-        }));
 
-        // 1. Direct Base Average Output (before Geotuning)
+        // Segmented mode tabs: Average vs Analyzed (In-game)
+        const modeAvgBtn = createElement('button', {
+            type: 'button',
+            class: 'calc-geyser-mode-btn is-active',
+            textContent: 'Average'
+        });
+        const modeAnalyzedBtn = createElement('button', {
+            type: 'button',
+            class: 'calc-geyser-mode-btn',
+            textContent: 'Analyzed (In-game)'
+        });
+        const modeBar = createElement('div', { class: 'calc-geyser-mode-bar', role: 'tablist' }, [
+            modeAvgBtn,
+            modeAnalyzedBtn
+        ]);
+        geyserDialogBody.appendChild(modeBar);
+
+        // --- Mode 1: Average ---
+        const defaultRangeHint = (geyser.min_output_g_s && geyser.max_output_g_s)
+            ? `Leave empty for default average: ${formatAmountNumber(defAvgGS * unitMeta.toDisplayFactor)} ${unitMeta.label} (range ${formatAmountNumber(geyser.min_output_g_s * unitMeta.toDisplayFactor)}–${formatAmountNumber(geyser.max_output_g_s * unitMeta.toDisplayFactor)})`
+            : `Leave empty for default average: ${formatAmountNumber(defAvgGS * unitMeta.toDisplayFactor)} ${unitMeta.label}`;
+
         const avgInput = createElement('input', {
             type: 'number',
             class: 'calc-geyser-input',
@@ -1556,7 +1570,60 @@ export async function renderCalculator(container, currentPath) {
             value: curRateGS !== null ? formatAmountNumber(curRateGS * unitMeta.toDisplayFactor) : ''
         });
 
-        // 2. Eruption Duty Cycle (%)
+        const avgPanel = createElement('div', { class: 'calc-geyser-panel' }, [
+            createElement('label', { class: 'calc-geyser-field' }, [
+                createElement('span', { class: 'calc-geyser-label', textContent: `Average output (${unitMeta.label}, before Geotuning)` }),
+                avgInput,
+                createElement('span', { class: 'calc-geyser-hint muted', textContent: defaultRangeHint })
+            ])
+        ]);
+
+        // --- Mode 2: Analyzed (In-game 3 stats) ---
+        const emitInput = createElement('input', {
+            type: 'number',
+            class: 'calc-geyser-input',
+            min: '0',
+            step: 'any',
+            placeholder: `e.g. ${formatAmountNumber((defAvgGS / Math.max(defDuty, 0.001)) * (unitMeta.isKg ? 0.001 : 1))}`
+        });
+        const erupOnInput = createElement('input', { type: 'number', class: 'calc-geyser-input', min: '0', step: 'any', placeholder: 'e.g. 300' });
+        const erupTotInput = createElement('input', { type: 'number', class: 'calc-geyser-input', min: '0', step: 'any', placeholder: 'e.g. 600' });
+        const actOnInput = createElement('input', { type: 'number', class: 'calc-geyser-input', min: '0', step: 'any', placeholder: 'e.g. 60' });
+        const actTotInput = createElement('input', { type: 'number', class: 'calc-geyser-input', min: '0', step: 'any', placeholder: 'e.g. 100' });
+
+        const analyzedPanel = createElement('div', { class: 'calc-geyser-panel hidden' }, [
+            createElement('span', {
+                class: 'calc-geyser-hint muted',
+                textContent: 'Copy the 3 lines from the analyzed geyser info card in ONI:'
+            }),
+            createElement('label', { class: 'calc-geyser-field' }, [
+                createElement('span', { class: 'calc-geyser-label', textContent: `Emission rate while erupting (${unitMeta.massUnit}/s)` }),
+                emitInput
+            ]),
+            createElement('div', { class: 'calc-geyser-field' }, [
+                createElement('span', { class: 'calc-geyser-label', textContent: 'Eruption period (seconds)' }),
+                createElement('div', { class: 'calc-geyser-pair' }, [
+                    erupOnInput,
+                    createElement('span', { class: 'muted', textContent: 's  every' }),
+                    erupTotInput,
+                    createElement('span', { class: 'muted', textContent: 's' })
+                ])
+            ]),
+            createElement('div', { class: 'calc-geyser-field' }, [
+                createElement('span', { class: 'calc-geyser-label', textContent: 'Active period (cycles)' }),
+                createElement('div', { class: 'calc-geyser-pair' }, [
+                    actOnInput,
+                    createElement('span', { class: 'muted', textContent: 'cycles  every' }),
+                    actTotInput,
+                    createElement('span', { class: 'muted', textContent: 'cycles' })
+                ])
+            ])
+        ]);
+
+        geyserDialogBody.appendChild(avgPanel);
+        geyserDialogBody.appendChild(analyzedPanel);
+
+        // --- Geotuners (0..5 pill selector) ---
         const dutyInput = createElement('input', {
             type: 'number',
             class: 'calc-geyser-input',
@@ -1566,43 +1633,112 @@ export async function renderCalculator(container, currentPath) {
             placeholder: String(Math.round(defDuty * 1000) / 10),
             value: String(Math.round(curDuty * 1000) / 10)
         });
+        const dutyFieldWrap = createElement('label', { class: 'calc-geyser-field calc-geyser-duty-wrap' }, [
+            createElement('span', { class: 'calc-geyser-label', textContent: 'Eruption time (% of lifetime)' }),
+            dutyInput,
+            createElement('span', {
+                class: 'calc-geyser-hint muted',
+                textContent: `Geotuners only consume material & power while erupting (default ${Math.round(defDuty * 1000) / 10}% for this geyser).`
+            })
+        ]);
 
-        // 3. Geotuner count (0..max_tuners)
-        const maxTuners = gt ? (gt.max_tuners || 5) : 0;
-        const gtSelect = createElement('select', { class: 'calc-geyser-input' });
-        for (let i = 0; i <= maxTuners; i++) {
-            const pct = gt ? Math.round(i * (gt.mass_boost || 0.2) * 100) : 0;
-            gtSelect.appendChild(createElement('option', {
-                value: String(i),
-                textContent: i === 0 ? '0× Geotuner (none)' : `${i}× Geotuner (+${pct}%)`
-            }));
+        const gtButtons = [];
+        if (gt) {
+            const maxTuners = gt.max_tuners || 5;
+            const isF = window.unitSettings && window.unitSettings.temp === 'F';
+            const dTempStr = isF
+                ? `+${formatAmountNumber(gt.temp_delta * 9 / 5)} °F`
+                : `+${formatAmountNumber(gt.temp_delta)} °C`;
+            const boostPctEach = Math.round((gt.mass_boost || 0.2) * 100);
+            const matName = data.allItems[gt.material]?.name || prettifyId(gt.material);
+
+            const pillsWrap = createElement('div', { class: 'calc-geotuner-pills' });
+            for (let i = 0; i <= maxTuners; i++) {
+                const btn = createElement('button', {
+                    type: 'button',
+                    class: `calc-geotuner-pill${i === selectedGeotuners ? ' is-active' : ''}`,
+                    textContent: i === 0 ? '0' : `${i}×`
+                });
+                btn.addEventListener('click', () => {
+                    selectedGeotuners = i;
+                    gtButtons.forEach((b, idx) => b.classList.toggle('is-active', idx === i));
+                    syncVisibility();
+                    refreshSummary();
+                });
+                gtButtons.push(btn);
+                pillsWrap.appendChild(btn);
+            }
+
+            geyserDialogBody.appendChild(createElement('div', { class: 'calc-geyser-field' }, [
+                createElement('span', { class: 'calc-geyser-label', textContent: 'Geotuners' }),
+                pillsWrap,
+                createElement('span', {
+                    class: 'calc-geyser-hint muted',
+                    textContent: `Each adds +${boostPctEach}% output & ${dTempStr}, using ${matName} while erupting.`
+                })
+            ]));
+            geyserDialogBody.appendChild(dutyFieldWrap);
         }
-        gtSelect.value = String(curGeotuners);
-
-        // 4. In-Game Analyzed Geyser Calculator (emit rate + eruption period + active period -> avg + duty)
-        const emitInput = createElement('input', {
-            type: 'number',
-            class: 'calc-geyser-input',
-            min: '0',
-            step: 'any',
-            placeholder: `e.g. ${formatAmountNumber((defAvgGS / Math.max(defDuty, 0.001)) * (unitMeta.isKg ? 0.001 : 1))}`
-        });
-        const erupOnInput = createElement('input', { type: 'number', class: 'calc-geyser-input', min: '0', step: 'any', placeholder: 'Active s' });
-        const erupTotInput = createElement('input', { type: 'number', class: 'calc-geyser-input', min: '0', step: 'any', placeholder: 'Every s' });
-        const actOnInput = createElement('input', { type: 'number', class: 'calc-geyser-input', min: '0', step: 'any', placeholder: 'Active cycles' });
-        const actTotInput = createElement('input', { type: 'number', class: 'calc-geyser-input', min: '0', step: 'any', placeholder: 'Every cycles' });
 
         const summaryEl = createElement('div', { class: 'calc-geyser-summary' });
+        geyserDialogBody.appendChild(summaryEl);
+
+        const computeAnalyzedValues = () => {
+            const eOn = parseFloat(erupOnInput.value);
+            const eTot = parseFloat(erupTotInput.value);
+            const aOn = parseFloat(actOnInput.value);
+            const aTot = parseFloat(actTotInput.value);
+            const emitVal = parseFloat(emitInput.value);
+            let duty = null;
+            let avgGS = null;
+            if (eOn > 0 && eTot > 0 && eOn <= eTot && aOn > 0 && aTot > 0 && aOn <= aTot) {
+                duty = (eOn / eTot) * (aOn / aTot);
+                if (Number.isFinite(emitVal) && emitVal > 0) {
+                    const emitGS = unitMeta.isKg ? emitVal * 1000 : emitVal;
+                    avgGS = emitGS * duty;
+                }
+            }
+            return { duty, avgGS };
+        };
+
+        const getEffectiveInputs = () => {
+            if (activeMode === 'analyzed') {
+                const { duty, avgGS } = computeAnalyzedValues();
+                const effDuty = duty !== null ? duty : defDuty;
+                const baseGS = avgGS !== null ? avgGS : defAvgGS;
+                return {
+                    hasCustomAvg: avgGS !== null,
+                    hasCustomDuty: duty !== null,
+                    baseGS,
+                    effDuty
+                };
+            }
+            const rawAvg = parseFloat(avgInput.value);
+            const hasCustomAvg = avgInput.value.trim() !== '' && Number.isFinite(rawAvg) && rawAvg > 0;
+            const baseGS = hasCustomAvg ? (rawAvg / unitMeta.toDisplayFactor) : defAvgGS;
+            const rawDutyPct = parseFloat(dutyInput.value);
+            const hasCustomDuty = dutyInput.value.trim() !== '' && Number.isFinite(rawDutyPct) && rawDutyPct > 0 && rawDutyPct <= 100;
+            const effDuty = hasCustomDuty ? (rawDutyPct / 100) : defDuty;
+            return { hasCustomAvg, hasCustomDuty, baseGS, effDuty };
+        };
+
+        const syncVisibility = () => {
+            const isAvg = activeMode === 'avg';
+            modeAvgBtn.classList.toggle('is-active', isAvg);
+            modeAnalyzedBtn.classList.toggle('is-active', !isAvg);
+            avgPanel.classList.toggle('hidden', !isAvg);
+            analyzedPanel.classList.toggle('hidden', isAvg);
+            // In Average mode, only show Eruption time (%) when Geotuners > 0; in Analyzed mode it's computed automatically
+            dutyFieldWrap.classList.toggle('hidden', !isAvg || selectedGeotuners === 0);
+        };
 
         const refreshSummary = () => {
-            const rawAvg = parseFloat(avgInput.value);
-            const baseGS = (Number.isFinite(rawAvg) && rawAvg > 0) ? (rawAvg / unitMeta.toDisplayFactor) : defAvgGS;
-            const rawDutyPct = parseFloat(dutyInput.value);
-            const effDuty = (Number.isFinite(rawDutyPct) && rawDutyPct > 0 && rawDutyPct <= 100) ? (rawDutyPct / 100) : defDuty;
-            const n = parseInt(gtSelect.value, 10) || 0;
+            const { hasCustomAvg, baseGS, effDuty } = getEffectiveInputs();
+            const n = selectedGeotuners;
             const boost = gt ? (1 + n * (gt.mass_boost || 0.2)) : 1;
             const boostedGS = baseGS * boost;
             const boostedDisp = `${formatAmountNumber(boostedGS * unitMeta.toDisplayFactor)} ${unitMeta.label}`;
+            const dutyPctStr = `${Math.round(effDuty * 1000) / 10}%`;
             const tempStr = geyser.emission_temp !== undefined
                 ? (n > 0 && gt
                     ? `${formatTemperature(geyser.emission_temp)} → ${formatTemperature(geyser.emission_temp + n * gt.temp_delta)}`
@@ -1610,10 +1746,23 @@ export async function renderCalculator(container, currentPath) {
                 : '';
 
             summaryEl.textContent = '';
+
+            if (activeMode === 'analyzed') {
+                const baseDisp = `${formatAmountNumber(baseGS * unitMeta.toDisplayFactor)} ${unitMeta.label}`;
+                summaryEl.appendChild(createElement('div', {
+                    class: 'calc-geyser-summary-line muted',
+                    textContent: hasCustomAvg
+                        ? `Calculated base average: ${baseDisp} · Eruption time: ${dutyPctStr}`
+                        : `Fill all 3 rows above to compute exact average (currently using default ${baseDisp})`
+                }));
+            }
+
+            const boostTag = n > 0 && gt ? ` (+${Math.round(n * (gt.mass_boost || 0.2) * 100)}%)` : '';
             summaryEl.appendChild(createElement('div', {
                 class: 'calc-geyser-summary-line',
-                textContent: `Effective output: ${boostedDisp}${tempStr ? ` @ ${tempStr}` : ''}`
+                textContent: `Output${boostTag}: ${boostedDisp}${tempStr ? ` @ ${tempStr}` : ''}`
             }));
+
             if (n > 0 && gt && gt.material) {
                 const matName = data.allItems[gt.material]?.name || prettifyId(gt.material);
                 const matGS = n * (gt.quantity_g / gt.duration_s) * effDuty;
@@ -1621,100 +1770,45 @@ export async function renderCalculator(container, currentPath) {
                 const avgPower = Math.round(n * (gt.power_w || 120) * effDuty * 10) / 10;
                 summaryEl.appendChild(createElement('div', {
                     class: 'calc-geyser-summary-line muted',
-                    textContent: `Geotuners: ${matStr} ${matName} · -${formatAmountNumber(avgPower)} W avg (-${n * (gt.power_w || 120)} W peak)`
+                    textContent: `${n}× Geotuner: ${matStr} ${matName} · -${formatAmountNumber(avgPower)} W avg (-${n * (gt.power_w || 120)} W peak)`
                 }));
             }
         };
 
-        const recalcFromAnalyzed = () => {
-            const eOn = parseFloat(erupOnInput.value);
-            const eTot = parseFloat(erupTotInput.value);
-            const aOn = parseFloat(actOnInput.value);
-            const aTot = parseFloat(actTotInput.value);
-            if (eOn > 0 && eTot > 0 && eOn <= eTot && aOn > 0 && aTot > 0 && aOn <= aTot) {
-                const d = (eOn / eTot) * (aOn / aTot);
-                dutyInput.value = String(Math.round(d * 1000) / 10);
-                const emitVal = parseFloat(emitInput.value);
-                if (Number.isFinite(emitVal) && emitVal > 0) {
-                    const emitGS = unitMeta.isKg ? emitVal * 1000 : emitVal;
-                    const avgGS = emitGS * d;
-                    avgInput.value = formatAmountNumber(avgGS * unitMeta.toDisplayFactor);
-                }
-            }
+        modeAvgBtn.addEventListener('click', () => {
+            if (activeMode === 'avg') return;
+            // Carry over computed analyzed values into Average mode inputs if filled
+            const { duty, avgGS } = computeAnalyzedValues();
+            if (avgGS !== null) avgInput.value = formatAmountNumber(avgGS * unitMeta.toDisplayFactor);
+            if (duty !== null) dutyInput.value = String(Math.round(duty * 1000) / 10);
+            activeMode = 'avg';
+            syncVisibility();
             refreshSummary();
-        };
-
-        [emitInput, erupOnInput, erupTotInput, actOnInput, actTotInput].forEach(inp => {
-            inp.addEventListener('input', recalcFromAnalyzed);
-        });
-        [avgInput, dutyInput, gtSelect].forEach(el => {
-            el.addEventListener('input', refreshSummary);
-            el.addEventListener('change', refreshSummary);
         });
 
-        geyserDialogBody.appendChild(createElement('label', { class: 'calc-geyser-field' }, [
-            createElement('span', { class: 'calc-geyser-label', textContent: `Base average output (${unitMeta.label}, before Geotuning)` }),
-            avgInput
-        ]));
+        modeAnalyzedBtn.addEventListener('click', () => {
+            if (activeMode === 'analyzed') return;
+            activeMode = 'analyzed';
+            syncVisibility();
+            refreshSummary();
+            setTimeout(() => {
+                try { emitInput.focus(); } catch { /* ignore */ }
+            }, 0);
+        });
 
-        const row2 = createElement('div', { class: 'calc-geyser-field-row' }, [
-            createElement('label', { class: 'calc-geyser-field' }, [
-                createElement('span', { class: 'calc-geyser-label', textContent: 'Eruption duty (% of lifetime)' }),
-                dutyInput
-            ]),
-            ...(gt ? [createElement('label', { class: 'calc-geyser-field' }, [
-                createElement('span', { class: 'calc-geyser-label', textContent: 'Geotuners' }),
-                gtSelect
-            ])] : [])
-        ]);
-        geyserDialogBody.appendChild(row2);
-
-        // Analyzed geyser calculator box
-        const analyzerDetails = createElement('details', { class: 'calc-geyser-analyzer' }, [
-            createElement('summary', { textContent: 'Calculate from analyzed in-game geyser stats' }),
-            createElement('div', { class: 'calc-geyser-analyzer-grid' }, [
-                createElement('label', { class: 'calc-geyser-field' }, [
-                    createElement('span', { class: 'calc-geyser-label', textContent: `Emission rate while erupting (${unitMeta.massUnit}/s)` }),
-                    emitInput
-                ]),
-                createElement('div', { class: 'calc-geyser-field' }, [
-                    createElement('span', { class: 'calc-geyser-label', textContent: 'Eruption period (seconds)' }),
-                    createElement('div', { class: 'calc-geyser-pair' }, [
-                        erupOnInput,
-                        createElement('span', { class: 'muted', textContent: 'every' }),
-                        erupTotInput
-                    ])
-                ]),
-                createElement('div', { class: 'calc-geyser-field' }, [
-                    createElement('span', { class: 'calc-geyser-label', textContent: 'Active period (cycles)' }),
-                    createElement('div', { class: 'calc-geyser-pair' }, [
-                        actOnInput,
-                        createElement('span', { class: 'muted', textContent: 'every' }),
-                        actTotInput
-                    ])
-                ])
-            ])
-        ]);
-        geyserDialogBody.appendChild(analyzerDetails);
-        geyserDialogBody.appendChild(summaryEl);
+        [avgInput, dutyInput, emitInput, erupOnInput, erupTotInput, actOnInput, actTotInput].forEach(inp => {
+            inp.addEventListener('input', refreshSummary);
+        });
 
         const applyGeyser = () => {
-            const rawAvg = avgInput.value.trim();
-            const parsedAvg = parseFloat(rawAvg);
-            const nextRate = (rawAvg !== '' && Number.isFinite(parsedAvg) && parsedAvg > 0)
-                ? (parsedAvg / unitMeta.toDisplayFactor)
-                : null;
-            const rawDuty = dutyInput.value.trim();
-            const parsedDuty = parseFloat(rawDuty);
-            const nextDuty = (rawDuty !== '' && Number.isFinite(parsedDuty) && parsedDuty > 0 && parsedDuty <= 100)
-                ? (parsedDuty / 100)
-                : null;
-            const nextGt = parseInt(gtSelect.value, 10) || 0;
+            const { hasCustomAvg, hasCustomDuty, baseGS, effDuty } = getEffectiveInputs();
+            const nextRate = hasCustomAvg ? baseGS : null;
+            const nextDuty = hasCustomDuty ? effDuty : null;
 
             updateCalculatorRowParams(row.id, {
                 rate: nextRate,
                 duty: nextDuty,
-                geotuners: nextGt
+                geotuners: selectedGeotuners
             }, data);
             closeGeyserDialog();
             renderTable();
@@ -1731,7 +1825,7 @@ export async function renderCalculator(container, currentPath) {
         const resetGeyserBtn = createElement('button', {
             type: 'button',
             class: 'calc-build-action-btn',
-            textContent: 'Reset to avg'
+            textContent: 'Reset to default'
         });
         resetGeyserBtn.addEventListener('click', () => {
             updateCalculatorRowParams(row.id, { rate: null, duty: null, geotuners: 0 }, data);
@@ -1748,6 +1842,7 @@ export async function renderCalculator(container, currentPath) {
         };
 
         geyserDialogBody.appendChild(createElement('div', { class: 'calc-geyser-actions' }, [resetGeyserBtn, applyBtn]));
+        syncVisibility();
         refreshSummary();
 
         if (!geyserDialog.open) geyserDialog.showModal();

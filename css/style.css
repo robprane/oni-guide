@@ -2089,9 +2089,77 @@ a.calc-source-link:hover .calc-source-name {
     font-size: 0.88rem;
 }
 
-.calc-geyser-default-note {
-    font-size: 0.8rem;
+.calc-geyser-mode-bar {
+    display: flex;
+    gap: 0.35rem;
+    padding: 0.25rem;
+    border-radius: 0.45rem;
+    background: var(--nav-bg);
+    border: 1px solid var(--border-color);
+}
+
+.calc-geyser-mode-btn {
+    flex: 1;
+    padding: 0.42rem 0.65rem;
+    border: none;
+    border-radius: 0.35rem;
+    background: transparent;
+    color: var(--text-muted, #888);
+    font: inherit;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.calc-geyser-mode-btn:hover {
+    color: var(--text-color);
+}
+
+.calc-geyser-mode-btn.is-active {
+    background: var(--card-bg);
+    color: var(--primary-color);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.calc-geyser-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.calc-geyser-hint {
+    font-size: 0.76rem;
     line-height: 1.35;
+}
+
+.calc-geotuner-pills {
+    display: flex;
+    gap: 0.35rem;
+}
+
+.calc-geotuner-pill {
+    flex: 1;
+    padding: 0.42rem 0.35rem;
+    border-radius: 0.375rem;
+    border: 1px solid var(--border-color);
+    background: var(--input-bg);
+    color: var(--text-color);
+    font: inherit;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+}
+
+.calc-geotuner-pill:hover {
+    border-color: var(--primary-color);
+}
+
+.calc-geotuner-pill.is-active {
+    border-color: var(--primary-color);
+    background: color-mix(in srgb, var(--primary-color) 18%, var(--input-bg));
+    color: var(--primary-color);
 }
 
 .calc-geyser-field {
@@ -2141,28 +2209,6 @@ a.calc-source-link:hover .calc-source-name {
 .calc-geyser-pair .calc-geyser-input {
     flex: 1;
     min-width: 0;
-}
-
-.calc-geyser-analyzer {
-    border: 1px dashed var(--border-color);
-    border-radius: 0.45rem;
-    padding: 0.6rem 0.75rem;
-    background: var(--nav-bg);
-    font-size: 0.84rem;
-}
-
-.calc-geyser-analyzer summary {
-    cursor: pointer;
-    font-weight: 600;
-    color: var(--primary-color);
-    user-select: none;
-}
-
-.calc-geyser-analyzer-grid {
-    margin-top: 0.7rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.6rem;
 }
 
 .calc-geyser-summary {
