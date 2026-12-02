@@ -16,13 +16,13 @@ import {
     materializeRecipeForItem,
     prettifyId,
     recipeHasTag
-} from '../data-store.js?v=10';
+} from '../data-store.js?v=11';
 import {
     addCalculatorRecipe,
     extractTagSelectionsFromRecipe,
     findCalculatorRow,
     getCalculatorRowCount
-} from '../calculator-state.js?v=15';
+} from '../calculator-state.js?v=16';
 
 function updateCalcButtonLabel(btn, recipeKey, tagSelections) {
     const existing = findCalculatorRow(recipeKey, tagSelections);
@@ -787,6 +787,23 @@ function showDetailModal(item) {
         addProp('Average Output (incl. dormancy)', `${avgStr}${rangeStr}`);
     }
     if (item.max_pressure !== undefined) addProp('Overpressure Limit', `${formatAmountNumber(item.max_pressure)} kg`);
+    if (item.avg_erupt_duty !== undefined) {
+        addProp('Average Eruption Duty', `${formatAmountNumber(item.avg_erupt_duty * 100)}% of lifetime`);
+    }
+    if (item.geotuner && item.geotuner.material) {
+        const gt = item.geotuner;
+        const matName = allItems[gt.material]?.name || gt.material;
+        const boostPct = Math.round((gt.mass_boost || 0.2) * 100);
+        const isF = window.unitSettings && window.unitSettings.temp === 'F';
+        const dTemp = isF ? `${formatAmountNumber(gt.temp_delta * 9 / 5)} °F` : `${formatAmountNumber(gt.temp_delta)} °C`;
+        const perEruptStr = formatAmount({ amount: gt.quantity_g, unit: 'g', per: `${gt.duration_s}s erupting` }, false).replace(/^-/, '');
+        const avgMatGS = (gt.quantity_g / gt.duration_s) * (item.avg_erupt_duty || 0.3);
+        const avgMatStr = formatAmount({ amount: avgMatGS, unit: 'g', per: 's' }, false).replace(/^-/, '');
+        addProp(
+            `Geotuning (per Geotuner, max ${gt.max_tuners || 5})`,
+            `+${boostPct}% output, +${dTemp}, ${perEruptStr} ${matName} (~${avgMatStr} avg)`
+        );
+    }
 
     // Render clickable tag chips on the item
     if (Array.isArray(item.tags) && item.tags.length > 0) {

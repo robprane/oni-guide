@@ -130,6 +130,11 @@
     "image": "PacuFillet.webp"
   },
   {
+    "id": "flying_critter",
+    "name": "Flying Critter",
+    "image": "AbyssBug.webp"
+  },
+  {
     "id": "grain",
     "name": "Grain",
     "image": "SleetWheatGrain.webp"

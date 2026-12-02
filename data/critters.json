@@ -5,7 +5,10 @@
     "name": "Abyss Bug",
     "image": "AbyssBug.webp",
     "description": "This Shine Bug emits no Light, but it makes up for it by having an excellent personality.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
-    "species": "LightBugSpecies"
+    "species": "LightBugSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "azure_bug",
@@ -13,7 +16,10 @@
     "name": "Azure Bug",
     "image": "AzureBug.webp",
     "description": "Azure Bugs emit a soft blue Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
-    "species": "LightBugSpecies"
+    "species": "LightBugSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "bammoth",
@@ -52,6 +58,9 @@
     "species": "BeetaSpecies",
     "dlc": [
       "EXPANSION1_ID"
+    ],
+    "tags": [
+      "flying_critter"
     ]
   },
   {
@@ -99,7 +108,10 @@
     "name": "Coral Bug",
     "image": "CoralBug.webp",
     "description": "Coral Bugs emit a soft pink Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
-    "species": "LightBugSpecies"
+    "species": "LightBugSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "cuddle_pip",
@@ -149,7 +161,10 @@
     "name": "Dense Puft",
     "image": "DensePuft.webp",
     "description": "Dense Pufts are non-aggressive critters that excrete condensed Oxylite with each breath.",
-    "species": "PuftSpecies"
+    "species": "PuftSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "drecko",
@@ -186,7 +201,10 @@
     "name": "Gassy Moo",
     "image": "GassyMoo.webp",
     "description": "Moos are extraterrestrial critters that feed on Gas Grass and excrete Natural Gas.\n\nWhen domesticated and fed, they can be milked for Brackene.",
-    "species": "MooSpecies"
+    "species": "MooSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "gildgo",
@@ -237,6 +255,9 @@
     "species": "MosquitoSpecies",
     "dlc": [
       "DLC4_ID"
+    ],
+    "tags": [
+      "flying_critter"
     ]
   },
   {
@@ -285,7 +306,10 @@
     "name": "Husky Moo",
     "image": "Husky_Moo.webp",
     "description": "Husky Moos are extraterrestrial critters that feed on Plant Husk and Gas Grass, and excrete Carbon Dioxide.\n\nWhen domesticated and fed, they can be milked for Biodiesel.",
-    "species": "MooSpecies"
+    "species": "MooSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "jawbo",
@@ -356,6 +380,9 @@
     "species": "ButterflySpecies",
     "dlc": [
       "DLC4_ID"
+    ],
+    "tags": [
+      "flying_critter"
     ]
   },
   {
@@ -464,7 +491,10 @@
     "name": "Puft",
     "image": "Puft.webp",
     "description": "Pufts are non-aggressive critters that excrete lumps of Slime with each breath.",
-    "species": "PuftSpecies"
+    "species": "PuftSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "puft_prince",
@@ -472,7 +502,10 @@
     "name": "Puft Prince",
     "image": "PuftPrince.webp",
     "description": "The Puft Prince is a lazy critter that excretes little Solid lumps of whatever it has been breathing.",
-    "species": "PuftSpecies"
+    "species": "PuftSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "radiant_bug",
@@ -480,7 +513,10 @@
     "name": "Radiant Bug",
     "image": "RadiantBug.webp",
     "description": "Radiant Bugs emit an extra-bright Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
-    "species": "LightBugSpecies"
+    "species": "LightBugSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "regal_bammoth",
@@ -516,7 +552,10 @@
     "name": "Royal Bug",
     "image": "RoyalBug.webp",
     "description": "Royal Bugs emit a soft purple Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
-    "species": "LightBugSpecies"
+    "species": "LightBugSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "sage_hatch",
@@ -576,7 +615,10 @@
     "name": "Shine Bug",
     "image": "ShineBug.webp",
     "description": "Shine Bugs emit a soft Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
-    "species": "LightBugSpecies"
+    "species": "LightBugSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "shove_vole",
@@ -686,7 +728,10 @@
     "name": "Squeaky Puft",
     "image": "SqueakyPuft.webp",
     "description": "Squeaky Pufts are non-aggressive critters that excrete lumps of Bleach Stone with each breath.",
-    "species": "PuftSpecies"
+    "species": "PuftSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "stone_hatch",
@@ -707,7 +752,10 @@
     "name": "Sun Bug",
     "image": "SunBug.webp",
     "description": "Sun Bugs emit a soft orange Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
-    "species": "LightBugSpecies"
+    "species": "LightBugSpecies",
+    "tags": [
+      "flying_critter"
+    ]
   },
   {
     "id": "sweetle",

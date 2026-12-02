@@ -2,13 +2,15 @@ import { createElement } from '../utils.js?v=6';
 import { createSvgIcon } from '../icons.js?v=9';
 import {
     attachImgFallback,
+    formatAmount,
+    formatAmountNumber,
     formatTemperature,
     getData,
     getMatchLevel,
     getTagMembers,
     loadData,
     prettifyId
-} from '../data-store.js?v=10';
+} from '../data-store.js?v=11';
 import {
     MAX_BUILD_DESC_LEN,
     MAX_BUILD_NAME_LEN,
@@ -44,8 +46,9 @@ import {
     setCalculatorShowPower,
     setLastSyncedEncoded,
     toggleRowAuto,
+    updateCalculatorRowParams,
     updateCalculatorRowTag
-} from '../calculator-state.js?v=15';
+} from '../calculator-state.js?v=16';
 
 function renderPreviewMosaic(previewIds, data) {
     const allItems = data.allItems || {};
@@ -174,8 +177,14 @@ function renderFlowCellContent(cellEl, cellData) {
 function renderPowerCellContent(cellEl, powerObj) {
     cellEl.textContent = '';
     if (!powerObj) {
+        cellEl.removeAttribute('title');
         cellEl.appendChild(createElement('span', { class: 'calc-empty-dash', textContent: '—' }));
         return;
+    }
+    if (powerObj.tooltip) {
+        cellEl.setAttribute('title', powerObj.tooltip);
+    } else {
+        cellEl.removeAttribute('title');
     }
     cellEl.appendChild(createElement('div', {
         class: `calc-flow-line ${powerObj.cssClass}`,
@@ -1460,6 +1469,270 @@ export async function renderCalculator(container, currentPath) {
         positionDeficitPopover();
     };
 
+    const getGeyserRateUnitMeta = () => {
+        const isKg = window.unitSettings && window.unitSettings.mass === 'kg';
+        const isCycle = window.unitSettings && window.unitSettings.time === 'cycle';
+        const massFactor = isKg ? (1 / 1000) : 1;
+        const timeFactor = isCycle ? 600 : 1;
+        return {
+            isKg,
+            isCycle,
+            toDisplayFactor: massFactor * timeFactor,
+            massUnit: isKg ? 'kg' : 'g',
+            timeUnit: isCycle ? 'cycle' : 's',
+            label: `${isKg ? 'kg' : 'g'}/${isCycle ? 'cycle' : 's'}`
+        };
+    };
+
+    const openGeyserPopover = (row, srcDisplay, anchorBtn) => {
+        closeDropdown();
+        activeDeficitAnchor = anchorBtn;
+        activePopoverNav = null;
+        deficitPopover.textContent = '';
+
+        const geyser = row.sourceItem;
+        if (!geyser) return;
+        const gt = geyser.geotuner || null;
+        const unitMeta = getGeyserRateUnitMeta();
+        const defAvgGS = geyser.avg_output_g_s || 0;
+        const defDuty = geyser.avg_erupt_duty || 0.3;
+        const curParams = row.params || {};
+        const curRateGS = curParams.rate !== undefined ? curParams.rate : null;
+        const curDuty = curParams.duty !== undefined ? curParams.duty : defDuty;
+        const curGeotuners = curParams.geotuners || 0;
+
+        const headerClose = createElement('button', {
+            type: 'button',
+            class: 'calc-popover-close',
+            'aria-label': 'Close',
+            textContent: '×'
+        });
+        headerClose.addEventListener('click', closeDeficitPopover);
+
+        const defaultRangeText = (geyser.min_output_g_s && geyser.max_output_g_s)
+            ? `Default avg: ${formatAmountNumber(defAvgGS * unitMeta.toDisplayFactor)} ${unitMeta.label} (${formatAmountNumber(geyser.min_output_g_s * unitMeta.toDisplayFactor)}–${formatAmountNumber(geyser.max_output_g_s * unitMeta.toDisplayFactor)})`
+            : `Default avg: ${formatAmountNumber(defAvgGS * unitMeta.toDisplayFactor)} ${unitMeta.label}`;
+
+        deficitPopover.appendChild(createElement('div', { class: 'calc-popover-header' }, [
+            createElement('div', { class: 'calc-popover-title-wrap' }, [
+                createElement('strong', { class: 'calc-popover-title', textContent: `Tune ${srcDisplay.name}` }),
+                createElement('span', { class: 'calc-popover-deficit muted', textContent: defaultRangeText })
+            ]),
+            headerClose
+        ]));
+
+        const body = createElement('div', { class: 'calc-geyser-popover-body' });
+
+        // 1. Direct Base Average Output (before Geotuning)
+        const avgInput = createElement('input', {
+            type: 'number',
+            class: 'calc-geyser-input',
+            min: '0',
+            step: 'any',
+            placeholder: formatAmountNumber(defAvgGS * unitMeta.toDisplayFactor),
+            value: curRateGS !== null ? formatAmountNumber(curRateGS * unitMeta.toDisplayFactor) : ''
+        });
+
+        // 2. Eruption Duty Cycle (%)
+        const dutyInput = createElement('input', {
+            type: 'number',
+            class: 'calc-geyser-input',
+            min: '0.1',
+            max: '100',
+            step: 'any',
+            placeholder: String(Math.round(defDuty * 1000) / 10),
+            value: String(Math.round(curDuty * 1000) / 10)
+        });
+
+        // 3. Geotuner count (0..max_tuners)
+        const maxTuners = gt ? (gt.max_tuners || 5) : 0;
+        const gtSelect = createElement('select', { class: 'calc-geyser-input' });
+        for (let i = 0; i <= maxTuners; i++) {
+            const pct = gt ? Math.round(i * (gt.mass_boost || 0.2) * 100) : 0;
+            gtSelect.appendChild(createElement('option', {
+                value: String(i),
+                textContent: i === 0 ? '0× Geotuner (none)' : `${i}× Geotuner (+${pct}%)`
+            }));
+        }
+        gtSelect.value = String(curGeotuners);
+
+        // 4. Optional In-Game Analyzed Geyser Helper (emit rate + eruption period + active period -> avg + duty)
+        const emitInput = createElement('input', {
+            type: 'number',
+            class: 'calc-geyser-input is-mini',
+            min: '0',
+            step: 'any',
+            placeholder: `e.g. ${formatAmountNumber((defAvgGS / Math.max(defDuty, 0.001)) * (unitMeta.isKg ? 0.001 : 1))}`
+        });
+        const erupOnInput = createElement('input', { type: 'number', class: 'calc-geyser-input is-mini', min: '0', step: 'any', placeholder: 'on s' });
+        const erupTotInput = createElement('input', { type: 'number', class: 'calc-geyser-input is-mini', min: '0', step: 'any', placeholder: 'every s' });
+        const actOnInput = createElement('input', { type: 'number', class: 'calc-geyser-input is-mini', min: '0', step: 'any', placeholder: 'active cyc' });
+        const actTotInput = createElement('input', { type: 'number', class: 'calc-geyser-input is-mini', min: '0', step: 'any', placeholder: 'every cyc' });
+
+        const summaryEl = createElement('div', { class: 'calc-geyser-summary' });
+
+        const refreshSummary = () => {
+            const rawAvg = parseFloat(avgInput.value);
+            const baseGS = (Number.isFinite(rawAvg) && rawAvg > 0) ? (rawAvg / unitMeta.toDisplayFactor) : defAvgGS;
+            const rawDutyPct = parseFloat(dutyInput.value);
+            const effDuty = (Number.isFinite(rawDutyPct) && rawDutyPct > 0 && rawDutyPct <= 100) ? (rawDutyPct / 100) : defDuty;
+            const n = parseInt(gtSelect.value, 10) || 0;
+            const boost = gt ? (1 + n * (gt.mass_boost || 0.2)) : 1;
+            const boostedGS = baseGS * boost;
+            const boostedDisp = `${formatAmountNumber(boostedGS * unitMeta.toDisplayFactor)} ${unitMeta.label}`;
+            const tempStr = geyser.emission_temp !== undefined
+                ? (n > 0 && gt
+                    ? `${formatTemperature(geyser.emission_temp)} → ${formatTemperature(geyser.emission_temp + n * gt.temp_delta)}`
+                    : formatTemperature(geyser.emission_temp))
+                : '';
+
+            summaryEl.textContent = '';
+            summaryEl.appendChild(createElement('div', {
+                class: 'calc-geyser-summary-line',
+                textContent: `Effective output: ${boostedDisp}${tempStr ? ` @ ${tempStr}` : ''}`
+            }));
+            if (n > 0 && gt && gt.material) {
+                const matName = data.allItems[gt.material]?.name || prettifyId(gt.material);
+                const matGS = n * (gt.quantity_g / gt.duration_s) * effDuty;
+                const matStr = formatAmount({ amount: matGS, unit: 'g', per: 's' }, false);
+                const avgPower = Math.round(n * (gt.power_w || 120) * effDuty * 10) / 10;
+                summaryEl.appendChild(createElement('div', {
+                    class: 'calc-geyser-summary-line muted',
+                    textContent: `Geotuners: ${matStr} ${matName} · -${formatAmountNumber(avgPower)} W avg (-${n * (gt.power_w || 120)} W peak)`
+                }));
+            }
+        };
+
+        const recalcFromAnalyzed = () => {
+            const eOn = parseFloat(erupOnInput.value);
+            const eTot = parseFloat(erupTotInput.value);
+            const aOn = parseFloat(actOnInput.value);
+            const aTot = parseFloat(actTotInput.value);
+            if (eOn > 0 && eTot > 0 && eOn <= eTot && aOn > 0 && aTot > 0 && aOn <= aTot) {
+                const d = (eOn / eTot) * (aOn / aTot);
+                dutyInput.value = String(Math.round(d * 1000) / 10);
+                const emitVal = parseFloat(emitInput.value);
+                if (Number.isFinite(emitVal) && emitVal > 0) {
+                    const emitGS = unitMeta.isKg ? emitVal * 1000 : emitVal;
+                    const avgGS = emitGS * d;
+                    avgInput.value = formatAmountNumber(avgGS * unitMeta.toDisplayFactor);
+                }
+            }
+            refreshSummary();
+        };
+
+        [emitInput, erupOnInput, erupTotInput, actOnInput, actTotInput].forEach(inp => {
+            inp.addEventListener('input', recalcFromAnalyzed);
+        });
+        [avgInput, dutyInput, gtSelect].forEach(el => {
+            el.addEventListener('input', refreshSummary);
+            el.addEventListener('change', refreshSummary);
+        });
+
+        body.appendChild(createElement('label', { class: 'calc-geyser-field' }, [
+            createElement('span', { class: 'calc-geyser-label', textContent: `Base average output (${unitMeta.label})` }),
+            avgInput
+        ]));
+
+        const row2 = createElement('div', { class: 'calc-geyser-field-row' }, [
+            createElement('label', { class: 'calc-geyser-field' }, [
+                createElement('span', { class: 'calc-geyser-label', textContent: 'Eruption duty (%)' }),
+                dutyInput
+            ]),
+            ...(gt ? [createElement('label', { class: 'calc-geyser-field' }, [
+                createElement('span', { class: 'calc-geyser-label', textContent: 'Geotuners' }),
+                gtSelect
+            ])] : [])
+        ]);
+        body.appendChild(row2);
+
+        // Collapsible analyzed geyser calculator
+        const analyzerDetails = createElement('details', { class: 'calc-geyser-analyzer' }, [
+            createElement('summary', { textContent: 'Calculate from analyzed geyser stats' }),
+            createElement('div', { class: 'calc-geyser-analyzer-grid' }, [
+                createElement('div', { class: 'calc-geyser-analyzer-row' }, [
+                    createElement('span', { class: 'muted', textContent: `Emit (${unitMeta.massUnit}/s):` }),
+                    emitInput
+                ]),
+                createElement('div', { class: 'calc-geyser-analyzer-row' }, [
+                    createElement('span', { class: 'muted', textContent: 'Eruption:' }),
+                    erupOnInput,
+                    createElement('span', { class: 'muted', textContent: '/' }),
+                    erupTotInput,
+                    createElement('span', { class: 'muted', textContent: 's' })
+                ]),
+                createElement('div', { class: 'calc-geyser-analyzer-row' }, [
+                    createElement('span', { class: 'muted', textContent: 'Active:' }),
+                    actOnInput,
+                    createElement('span', { class: 'muted', textContent: '/' }),
+                    actTotInput,
+                    createElement('span', { class: 'muted', textContent: 'cyc' })
+                ])
+            ])
+        ]);
+        body.appendChild(analyzerDetails);
+        body.appendChild(summaryEl);
+
+        const applyGeyser = () => {
+            const rawAvg = avgInput.value.trim();
+            const parsedAvg = parseFloat(rawAvg);
+            const nextRate = (rawAvg !== '' && Number.isFinite(parsedAvg) && parsedAvg > 0)
+                ? (parsedAvg / unitMeta.toDisplayFactor)
+                : null;
+            const rawDuty = dutyInput.value.trim();
+            const parsedDuty = parseFloat(rawDuty);
+            const nextDuty = (rawDuty !== '' && Number.isFinite(parsedDuty) && parsedDuty > 0 && parsedDuty <= 100)
+                ? (parsedDuty / 100)
+                : null;
+            const nextGt = parseInt(gtSelect.value, 10) || 0;
+
+            updateCalculatorRowParams(row.id, {
+                rate: nextRate,
+                duty: nextDuty,
+                geotuners: nextGt
+            }, data);
+            closeDeficitPopover();
+            renderTable();
+            scheduleUrlSync();
+        };
+
+        const applyBtn = createElement('button', {
+            type: 'button',
+            class: 'calc-build-action-btn is-primary',
+            textContent: 'Apply'
+        });
+        applyBtn.addEventListener('click', applyGeyser);
+
+        const resetGeyserBtn = createElement('button', {
+            type: 'button',
+            class: 'calc-build-action-btn',
+            textContent: 'Reset to avg'
+        });
+        resetGeyserBtn.addEventListener('click', () => {
+            updateCalculatorRowParams(row.id, { rate: null, duty: null, geotuners: 0 }, data);
+            closeDeficitPopover();
+            renderTable();
+            scheduleUrlSync();
+        });
+
+        body.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                applyGeyser();
+            }
+        });
+
+        body.appendChild(createElement('div', { class: 'calc-geyser-actions' }, [resetGeyserBtn, applyBtn]));
+        refreshSummary();
+
+        deficitPopover.appendChild(body);
+        deficitPopover.classList.remove('hidden');
+        positionDeficitPopover();
+        setTimeout(() => {
+            try { avgInput.focus(); } catch { /* ignore */ }
+        }, 0);
+    };
+
     const renderTotalCellContent = (td, totalData, col) => {
         renderFlowCellContent(td, totalData);
         const deficit = totalData && totalData.deficit;
@@ -2061,6 +2334,106 @@ export async function renderCalculator(container, currentPath) {
                 selectsRow.appendChild(selectEl);
             });
             metaChildren.push(selectsRow);
+        }
+
+        // Multi-branch plant control (e.g. Ovagro Node 1..24 vines, Tower Kelp 1..8, Arbor Tree 1..5)
+        if (row.rawRecipe.maxBranches > 1) {
+            const maxB = row.rawRecipe.maxBranches;
+            const rawLabel = row.rawRecipe.branchLabel || 'branches';
+            const capLabel = rawLabel.charAt(0).toUpperCase() + rawLabel.slice(1);
+            const curB = row.branches !== null && row.branches !== undefined ? row.branches : maxB;
+
+            const branchInput = createElement('input', {
+                type: 'number',
+                class: 'calc-branch-input',
+                min: '1',
+                max: String(maxB),
+                step: '1',
+                value: String(curB),
+                'aria-label': `${capLabel} per ${srcDisplay.name}`
+            });
+
+            const applyBranches = (val, clampInput = false) => {
+                const parsed = Math.round(Number(val));
+                if (!Number.isFinite(parsed) || parsed < 1) return;
+                const clamped = Math.max(1, Math.min(maxB, parsed));
+                if (clampInput) branchInput.value = String(clamped);
+                updateCalculatorRowParams(row.id, { branches: clamped }, data);
+                updateNumbersInPlace(null);
+                scheduleUrlSync();
+            };
+
+            branchInput.addEventListener('input', () => {
+                if (branchInput.value.trim() !== '') {
+                    applyBranches(branchInput.value, false);
+                }
+            });
+            branchInput.addEventListener('blur', () => {
+                const parsed = Math.round(Number(branchInput.value));
+                applyBranches(Number.isFinite(parsed) && parsed >= 1 ? parsed : maxB, true);
+            });
+
+            metaChildren.push(createElement('div', {
+                class: 'calc-param-row',
+                title: `Active ${rawLabel} per plant (1–${maxB}). Scales output only; plant irrigation & fertilization stay fixed.`
+            }, [
+                createElement('span', { class: 'calc-param-label', textContent: `${capLabel}:` }),
+                branchInput,
+                createElement('span', { class: 'calc-param-suffix muted', textContent: `/ ${maxB}` })
+            ]));
+        }
+
+        // Geyser tuning controls (custom emission rate / duty cycle + Geotuners 0..5)
+        if (row.sourceItem && row.sourceItem._type === 'geyser') {
+            const geyser = row.sourceItem;
+            const gt = geyser.geotuner || null;
+            const curParams = row.params || {};
+            const hasCustom = curParams.rate !== undefined || curParams.duty !== undefined;
+            const nGt = row.geotunerCount || 0;
+            const geyserRow = createElement('div', { class: 'calc-geyser-controls' });
+
+            if (gt) {
+                const maxT = gt.max_tuners || 5;
+                const gtSelect = createElement('select', {
+                    class: `calc-tag-select calc-geotuner-select${nGt > 0 ? ' is-tuned' : ''}`,
+                    'aria-label': `Geotuners for ${srcDisplay.name}`,
+                    title: `Geotuners (0–${maxT}): +${Math.round((gt.mass_boost || 0.2) * 100)}% output & +${gt.temp_delta} °C each`
+                });
+                for (let i = 0; i <= maxT; i++) {
+                    const pct = Math.round(i * (gt.mass_boost || 0.2) * 100);
+                    gtSelect.appendChild(createElement('option', {
+                        value: String(i),
+                        textContent: i === 0 ? '0× Geotuner' : `${i}× Geotuner (+${pct}%)`
+                    }));
+                }
+                gtSelect.value = String(nGt);
+                gtSelect.addEventListener('change', () => {
+                    const nextGt = parseInt(gtSelect.value, 10) || 0;
+                    updateCalculatorRowParams(row.id, { geotuners: nextGt }, data);
+                    closeDeficitPopover();
+                    renderTable();
+                    scheduleUrlSync();
+                });
+                geyserRow.appendChild(gtSelect);
+            }
+
+            const tempLabel = row.effectiveTempC !== null && row.effectiveTempC !== undefined
+                ? formatTemperature(row.effectiveTempC)
+                : '';
+            const rateLabel = hasCustom ? 'Custom' : 'Avg';
+            const tuneBtnText = tempLabel ? `${rateLabel} · ${tempLabel}` : `${rateLabel} rate`;
+            const tuneBtn = createElement('button', {
+                type: 'button',
+                class: `calc-geyser-tune-btn${hasCustom || nGt > 0 ? ' is-active' : ''}`,
+                title: 'Configure analyzed geyser emission rate, eruption duty cycle, and Geotuners',
+                textContent: tuneBtnText
+            });
+            tuneBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                openGeyserPopover(row, srcDisplay, tuneBtn);
+            });
+            geyserRow.appendChild(tuneBtn);
+            metaChildren.push(geyserRow);
         }
 
         multControlEl = createElement('div', {

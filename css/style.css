@@ -1979,6 +1979,180 @@ a.calc-source-link:hover .calc-source-name {
     cursor: pointer;
 }
 
+.calc-param-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.78rem;
+    flex-wrap: wrap;
+}
+
+.calc-param-label {
+    color: var(--text-muted, #888);
+    font-weight: 600;
+}
+
+.calc-branch-input {
+    width: 3.1rem;
+    padding: 0.15rem 0.3rem;
+    border-radius: 0.3rem;
+    border: 1px solid var(--border-color);
+    background: var(--input-bg);
+    color: var(--input-text);
+    font: inherit;
+    font-weight: 600;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.calc-branch-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.calc-param-suffix {
+    font-size: 0.75rem;
+}
+
+.calc-geyser-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.calc-geotuner-select.is-tuned {
+    border-style: solid;
+    background: color-mix(in srgb, var(--primary-color) 12%, var(--input-bg));
+    font-weight: 600;
+}
+
+.calc-geyser-tune-btn {
+    padding: 0.2rem 0.5rem;
+    border-radius: 0.3rem;
+    border: 1px solid var(--border-color);
+    background: var(--input-bg);
+    color: var(--text-color);
+    font: inherit;
+    font-size: 0.76rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: border-color 0.15s, background-color 0.15s;
+}
+
+.calc-geyser-tune-btn:hover {
+    border-color: var(--primary-color);
+}
+
+.calc-geyser-tune-btn.is-active {
+    border-color: var(--primary-color);
+    background: color-mix(in srgb, var(--primary-color) 14%, var(--input-bg));
+    color: var(--primary-color);
+}
+
+.calc-geyser-popover-body {
+    padding: 0.75rem 0.85rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    font-size: 0.84rem;
+}
+
+.calc-geyser-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    flex: 1;
+    min-width: 0;
+}
+
+.calc-geyser-field-row {
+    display: flex;
+    gap: 0.55rem;
+}
+
+.calc-geyser-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-muted, #888);
+}
+
+.calc-geyser-input {
+    width: 100%;
+    padding: 0.38rem 0.5rem;
+    border-radius: 0.35rem;
+    border: 1px solid var(--border-color);
+    background: var(--input-bg);
+    color: var(--input-text);
+    font: inherit;
+    font-size: 0.84rem;
+    box-sizing: border-box;
+    font-variant-numeric: tabular-nums;
+}
+
+.calc-geyser-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.calc-geyser-input.is-mini {
+    width: 4.4rem;
+    padding: 0.24rem 0.35rem;
+    font-size: 0.78rem;
+}
+
+.calc-geyser-analyzer {
+    border: 1px dashed var(--border-color);
+    border-radius: 0.4rem;
+    padding: 0.45rem 0.6rem;
+    font-size: 0.78rem;
+}
+
+.calc-geyser-analyzer summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--primary-color);
+    user-select: none;
+}
+
+.calc-geyser-analyzer-grid {
+    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.calc-geyser-analyzer-row {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+}
+
+.calc-geyser-summary {
+    padding: 0.45rem 0.6rem;
+    border-radius: 0.35rem;
+    background: color-mix(in srgb, var(--primary-color) 8%, var(--card-bg));
+    border: 1px solid color-mix(in srgb, var(--primary-color) 25%, transparent);
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    font-size: 0.78rem;
+}
+
+.calc-geyser-summary-line {
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.calc-geyser-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.45rem;
+    margin-top: 0.1rem;
+}
+
 .calc-cell {
     text-align: center;
     white-space: nowrap;
@@ -2215,6 +2389,11 @@ a.calc-source-link:hover .calc-source-name {
 .calc-col-recipe-meta .calc-tag-select {
     width: 100%;
     max-width: 12.5rem;
+}
+
+.calc-col-recipe-meta .calc-param-row,
+.calc-col-recipe-meta .calc-geyser-controls {
+    justify-content: center;
 }
 
 .calc-table.is-transposed tr.calc-transposed-count-row th {

@@ -600,6 +600,8 @@ def main() -> None:
             item_tags[obj["id"]].add("critter_hoverer")
         if is_trappable_critter and ("Walker" in ctags or "Hoverer" in ctags):
             item_tags[obj["id"]].add("saturn_trap_prey")
+        if (not is_robot) and ("Flyer" in ctags):
+            item_tags[obj["id"]].add("flying_critter")
 
     # --- 6. Eggs ---
     for egg in raw.get("eggs", []):
@@ -621,14 +623,17 @@ def main() -> None:
                     obj["image"] = b_egg
 
     # --- 7. Plants ---
-    # Skip internal branch prefabs when parent tree exists (merge SeaTreeBranch crop into SeaTree)
+    # Skip internal branch prefabs when parent tree/node exists
+    # (merge SeaTreeBranch crop into SeaTree, and VineBranch crop into VineMother)
     branch_prefabs = {
         p["branchGrower"]["branchPrefabName"]
         for p in raw.get("plants", [])
         if p.get("branchGrower") and p["branchGrower"].get("branchPrefabName")
     }
     branch_prefabs.add("SeaTreeBranch")
+    branch_prefabs.add("VineBranch")
     sea_tree_branch = raw_plants_by_id.get("SeaTreeBranch")
+    vine_branch = raw_plants_by_id.get("VineBranch")
 
     for p in raw.get("plants", []):
         name = p.get("name") or ""
@@ -638,6 +643,10 @@ def main() -> None:
             p["crop"] = sea_tree_branch["crop"]
             if sea_tree_branch.get("seedProducer"):
                 p["seedProducer"] = sea_tree_branch["seedProducer"]
+        if p["id"] == "VineMother" and not p.get("crop") and vine_branch and vine_branch.get("crop"):
+            p["crop"] = vine_branch["crop"]
+            if vine_branch.get("seedProducer"):
+                p["seedProducer"] = vine_branch["seedProducer"]
         extra = {
             "description": p.get("description"),
             "dlc": p.get("requiredDlcIds"),
@@ -666,6 +675,31 @@ def main() -> None:
                     obj["image"] = p_seed
 
     # --- 9. Geysers ---
+    # Exact Geotuner category settings from GeoTunerConfig.cs (Assembly-CSharp)
+    GEOTUNER_CATEGORIES = {
+        "water":       {"materialGameId": "BleachStone", "quantity_g": 50000,  "duration_s": 600, "mass_boost": 0.2, "temp_delta": 20,  "max_tuners": 5, "power_w": 120},
+        "organic":     {"materialGameId": "Salt",        "quantity_g": 50000,  "duration_s": 600, "mass_boost": 0.2, "temp_delta": 15,  "max_tuners": 5, "power_w": 120},
+        "hydrocarbon": {"materialGameId": "Katairite",   "quantity_g": 100000, "duration_s": 600, "mass_boost": 0.2, "temp_delta": 15,  "max_tuners": 5, "power_w": 120},
+        "volcano":     {"materialGameId": "Katairite",   "quantity_g": 100000, "duration_s": 600, "mass_boost": 0.2, "temp_delta": 150, "max_tuners": 5, "power_w": 120},
+        "metals":      {"materialGameId": "Phosphorus",  "quantity_g": 80000,  "duration_s": 600, "mass_boost": 0.2, "temp_delta": 50,  "max_tuners": 5, "power_w": 120},
+        "co2":         {"materialGameId": "ToxicSand",   "quantity_g": 50000,  "duration_s": 600, "mass_boost": 0.2, "temp_delta": 5,   "max_tuners": 5, "power_w": 120},
+        "default":     {"materialGameId": "Dirt",        "quantity_g": 50000,  "duration_s": 600, "mass_boost": 0.1, "temp_delta": 10,  "max_tuners": 5, "power_w": 120},
+    }
+    GEOTUNER_GEYSER_CATEGORY = {
+        "steam": "water", "hot_steam": "water", "hot_water": "water",
+        "salt_water": "water", "slush_salt_water": "water", "filthy_water": "water",
+        "slush_water": "water", "murky_brine": "water",
+        "slimy_po2": "organic", "hot_po2": "organic",
+        "chlorine_gas": "organic", "chlorine_gas_cool": "organic",
+        "methane": "hydrocarbon", "hot_hydrogen": "hydrocarbon",
+        "liquid_sulfur": "hydrocarbon", "oil_drip": "hydrocarbon",
+        "small_volcano": "volcano", "big_volcano": "volcano",
+        "molten_copper": "metals", "molten_gold": "metals", "molten_iron": "metals",
+        "molten_aluminum": "metals", "molten_cobalt": "metals",
+        "molten_niobium": "metals", "molten_tungsten": "metals",
+        "hot_co2": "co2", "liquid_co2": "co2",
+    }
+
     # Deduplicate legacy geyser prefabs (e.g. MethaneGeyser, NiobiumGeyser, ChlorineGeyser, Geyser)
     # whenever a canonical GeyserGeneric_* prefab exists for the same geyserTypeId.
     generic_geyser_types = {
@@ -679,9 +713,29 @@ def main() -> None:
             continue
         if not g["id"].startswith("GeyserGeneric_") and g.get("geyserTypeId") in generic_geyser_types:
             continue
-        avg_g_s = ((g["minRatePerCycleKg"] + g["maxRatePerCycleKg"]) / 2.0 / 600.0) * ((g["minYearPercent"] + g["maxYearPercent"]) / 2.0) * 1000.0
+        avg_iter_pct = (g["minIterationPercent"] + g["maxIterationPercent"]) / 2.0
+        avg_year_pct = (g["minYearPercent"] + g["maxYearPercent"]) / 2.0
+        avg_erupt_duty = avg_iter_pct * avg_year_pct
+        avg_g_s = ((g["minRatePerCycleKg"] + g["maxRatePerCycleKg"]) / 2.0 / 600.0) * avg_year_pct * 1000.0
         min_g_s = (g["minRatePerCycleKg"] / 600.0) * g["minYearPercent"] * 1000.0
         max_g_s = (g["maxRatePerCycleKg"] / 600.0) * g["maxYearPercent"] * 1000.0
+
+        gt_cat = GEOTUNER_GEYSER_CATEGORY.get(g.get("geyserTypeId"), "default")
+        gt_cfg = GEOTUNER_CATEGORIES[gt_cat]
+        gt_mat_site = game_to_site.get(gt_cfg["materialGameId"])
+        geotuner_meta = None
+        if gt_mat_site:
+            geotuner_meta = {
+                "category": gt_cat,
+                "material": gt_mat_site,
+                "quantity_g": gt_cfg["quantity_g"],
+                "duration_s": gt_cfg["duration_s"],
+                "mass_boost": gt_cfg["mass_boost"],
+                "temp_delta": gt_cfg["temp_delta"],
+                "max_tuners": gt_cfg["max_tuners"],
+                "power_w": gt_cfg["power_w"],
+            }
+
         extra = {
             "description": g.get("description"),
             "emission_temp": round_num(g["temperatureC"]) if g.get("temperatureC") is not None else None,
@@ -689,6 +743,8 @@ def main() -> None:
             "avg_output_g_s": round_num(avg_g_s) if avg_g_s > 0 else None,
             "min_output_g_s": round_num(min_g_s) if min_g_s > 0 else None,
             "max_output_g_s": round_num(max_g_s) if max_g_s > 0 else None,
+            "avg_erupt_duty": round_num(avg_erupt_duty) if avg_erupt_duty > 0 else None,
+            "geotuner": geotuner_meta,
             "dlc": g.get("requiredDlcIds"),
         }
         add_entity("geyser", g["id"], name, extra)
@@ -807,10 +863,10 @@ def main() -> None:
     }
 
     # Pre-register tags that already have item members
-    for tid in list(GAME_TAG_TO_SITE_TAG.values()) + ["saturn_trap_prey"]:
+    for tid in list(GAME_TAG_TO_SITE_TAG.values()) + ["saturn_trap_prey", "flying_critter"]:
         members = sorted(sid for sid, tset in item_tags.items() if tid in tset)
         if members:
-            ensure_tag(tid, members_site_ids=members)
+            ensure_tag(tid, name=("Flying Critter" if tid == "flying_critter" else None), members_site_ids=members)
 
     # Helper: convert a set of gameIds into a clean reusable tag
     dynamic_set_to_tag: dict[frozenset[str], str] = {}
@@ -1530,31 +1586,55 @@ def main() -> None:
                     cons.append(make_entry(ref[0], ref[1], ec_c["kgPerSec"] * 1000.0, "g", "s"))
 
         # Standalone ElementEmitters
+        emitted_elements = set()
         for em in p.get("elementEmitters") or []:
             ref = resolve_ref(em["element"])
             if ref and em.get("kgPerSec", 0) > 0:
+                emitted_elements.add(em["element"])
                 prod.append(make_entry(ref[0], ref[1], em["kgPerSec"] * 1000.0, "g", "s"))
+
+        # Flue Coral (OxyCoral): emits 150 g/s Oxygen via custom OxyCoral.Def (1.5× standard Duplicant consumption)
+        if gid == "OxyCoral" and "Oxygen" not in emitted_elements:
+            ox_ref = resolve_ref("Oxygen")
+            if ox_ref:
+                prod.append(make_entry(ox_ref[0], ox_ref[1], 150.0, "g", "s"))
+
+        # Lura Plant (FlyTrapPlant): consumes 1 flying critter per 12-cycle digestion to produce 264 kg Amber
+        if gid == "FlyTrapPlant" and "flying_critter" in tags_registry:
+            crop_dur = (p.get("crop") or {}).get("cropDurationSec") or 7200.0
+            cons.append(make_entry("tag", "flying_critter", 1.0 / crop_dur, "unit", "s", {"note": "1 flying critter / 12 cycles"}))
 
         # Crop production
         crop = p.get("crop")
+        branch_mult = 1
+        branch_label = None
         if crop and crop.get("cropDurationSec", 0) > 0:
             dur_s = crop["cropDurationSec"]
-            # Arbor Tree grows 5 branches -> multiply branch crop by maxBranchCount for ForestTree
-            branch_mult = 1
-            if gid == "ForestTree" and p.get("branchGrower"):
-                branch_mult = p["branchGrower"].get("maxBranchCount") or 5
+            # Multi-branch plants: irrigation/fertilization is fixed per root/node while crop scales per branch
+            if gid == "ForestTree":
+                branch_mult = (p.get("branchGrower") or {}).get("maxBranchCount") or 5
+                branch_label = "branches"
+            elif gid == "SeaTree":
+                branch_mult = (p.get("branchGrower") or {}).get("maxBranchCount") or 8
+                branch_label = "branches"
+            elif gid == "VineMother":
+                branch_mult = (p.get("branchGrower") or {}).get("maxBranchCount") or 24
+                branch_label = "vines"
             for cp in crop.get("products") or []:
                 cid = cp["cropId"]
                 if cid not in game_to_site:
                     continue
                 qty = cp["quantity"] * branch_mult
                 is_m = is_mass_entity(cid)
+                extra_note = None
+                if branch_mult > 1 and branch_label:
+                    extra_note = {"note": f"at max {branch_mult} {branch_label} (fixed plant input)"}
                 if is_m:
                     rate_g_s = (qty * 1000.0) / dur_s
-                    prod.append(make_entry("element", game_to_site[cid], rate_g_s, "g", "s"))
+                    prod.append(make_entry("element", game_to_site[cid], rate_g_s, "g", "s", extra_note))
                 else:
                     rate_u_s = qty / dur_s
-                    prod.append(make_entry("element", game_to_site[cid], rate_u_s, "unit", "s"))
+                    prod.append(make_entry("element", game_to_site[cid], rate_u_s, "unit", "s", extra_note))
 
             # Bonus seed drop on harvest (SeedProducer.CropPickedInternal):
             # Only Harvest / HarvestOnly plants roll seedDropChances (0.1 base, modified by branch multiplier).
@@ -1568,21 +1648,29 @@ def main() -> None:
             ):
                 seed_gid = sp["seedId"]
                 base_chance = sp.get("seedDropChance") or 0.1
-                chance_mult = 0.125 if gid == "SeaTree" else ((1.0 / 6.0) if gid == "VineBranch" else 1.0)
+                chance_mult = 0.125 if gid == "SeaTree" else ((1.0 / 6.0) if gid in ("VineMother", "VineBranch") else 1.0)
                 eff_chance = base_chance * chance_mult
                 if eff_chance > 0:
                     pct_str = f"{eff_chance * 100.0:.2f}".rstrip("0").rstrip(".")
-                    # 1 seed = 1 kg (1000 g) in ONI
-                    seed_entry = make_entry("element", game_to_site[seed_gid], (eff_chance * 1000.0) / dur_s, "g", "s")
-                    seed_entry["note"] = (
-                        f"{pct_str}% base chance / branch"
-                        if chance_mult < 1.0
-                        else f"{pct_str}% base chance / harvest"
-                    )
+                    # 1 seed = 1 kg (1000 g) in ONI; multiply across all branches when merged into root/node
+                    seed_entry = make_entry("element", game_to_site[seed_gid], (eff_chance * branch_mult * 1000.0) / dur_s, "g", "s")
+                    if branch_mult > 1 and branch_label:
+                        singular = "vine" if branch_label == "vines" else "branch"
+                        seed_entry["note"] = f"{pct_str}% base chance / {singular} × {branch_mult}"
+                    else:
+                        seed_entry["note"] = (
+                            f"{pct_str}% base chance / branch"
+                            if chance_mult < 1.0
+                            else f"{pct_str}% base chance / harvest"
+                        )
                     prod.append(seed_entry)
 
         if cons or prod:
-            add_recipe({"source": src_id, "consumed": cons, "produced": prod})
+            plant_rec: dict[str, Any] = {"source": src_id, "consumed": cons, "produced": prod}
+            if branch_mult > 1 and branch_label:
+                plant_rec["maxBranches"] = branch_mult
+                plant_rec["branchLabel"] = branch_label
+            add_recipe(plant_rec)
 
         # Live-growth grazing recipe for plants eaten directly by critters (EatPlantDirectly):
         # Connects critter `% growth/s` consumption to exact domestic plant count (no harvest yield when grazed).
@@ -1597,11 +1685,15 @@ def main() -> None:
                     if num_stems > 1
                     else f"domestic growth ({dur_cyc_str} cycles)"
                 )
-                add_recipe({
+                grazing_rec: dict[str, Any] = {
                     "source": src_id,
                     "consumed": list(cons),
                     "produced": [make_entry("element", src_id, growth_pct_per_s, "% growth", "s", {"note": growth_note})],
-                })
+                }
+                if num_stems > 1:
+                    grazing_rec["maxBranches"] = num_stems
+                    grazing_rec["branchLabel"] = "branches"
+                add_recipe(grazing_rec)
 
         # Stored-element grazing recipe (e.g. Bonbon Tree / SpaceTree -> stored Nectar for Spigot Seal)
         if gid in grazed_storage_plant_gids and p.get("spaceTree"):
@@ -2055,6 +2147,24 @@ def main() -> None:
                 "produced": [entry],
             })
 
+    # Geotuner material recipes (for Recipes DB visibility; Calculator also adds live duty-scaled tuning on each Geyser row)
+    if "GeoTuner" in game_to_site:
+        geotuner_src = game_to_site["GeoTuner"]
+        geotuner_recipe_specs = [
+            ("BleachStone", 50000.0, "Water geysers & steam vents (+20% output, +20 °C per Geotuner, max 5)"),
+            ("Salt",        50000.0, "Polluted Oxygen & Chlorine vents (+20% output, +15 °C per Geotuner, max 5)"),
+            ("Katairite",  100000.0, "Natural Gas, Hydrogen, Oil & Sulfur vents (+20% output, +15 °C) or Volcanoes (+150 °C)"),
+            ("Phosphorus",  80000.0, "Metal volcanoes (+20% output, +50 °C per Geotuner, max 5)"),
+            ("ToxicSand",   50000.0, "Carbon Dioxide geysers & vents (+20% output, +5 °C per Geotuner, max 5)"),
+        ]
+        for mat_gid, qty_g, note in geotuner_recipe_specs:
+            if mat_gid in game_to_site:
+                add_recipe({
+                    "source": geotuner_src,
+                    "consumed": [make_entry("element", game_to_site[mat_gid], qty_g, "g", "600s erupting", {"note": note})],
+                    "produced": [],
+                })
+
     # --- H. Manual Overrides (exporter/overrides.json) ---
     for ov in overrides.get("extraRecipes", []):
         if ov.get("source") in ("heat", "cool", "emit"):
@@ -2096,7 +2206,7 @@ def main() -> None:
                     used_tags_in_recipes.add(entry["tag"])
 
     # Keep all tags used in recipes + core gameplay tags (filter, refined_metal, building_wood, edible, etc.)
-    core_tags = set(GAME_TAG_TO_SITE_TAG.values()) | {"saturn_trap_prey", "fiber", "grain"}
+    core_tags = set(GAME_TAG_TO_SITE_TAG.values()) | {"saturn_trap_prey", "flying_critter", "fiber", "grain"}
     kept_tags = used_tags_in_recipes | (core_tags & set(tags_registry.keys()))
 
     final_tags_list: list[dict[str, Any]] = []

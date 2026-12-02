@@ -9995,9 +9995,12 @@
         "element": "wood",
         "amount": 555.55556,
         "unit": "g",
-        "per": "s"
+        "per": "s",
+        "note": "at max 5 branches (fixed plant input)"
       }
-    ]
+    ],
+    "maxBranches": 5,
+    "branchLabel": "branches"
   },
   {
     "source": "arbor_tree",
@@ -10023,7 +10026,9 @@
         "per": "s",
         "note": "5 branches × 4.5 cycles"
       }
-    ]
+    ],
+    "maxBranches": 5,
+    "branchLabel": "branches"
   },
   {
     "source": "gas_grass",
@@ -10811,7 +10816,9 @@
         "per": "s",
         "note": "5 branches × 4.5 cycles"
       }
-    ]
+    ],
+    "maxBranches": 5,
+    "branchLabel": "branches"
   },
   {
     "source": "bonbon_tree",
@@ -10835,7 +10842,15 @@
   },
   {
     "source": "lura_plant",
-    "consumed": [],
+    "consumed": [
+      {
+        "tag": "flying_critter",
+        "amount": 0.00013888889,
+        "unit": "unit",
+        "per": "s",
+        "note": "1 flying critter / 12 cycles"
+      }
+    ],
     "produced": [
       {
         "element": "amber",
@@ -10998,26 +11013,24 @@
         "per": "s"
       }
     ],
-    "produced": []
-  },
-  {
-    "source": "ovagro_vine",
-    "consumed": [],
     "produced": [
       {
         "element": "ovagro_fig",
-        "amount": 0.55555556,
+        "amount": 13.333333,
         "unit": "g",
-        "per": "s"
+        "per": "s",
+        "note": "at max 24 vines (fixed plant input)"
       },
       {
         "element": "ovagro_node_seed",
-        "amount": 0.0092592593,
+        "amount": 0.22222222,
         "unit": "g",
         "per": "s",
-        "note": "1.67% base chance / branch"
+        "note": "1.67% base chance / vine × 24"
       }
-    ]
+    ],
+    "maxBranches": 24,
+    "branchLabel": "vines"
   },
   {
     "source": "gum_palm",
@@ -11107,7 +11120,14 @@
         "per": "s"
       }
     ],
-    "produced": []
+    "produced": [
+      {
+        "element": "oxygen",
+        "amount": 150.0,
+        "unit": "g",
+        "per": "s"
+      }
+    ]
   },
   {
     "source": "tower_kelp",
@@ -11128,18 +11148,21 @@
     "produced": [
       {
         "element": "kelpole",
-        "amount": 0.00055555556,
+        "amount": 0.0044444444,
         "unit": "unit",
-        "per": "s"
+        "per": "s",
+        "note": "at max 8 branches (fixed plant input)"
       },
       {
         "element": "tower_kelp_seed",
-        "amount": 0.0069444444,
+        "amount": 0.055555556,
         "unit": "g",
         "per": "s",
-        "note": "1.25% base chance / branch"
+        "note": "1.25% base chance / branch × 8"
       }
-    ]
+    ],
+    "maxBranches": 8,
+    "branchLabel": "branches"
   },
   {
     "source": "starnacle",
@@ -15844,6 +15867,71 @@
         "amountMax": 5333.3333
       }
     ]
+  },
+  {
+    "source": "geotuner",
+    "consumed": [
+      {
+        "element": "bleach_stone",
+        "amount": 50000.0,
+        "unit": "g",
+        "per": "600s erupting",
+        "note": "Water geysers & steam vents (+20% output, +20 °C per Geotuner, max 5)"
+      }
+    ],
+    "produced": []
+  },
+  {
+    "source": "geotuner",
+    "consumed": [
+      {
+        "element": "salt",
+        "amount": 50000.0,
+        "unit": "g",
+        "per": "600s erupting",
+        "note": "Polluted Oxygen & Chlorine vents (+20% output, +15 °C per Geotuner, max 5)"
+      }
+    ],
+    "produced": []
+  },
+  {
+    "source": "geotuner",
+    "consumed": [
+      {
+        "element": "abyssalite",
+        "amount": 100000.0,
+        "unit": "g",
+        "per": "600s erupting",
+        "note": "Natural Gas, Hydrogen, Oil & Sulfur vents (+20% output, +15 °C) or Volcanoes (+150 °C)"
+      }
+    ],
+    "produced": []
+  },
+  {
+    "source": "geotuner",
+    "consumed": [
+      {
+        "element": "refined_phosphorus",
+        "amount": 80000.0,
+        "unit": "g",
+        "per": "600s erupting",
+        "note": "Metal volcanoes (+20% output, +50 °C per Geotuner, max 5)"
+      }
+    ],
+    "produced": []
+  },
+  {
+    "source": "geotuner",
+    "consumed": [
+      {
+        "element": "polluted_dirt",
+        "amount": 50000.0,
+        "unit": "g",
+        "per": "600s erupting",
+        "note": "Carbon Dioxide geysers & vents (+20% output, +5 °C per Geotuner, max 5)"
+      }
+    ],
+    "produced": []
   },
   {
     "source": "bionic_duplicant",

@@ -3,7 +3,7 @@ import {
     formatAmountNumber,
     getTagMembers,
     prettifyId
-} from './data-store.js?v=10';
+} from './data-store.js?v=11';
 
 export const CALC_STORAGE_KEY = 'oni_calculator_state_v1';
 export const CALC_SAVED_BUILDS_KEY = 'oni_calculator_saved_v1';
@@ -66,6 +66,28 @@ export function normalizeTagSelections(tagSelections) {
     return out;
 }
 
+export function normalizeRowParams(params) {
+    if (!params || typeof params !== 'object') return {};
+    const out = {};
+    if (params.branches !== undefined && params.branches !== null) {
+        const b = Math.round(Number(params.branches));
+        if (Number.isFinite(b) && b >= 1) out.branches = b;
+    }
+    if (params.rate !== undefined && params.rate !== null && params.rate !== '') {
+        const r = Number(params.rate);
+        if (Number.isFinite(r) && r > 0) out.rate = Math.round(r * 1e6) / 1e6;
+    }
+    if (params.duty !== undefined && params.duty !== null && params.duty !== '') {
+        const d = Number(params.duty);
+        if (Number.isFinite(d) && d > 0 && d <= 1) out.duty = Math.round(d * 1e6) / 1e6;
+    }
+    if (params.geotuners !== undefined && params.geotuners !== null) {
+        const g = Math.round(Number(params.geotuners));
+        if (Number.isFinite(g) && g >= 1 && g <= 5) out.geotuners = g;
+    }
+    return out;
+}
+
 export function makeRowId(recipeKey, tagSelections = {}) {
     const norm = normalizeTagSelections(tagSelections);
     const keys = Object.keys(norm);
@@ -110,6 +132,8 @@ function serializeRowsForStorage(rows) {
             multiplier: roundMultiplier(r.multiplier)
         };
         if (r.autoTarget) out.autoTarget = r.autoTarget;
+        const cleanParams = normalizeRowParams(r.params);
+        if (Object.keys(cleanParams).length > 0) out.params = cleanParams;
         return out;
     });
 }
@@ -212,11 +236,15 @@ function sanitizeRows(rawRows) {
             const existing = byId.get(id);
             existing.multiplier = roundMultiplier(existing.multiplier + mult);
             if (!existing.autoTarget && autoTarget) existing.autoTarget = autoTarget;
+            if (r.params && Object.keys(existing.params || {}).length === 0) {
+                existing.params = normalizeRowParams(r.params);
+            }
         } else {
             const clean = {
                 id,
                 recipeKey: r.recipeKey,
                 tagSelections,
+                params: normalizeRowParams(r.params),
                 multiplier: mult,
                 autoTarget,
                 driverSeq: autoTarget === 'root' ? ++driverSeqCounter : 0,
@@ -259,7 +287,8 @@ export function getCalculatorState() {
     return {
         rows: state.rows.map(r => ({
             ...r,
-            tagSelections: { ...r.tagSelections }
+            tagSelections: { ...r.tagSelections },
+            params: { ...(r.params || {}) }
         })),
         showPower: state.showPower,
         activeBuildId: state.activeBuildId || null,
@@ -426,6 +455,7 @@ export function addCalculatorRecipe(recipeKey, tagSelections = {}, multiplier = 
         id,
         recipeKey,
         tagSelections: normTags,
+        params: {},
         multiplier: addMult,
         autoTarget: cleanAuto,
         driverSeq: cleanAuto === 'root' ? ++driverSeqCounter : 0,
@@ -435,7 +465,65 @@ export function addCalculatorRecipe(recipeKey, tagSelections = {}, multiplier = 
     state.rows.push(row);
     persistState();
     notifyUpdated();
-    return { row: { ...row, tagSelections: { ...row.tagSelections } }, merged: false };
+    return { row: { ...row, tagSelections: { ...row.tagSelections }, params: {} }, merged: false };
+}
+
+export function updateCalculatorRowParams(rowId, patch, data = null) {
+    ensureLoaded();
+    const row = state.rows.find(r => r.id === rowId);
+    if (!row) return false;
+
+    const rawRecipe = data ? getRecipeByKeyOrChoice(row.recipeKey, data) : null;
+    const sourceItem = (rawRecipe && data && data.allItems) ? data.allItems[rawRecipe.source] : null;
+    const merged = { ...(row.params || {}) };
+
+    if (patch && typeof patch === 'object') {
+        Object.keys(patch).forEach(k => {
+            const val = patch[k];
+            if (val === null || val === undefined || val === '') {
+                delete merged[k];
+            } else {
+                merged[k] = val;
+            }
+        });
+    }
+
+    // Clamp / drop values that match defaults so storage & URLs stay compact
+    if (rawRecipe && rawRecipe.maxBranches > 1 && merged.branches !== undefined) {
+        const clamped = Math.max(1, Math.min(rawRecipe.maxBranches, Math.round(Number(merged.branches))));
+        if (!Number.isFinite(clamped) || clamped === rawRecipe.maxBranches) {
+            delete merged.branches;
+        } else {
+            merged.branches = clamped;
+        }
+    }
+    if (sourceItem && sourceItem._type === 'geyser') {
+        const maxT = (sourceItem.geotuner && sourceItem.geotuner.max_tuners) || 5;
+        if (merged.geotuners !== undefined) {
+            const g = Math.max(0, Math.min(maxT, Math.round(Number(merged.geotuners))));
+            if (!Number.isFinite(g) || g === 0) {
+                delete merged.geotuners;
+            } else {
+                merged.geotuners = g;
+            }
+        }
+        if (merged.duty !== undefined) {
+            const d = Number(merged.duty);
+            const defDuty = sourceItem.avg_erupt_duty || 0.3;
+            if (!Number.isFinite(d) || d <= 0 || d > 1 || Math.abs(d - defDuty) < 1e-5) {
+                delete merged.duty;
+            }
+        }
+    }
+
+    row.params = normalizeRowParams(merged);
+    if (data) {
+        recomputeAutoMultipliers(data);
+    } else {
+        persistState();
+        notifyUpdated();
+    }
+    return true;
 }
 
 export function setCalculatorMultiplier(rowId, multiplier, { unlockAuto = true } = {}) {
@@ -615,6 +703,26 @@ async function streamTransformBytes(bytes, stream) {
     return out;
 }
 
+function encodeRowParamsCompact(params) {
+    const clean = normalizeRowParams(params);
+    const out = {};
+    if (clean.branches !== undefined) out.b = clean.branches;
+    if (clean.rate !== undefined) out.r = clean.rate;
+    if (clean.duty !== undefined) out.d = clean.duty;
+    if (clean.geotuners !== undefined) out.g = clean.geotuners;
+    return out;
+}
+
+function decodeRowParamsCompact(raw) {
+    if (!raw || typeof raw !== 'object') return {};
+    return normalizeRowParams({
+        branches: raw.b !== undefined ? raw.b : raw.branches,
+        rate: raw.r !== undefined ? raw.r : raw.rate,
+        duty: raw.d !== undefined ? raw.d : raw.duty,
+        geotuners: raw.g !== undefined ? raw.g : raw.geotuners
+    });
+}
+
 function buildUrlPayload(targetState) {
     const payload = {
         v: 1,
@@ -622,6 +730,11 @@ function buildUrlPayload(targetState) {
         r: targetState.rows.map(row => {
             const tags = normalizeTagSelections(row.tagSelections);
             const hasTags = Object.keys(tags).length > 0;
+            const compactParams = encodeRowParamsCompact(row.params);
+            const hasParams = Object.keys(compactParams).length > 0;
+            if (hasParams) {
+                return [row.recipeKey, roundMultiplier(row.multiplier), tags, row.autoTarget || '', compactParams];
+            }
             if (row.autoTarget) {
                 return [row.recipeKey, roundMultiplier(row.multiplier), tags, row.autoTarget];
             }
@@ -648,7 +761,8 @@ function parseDecodedPayload(json) {
             recipeKey: entry[0],
             multiplier: entry[1] !== undefined ? entry[1] : 1,
             tagSelections: entry[2] && typeof entry[2] === 'object' ? entry[2] : {},
-            autoTarget: typeof entry[3] === 'string' && entry[3].trim() !== '' ? entry[3].trim() : null
+            autoTarget: typeof entry[3] === 'string' && entry[3].trim() !== '' ? entry[3].trim() : null,
+            params: entry[4] && typeof entry[4] === 'object' ? decodeRowParamsCompact(entry[4]) : {}
         }));
 
     return {
@@ -1480,6 +1594,116 @@ export function getSwitchableChoiceGroup(row, data) {
     };
 }
 
+/**
+ * Applies row-specific tuning parameters (multi-branch plant branch count, custom geyser
+ * emission rate / eruption duty cycle, and Geotuners 0..5) to a base recipe.
+ * Consumed inputs on multi-branch plants stay fixed while produced outputs scale by branches/maxBranches.
+ * Geotuners multiply geyser output by (1 + 0.2 * N), add Geotuner material consumption scaled by
+ * eruption duty cycle, and add average active wattage while erupting.
+ */
+export function getEffectiveRecipeForRow(rawRecipe, rowParams, allItems) {
+    const params = normalizeRowParams(rowParams);
+    const sourceItem = (rawRecipe && allItems) ? allItems[rawRecipe.source] || null : null;
+    let recipe = rawRecipe;
+    let extraPowerW = 0;
+    let extraPowerTooltip = '';
+    let effectiveTempC = null;
+    let effectiveDuty = null;
+    let geotunerCount = 0;
+    let branches = null;
+
+    if (!rawRecipe) {
+        return { recipe, extraPowerW, extraPowerTooltip, effectiveTempC, effectiveDuty, geotunerCount, branches };
+    }
+
+    // 1. Multi-branch plants (Ovagro Node 1..24 vines, Tower Kelp 1..8, Arbor Tree 1..5, etc.)
+    if (rawRecipe.maxBranches > 1) {
+        const maxB = rawRecipe.maxBranches;
+        const label = rawRecipe.branchLabel || 'branches';
+        branches = params.branches !== undefined ? Math.max(1, Math.min(maxB, params.branches)) : maxB;
+        if (branches !== maxB) {
+            const scale = branches / maxB;
+            recipe = {
+                ...rawRecipe,
+                consumed: rawRecipe.consumed || [],
+                produced: (rawRecipe.produced || []).map(entry => {
+                    const copy = { ...entry };
+                    if (copy.amount !== undefined) copy.amount = copy.amount * scale;
+                    if (copy.amountMin !== undefined) copy.amountMin = copy.amountMin * scale;
+                    if (copy.amountMax !== undefined) copy.amountMax = copy.amountMax * scale;
+                    copy.note = `${branches}/${maxB} ${label} (fixed plant input)`;
+                    return copy;
+                })
+            };
+        }
+    }
+
+    // 2. Geysers (custom emission rate, eruption duty cycle, Geotuning 0..5)
+    if (sourceItem && sourceItem._type === 'geyser') {
+        const gt = sourceItem.geotuner || null;
+        const maxTuners = gt ? (gt.max_tuners || 5) : 5;
+        geotunerCount = gt && params.geotuners ? Math.max(0, Math.min(maxTuners, params.geotuners)) : 0;
+        const defaultDuty = sourceItem.avg_erupt_duty || 0.3;
+        effectiveDuty = (params.duty !== undefined && params.duty > 0 && params.duty <= 1) ? params.duty : defaultDuty;
+        const boost = gt ? (1 + geotunerCount * (gt.mass_boost || 0.2)) : 1;
+        if (sourceItem.emission_temp !== undefined && sourceItem.emission_temp !== null) {
+            effectiveTempC = sourceItem.emission_temp + (gt ? geotunerCount * (gt.temp_delta || 0) : 0);
+        }
+
+        const hasCustomRate = params.rate !== undefined && params.rate > 0;
+        if (hasCustomRate || geotunerCount > 0) {
+            const boostPct = gt ? Math.round(geotunerCount * (gt.mass_boost || 0.2) * 100) : 0;
+            const produced = (recipe.produced || []).map(entry => {
+                const copy = { ...entry };
+                if (hasCustomRate) {
+                    copy.amount = params.rate * boost;
+                    delete copy.amountMin;
+                    delete copy.amountMax;
+                    copy.note = geotunerCount > 0
+                        ? `Custom rate × ${geotunerCount}× Geotuner (+${boostPct}%)`
+                        : 'Custom analyzed geyser average rate';
+                } else {
+                    if (copy.amount !== undefined) copy.amount = copy.amount * boost;
+                    if (copy.amountMin !== undefined) copy.amountMin = copy.amountMin * boost;
+                    if (copy.amountMax !== undefined) copy.amountMax = copy.amountMax * boost;
+                    if (geotunerCount > 0) {
+                        copy.note = `${geotunerCount}× Geotuner (+${boostPct}%)`;
+                    }
+                }
+                return copy;
+            });
+
+            const consumed = (recipe.consumed || []).slice();
+            if (geotunerCount > 0 && gt && gt.material && gt.quantity_g > 0 && gt.duration_s > 0) {
+                const matRateGS = geotunerCount * (gt.quantity_g / gt.duration_s) * effectiveDuty;
+                const dutyPct = Math.round(effectiveDuty * 1000) / 10;
+                const qtyKg = Math.round((gt.quantity_g / 1000) * 100) / 100;
+                consumed.push({
+                    element: gt.material,
+                    amount: matRateGS,
+                    unit: 'g',
+                    per: 's',
+                    note: `${geotunerCount}× Geotuner (${qtyKg} kg / ${gt.duration_s}s erupting @ ${dutyPct}% duty)`
+                });
+            }
+
+            if (geotunerCount > 0 && gt && gt.power_w > 0) {
+                extraPowerW = -(geotunerCount * gt.power_w * effectiveDuty);
+                const dutyPct = Math.round(effectiveDuty * 1000) / 10;
+                extraPowerTooltip = `${geotunerCount}× Geotuner: -${geotunerCount * gt.power_w} W peak while erupting (${dutyPct}% duty)`;
+            }
+
+            recipe = {
+                ...recipe,
+                consumed,
+                produced
+            };
+        }
+    }
+
+    return { recipe, extraPowerW, extraPowerTooltip, effectiveTempC, effectiveDuty, geotunerCount, branches };
+}
+
 export function computeCalculatorTable(targetState, data, unitSettings) {
     const allItems = data.allItems || {};
     const allTags = data.allTags || {};
@@ -1554,13 +1778,14 @@ export function computeCalculatorTable(targetState, data, unitSettings) {
         const rawRecipe = getRecipeByKeyOrChoice(row.recipeKey, data);
         if (!rawRecipe) continue;
 
-        const resolvedRecipe = applyTagSelections(rawRecipe, row.tagSelections, allItems);
+        const effective = getEffectiveRecipeForRow(rawRecipe, row.params, allItems);
+        const resolvedRecipe = applyTagSelections(effective.recipe, row.tagSelections, allItems);
         const sourceItem = allItems[rawRecipe.source] || null;
 
         // Tag slots metadata from the base recipe for inline switching
         const tagSlots = [];
         const seenTagSlots = new Set();
-        (rawRecipe.consumed || []).concat(rawRecipe.produced || []).forEach(entry => {
+        (effective.recipe.consumed || []).concat(effective.recipe.produced || []).forEach(entry => {
             if (entry.tag && !seenTagSlots.has(entry.tag)) {
                 seenTagSlots.add(entry.tag);
                 const tagObj = allTags[entry.tag] || { id: entry.tag, name: prettifyId(entry.tag) };
@@ -1573,11 +1798,16 @@ export function computeCalculatorTable(targetState, data, unitSettings) {
             }
         });
 
-        // Power computation for building sources
+        // Power computation for building sources + active Geotuners on geysers
         let powerW = null;
         if (sourceItem && (sourceItem.power_consumption || sourceItem.power_generation)) {
-            anyRowHasPower = true;
             powerW = ((sourceItem.power_generation || 0) - (sourceItem.power_consumption || 0)) * row.multiplier;
+        }
+        if (effective.extraPowerW) {
+            powerW = (powerW || 0) + effective.extraPowerW * row.multiplier;
+        }
+        if (powerW !== null) {
+            anyRowHasPower = true;
             totalPowerW += powerW;
             totalPowerMaxMag = Math.max(totalPowerMaxMag, Math.abs(powerW));
             if (powerW > 0) totalPowerHasPos = true;
@@ -1638,12 +1868,17 @@ export function computeCalculatorTable(targetState, data, unitSettings) {
             multiplier: row.multiplier,
             autoTarget: row.autoTarget || null,
             tagSelections: { ...row.tagSelections },
+            params: { ...(row.params || {}) },
+            effectiveTempC: effective.effectiveTempC,
+            effectiveDuty: effective.effectiveDuty,
+            geotunerCount: effective.geotunerCount,
+            branches: effective.branches,
             rawRecipe,
             resolvedRecipe,
             sourceItem,
             tagSlots,
             isChoiceRow: Boolean(rawRecipe.isChoice),
-            power: powerW !== null ? formatWatts(powerW) : null,
+            power: powerW !== null ? { ...formatWatts(powerW), tooltip: effective.extraPowerTooltip || '' } : null,
             cells
         });
     }
@@ -1735,15 +1970,16 @@ function getEntryColKey(entry) {
  * Computes unit net flow (at multiplier = 1) for every (colKey, bucketKey) produced/consumed by a recipe.
  * Returns Map<colKey, Map<bucketKey, { avg, min, max, dim, basis }>>.
  */
-function getUnitFlowMapForRecipe(rawRecipe, tagSelections, allItems) {
-    const resolved = applyTagSelections(rawRecipe, tagSelections, allItems);
+function getUnitFlowMapForRecipe(rawRecipe, tagSelections, allItems, rowParams = null) {
+    const effective = rowParams ? getEffectiveRecipeForRow(rawRecipe, rowParams, allItems) : { recipe: rawRecipe };
+    const resolved = applyTagSelections(effective.recipe, tagSelections, allItems);
     const out = new Map();
 
     const addSide = (list, sign) => {
         (list || []).forEach(entry => {
             const colKey = getEntryColKey(entry);
             if (!colKey) return;
-            const flow = normalizeFlowEntry(entry, rawRecipe, sign, 1, allItems);
+            const flow = normalizeFlowEntry(entry, effective.recipe, sign, 1, allItems);
             if (!out.has(colKey)) out.set(colKey, new Map());
             const bMap = out.get(colKey);
             let b = bMap.get(flow.bucketKey);
@@ -1923,7 +2159,7 @@ function analyzeAutoNetwork(data, { mutateInvalid = false } = {}) {
     state.rows.forEach((row, tableIdx) => {
         const rawRecipe = getRecipeByKeyOrChoice(row.recipeKey, data);
         if (!rawRecipe) return;
-        const flowMap = getUnitFlowMapForRecipe(rawRecipe, row.tagSelections, allItems);
+        const flowMap = getUnitFlowMapForRecipe(rawRecipe, row.tagSelections, allItems, row.params);
         const info = { row, rawRecipe, flowMap, tableIdx };
         rowInfos.push(info);
         byId.set(row.id, info);
@@ -2241,7 +2477,7 @@ export function findAutoLinkCandidatesForRow(rowId, data) {
     if (!targetRow) return [];
     const targetRaw = getRecipeByKeyOrChoice(targetRow.recipeKey, data);
     if (!targetRaw) return [];
-    const targetFlow = getUnitFlowMapForRecipe(targetRaw, targetRow.tagSelections, allItems);
+    const targetFlow = getUnitFlowMapForRecipe(targetRaw, targetRow.tagSelections, allItems, targetRow.params);
 
     const otherInfos = [];
     const claimedColTargets = new Set();
@@ -2255,7 +2491,7 @@ export function findAutoLinkCandidatesForRow(rowId, data) {
         otherInfos.push({
             row: r,
             raw,
-            flowMap: getUnitFlowMapForRecipe(raw, r.tagSelections, allItems)
+            flowMap: getUnitFlowMapForRecipe(raw, r.tagSelections, allItems, r.params)
         });
     }
     if (otherInfos.length === 0) return [];
@@ -2495,7 +2731,7 @@ function promoteStarterRowToRoot(colKey, addedRowId, data) {
     if (!addedRow) return;
     const addedRaw = getRecipeByKeyOrChoice(addedRow.recipeKey, data);
     if (!addedRaw) return;
-    const addedFlow = getUnitFlowMapForRecipe(addedRaw, addedRow.tagSelections, allItems);
+    const addedFlow = getUnitFlowMapForRecipe(addedRaw, addedRow.tagSelections, allItems, addedRow.params);
     const tb = findAnyRateBucket(addedFlow, colKey);
     if (!tb) return;
 
@@ -2504,7 +2740,7 @@ function promoteStarterRowToRoot(colKey, addedRowId, data) {
         if (r.id === addedRowId || r.autoTarget) continue;
         const raw = getRecipeByKeyOrChoice(r.recipeKey, data);
         if (!raw) continue;
-        const fm = getUnitFlowMapForRecipe(raw, r.tagSelections, allItems);
+        const fm = getUnitFlowMapForRecipe(raw, r.tagSelections, allItems, r.params);
         const ob = fm.get(colKey)?.get(tb.bucketKey);
         if (ob && ob.avg * tb.avg < -1e-24) {
             matchingManual.push(r);
@@ -2540,7 +2776,8 @@ export function findProducersForColumn(colKey, targetBucketKey, deficitAmount, d
         const rowId = makeRowId(rawRecipe._key, normTags);
         if (seenRowIds.has(rowId)) return;
 
-        const flowMap = getUnitFlowMapForRecipe(rawRecipe, normTags, allItems);
+        const existingRow = existingById.get(rowId) || null;
+        const flowMap = getUnitFlowMapForRecipe(rawRecipe, normTags, allItems, existingRow ? existingRow.params : null);
         const bObj = findProducedRateBucket(flowMap, colKey, targetBucketKey);
         if (!bObj || (targetBucketKey && bObj.bucketKey !== targetBucketKey)) return;
 
@@ -2549,7 +2786,6 @@ export function findProducersForColumn(colKey, targetBucketKey, deficitAmount, d
         const isPhaseChange = rawRecipe.source === 'heat' || rawRecipe.source === 'cool';
         const isRepackage = rawRecipe.source === 'rehydrator';
         const isGeyser = Boolean(srcItem && srcItem._type === 'geyser');
-        const existingRow = existingById.get(rowId) || null;
         const additionalNeeded = deficitAmount > 0 ? deficitAmount / bObj.avg : 0;
         const totalNeeded = existingRow ? existingRow.multiplier + additionalNeeded : additionalNeeded;
 
@@ -2690,7 +2926,7 @@ export function inferTagSelectionsFromSurplus(rawRecipe, existingTagSelections, 
     for (const row of state.rows) {
         const raw = getRecipeByKeyOrChoice(row.recipeKey, data);
         if (!raw) continue;
-        const fm = getUnitFlowMapForRecipe(raw, row.tagSelections, allItems);
+        const fm = getUnitFlowMapForRecipe(raw, row.tagSelections, allItems, row.params);
         fm.forEach((bMap, colKey) => {
             if (!colKey.startsWith('el:')) return;
             bMap.forEach((b, bk) => {

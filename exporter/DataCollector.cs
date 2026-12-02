@@ -1223,9 +1223,12 @@ namespace OniGuideExporter
                             var irrDef = smc != null ? smc.GetDef<IrrigationMonitor.Def>() : null;
                             var fertPlantDef = smc != null ? smc.GetDef<FertilizationMonitor.Def>() : null;
                             var branchDef = smc != null ? smc.GetDef<PlantBranchGrower.Def>() : null;
+                            var vineMotherDef = smc != null ? smc.GetDef<VineMother.Def>() : null;
+                            var seaTreeDef = smc != null ? smc.GetDef<SeaTreeRoot.Def>() : null;
                             var spaceTreeDef = smc != null ? smc.GetDef<SpaceTreePlant.Def>() : null;
+                            var oxyCoralDef = smc != null ? smc.GetDef<OxyCoral.Def>() : null;
 
-                            if (crop != null || growing != null || wilt != null || seedProd != null || critterTrap != null || irrDef != null || fertPlantDef != null || branchDef != null || spaceTreeDef != null)
+                            if (crop != null || growing != null || wilt != null || seedProd != null || critterTrap != null || irrDef != null || fertPlantDef != null || branchDef != null || vineMotherDef != null || seaTreeDef != null || spaceTreeDef != null || oxyCoralDef != null)
                             {
                                 classifiedPrefabs.Add(id);
 
@@ -1313,6 +1316,33 @@ namespace OniGuideExporter
                                         MaxBranchCount = branchDef.MAX_BRANCH_COUNT
                                     };
                                 }
+                                else if (vineMotherDef != null)
+                                {
+                                    branchDto = new BranchGrowerDto
+                                    {
+                                        BranchPrefabName = vineMotherDef.BRANCH_PREFAB_NAME,
+                                        MaxBranchCount = vineMotherDef.MAX_BRANCH_COUNT
+                                    };
+                                }
+                                else if (seaTreeDef != null)
+                                {
+                                    branchDto = new BranchGrowerDto
+                                    {
+                                        BranchPrefabName = seaTreeDef.BRANCH_PREFAB_NAME,
+                                        MaxBranchCount = seaTreeDef.MAX_BRANCH_COUNT
+                                    };
+                                }
+
+                                var plantEmitters = CollectElementEmitters(go);
+                                if (oxyCoralDef != null && oxyCoralDef.OxygenProductionRate > 0f)
+                                {
+                                    plantEmitters ??= new List<ElementEmitterDto>();
+                                    plantEmitters.Add(new ElementEmitterDto
+                                    {
+                                        Element = SimHashes.Oxygen.ToString(),
+                                        KgPerSec = oxyCoralDef.OxygenProductionRate
+                                    });
+                                }
 
                                 SpaceTreeDto spaceTreeDto = null;
                                 if (spaceTreeDef != null)
@@ -1339,7 +1369,7 @@ namespace OniGuideExporter
                                     SeedProducer = seedProdDto,
                                     ElementConverters = CollectElementConverters(go),
                                     ElementConsumers = CollectElementConsumers(go),
-                                    ElementEmitters = CollectElementEmitters(go),
+                                    ElementEmitters = plantEmitters,
                                     Sublimates = CollectSublimates(go),
                                     CritterTrap = trapDto,
                                     BranchGrower = branchDto,
