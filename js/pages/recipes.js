@@ -16,13 +16,13 @@ import {
     materializeRecipeForItem,
     prettifyId,
     recipeHasTag
-} from '../data-store.js?v=11';
+} from '../data-store.js?v=12';
 import {
     addCalculatorRecipe,
     extractTagSelectionsFromRecipe,
     findCalculatorRow,
     getCalculatorRowCount
-} from '../calculator-state.js?v=16';
+} from '../calculator-state.js?v=17';
 
 function updateCalcButtonLabel(btn, recipeKey, tagSelections) {
     const existing = findCalculatorRow(recipeKey, tagSelections);
@@ -789,6 +789,9 @@ function showDetailModal(item) {
     if (item.max_pressure !== undefined) addProp('Overpressure Limit', `${formatAmountNumber(item.max_pressure)} kg`);
     if (item.avg_erupt_duty !== undefined) {
         addProp('Average Eruption Duty', `${formatAmountNumber(item.avg_erupt_duty * 100)}% of lifetime`);
+    }
+    if (item._type === 'plant' && item.can_tinker) {
+        addProp('Farm Station Boost', 'Supported (+100% growth speed, 1 Micronutrient Fertilizer / cycle at 0 Agriculture)');
     }
     if (item.geotuner && item.geotuner.material) {
         const gt = item.geotuner;

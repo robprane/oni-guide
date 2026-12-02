@@ -2014,6 +2014,43 @@ a.calc-source-link:hover .calc-source-name {
     font-size: 0.75rem;
 }
 
+.calc-farm-boost-btn {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.16rem 0.45rem;
+    border-radius: 0.3rem;
+    border: 1px dashed var(--border-color);
+    background: var(--input-bg);
+    color: var(--text-muted, #888);
+    font: inherit;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+}
+
+.calc-farm-boost-btn:hover {
+    border-color: var(--primary-color);
+    color: var(--text-color);
+}
+
+.calc-farm-boost-btn.is-active {
+    border-style: solid;
+    border-color: #2e9e5b;
+    background: color-mix(in srgb, #2e9e5b 16%, var(--input-bg));
+    color: #2e9e5b;
+}
+
+.calc-farm-boost-icon {
+    width: 0.95rem;
+    height: 0.95rem;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
 .calc-geyser-controls {
     display: flex;
     flex-wrap: wrap;
@@ -2475,6 +2512,10 @@ a.calc-source-link:hover .calc-source-name {
 .calc-col-recipe-meta .calc-param-row,
 .calc-col-recipe-meta .calc-geyser-controls {
     justify-content: center;
+}
+
+.calc-col-recipe-meta .calc-farm-boost-btn {
+    align-self: center;
 }
 
 .calc-table.is-transposed tr.calc-transposed-count-row th {

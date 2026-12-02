@@ -3,7 +3,7 @@ import {
     formatAmountNumber,
     getTagMembers,
     prettifyId
-} from './data-store.js?v=11';
+} from './data-store.js?v=12';
 
 export const CALC_STORAGE_KEY = 'oni_calculator_state_v1';
 export const CALC_SAVED_BUILDS_KEY = 'oni_calculator_saved_v1';
@@ -84,6 +84,9 @@ export function normalizeRowParams(params) {
     if (params.geotuners !== undefined && params.geotuners !== null) {
         const g = Math.round(Number(params.geotuners));
         if (Number.isFinite(g) && g >= 1 && g <= 5) out.geotuners = g;
+    }
+    if (params.farmTinker) {
+        out.farmTinker = true;
     }
     return out;
 }
@@ -516,6 +519,14 @@ export function updateCalculatorRowParams(rowId, patch, data = null) {
         }
     }
 
+    if (merged.farmTinker !== undefined) {
+        if (!merged.farmTinker || (rawRecipe && data && !canRecipeUseFarmStation(rawRecipe, data.allItems))) {
+            delete merged.farmTinker;
+        } else {
+            merged.farmTinker = true;
+        }
+    }
+
     row.params = normalizeRowParams(merged);
     if (data) {
         recomputeAutoMultipliers(data);
@@ -710,6 +721,7 @@ function encodeRowParamsCompact(params) {
     if (clean.rate !== undefined) out.r = clean.rate;
     if (clean.duty !== undefined) out.d = clean.duty;
     if (clean.geotuners !== undefined) out.g = clean.geotuners;
+    if (clean.farmTinker) out.f = 1;
     return out;
 }
 
@@ -719,7 +731,8 @@ function decodeRowParamsCompact(raw) {
         branches: raw.b !== undefined ? raw.b : raw.branches,
         rate: raw.r !== undefined ? raw.r : raw.rate,
         duty: raw.d !== undefined ? raw.d : raw.duty,
-        geotuners: raw.g !== undefined ? raw.g : raw.geotuners
+        geotuners: raw.g !== undefined ? raw.g : raw.geotuners,
+        farmTinker: Boolean(raw.f || raw.farmTinker)
     });
 }
 
@@ -1595,9 +1608,24 @@ export function getSwitchableChoiceGroup(row, data) {
 }
 
 /**
- * Applies row-specific tuning parameters (multi-branch plant branch count, custom geyser
- * emission rate / eruption duty cycle, and Geotuners 0..5) to a base recipe.
- * Consumed inputs on multi-branch plants stay fixed while produced outputs scale by branches/maxBranches.
+ * Returns true if the given plant recipe supports Farm Station ("Farmer's Touch") crop tinkering.
+ * Excludes non-growth passive recipes such as Saturn Critter Trap's prey-to-Hydrogen digestion.
+ */
+export function canRecipeUseFarmStation(rawRecipe, allItems) {
+    if (!rawRecipe || !allItems || rawRecipe.isChoice) return false;
+    const sourceItem = allItems[rawRecipe.source];
+    if (!sourceItem || sourceItem._type !== 'plant' || !sourceItem.can_tinker) return false;
+    // Saturn Critter Trap digestion (#Saturn Trap Prey -> Hydrogen) is not affected by Maturity growth speed
+    if (rawRecipe.source === 'saturn_critter_trap' && (rawRecipe.consumed || []).some(c => c.tag === 'saturn_trap_prey')) {
+        return false;
+    }
+    return (rawRecipe.produced || []).length > 0;
+}
+
+/**
+ * Applies row-specific tuning parameters (multi-branch plant branch count, Farm Station boost,
+ * custom geyser emission rate / eruption duty cycle, and Geotuners 0..5) to a base recipe.
+ * Consumed irrigation/fertilization stays fixed while produced outputs scale with branches & Farmer's Touch (2×).
  * Geotuners multiply geyser output by (1 + 0.2 * N), add Geotuner material consumption scaled by
  * eruption duty cycle, and add average active wattage while erupting.
  */
@@ -1611,9 +1639,10 @@ export function getEffectiveRecipeForRow(rawRecipe, rowParams, allItems) {
     let effectiveDuty = null;
     let geotunerCount = 0;
     let branches = null;
+    let farmTinker = false;
 
     if (!rawRecipe) {
-        return { recipe, extraPowerW, extraPowerTooltip, effectiveTempC, effectiveDuty, geotunerCount, branches };
+        return { recipe, extraPowerW, extraPowerTooltip, effectiveTempC, effectiveDuty, geotunerCount, branches, farmTinker };
     }
 
     // 1. Multi-branch plants (Ovagro Node 1..24 vines, Tower Kelp 1..8, Arbor Tree 1..5, etc.)
@@ -1636,6 +1665,50 @@ export function getEffectiveRecipeForRow(rawRecipe, rowParams, allItems) {
                 })
             };
         }
+    }
+
+    // 2. Farm Station ("Farmer's Touch": +100% growth speed = 2× crop output, fixed irrigation/fertilization,
+    //    consumes 1 Micronutrient Fertilizer / cycle per tinkered plant or per branch on multi-branch plants)
+    if (params.farmTinker && canRecipeUseFarmStation(rawRecipe, allItems)) {
+        farmTinker = true;
+        const tinkerTargets = branches !== null ? branches : 1;
+        const branchLabel = rawRecipe.branchLabel || 'branches';
+        const produced = (recipe.produced || []).map(entry => {
+            const copy = { ...entry };
+            if (copy.amount !== undefined) copy.amount = copy.amount * 2;
+            if (copy.amountMin !== undefined) copy.amountMin = copy.amountMin * 2;
+            if (copy.amountMax !== undefined) copy.amountMax = copy.amountMax * 2;
+            copy.note = copy.note
+                ? `${copy.note} · Farm Station (2× growth)`
+                : 'Farm Station (Farmer\'s Touch: 2× growth)';
+            return copy;
+        });
+        const consumed = (recipe.consumed || []).map(entry => {
+            // Lura Plant eats 1 flying critter per harvest cycle -> 2× harvests means 2× prey
+            if (entry.tag === 'flying_critter') {
+                const copy = { ...entry };
+                if (copy.amount !== undefined) copy.amount = copy.amount * 2;
+                copy.note = '2 flying critters / 12 cycles (Farm Station 2× growth)';
+                return copy;
+            }
+            return entry;
+        });
+        if (allItems && allItems.micronutrient_fertilizer) {
+            consumed.push({
+                element: 'micronutrient_fertilizer',
+                amount: tinkerTargets / 600,
+                unit: 'unit',
+                per: 's',
+                note: tinkerTargets > 1
+                    ? `Farm Station: ${tinkerTargets} units/cycle across ${tinkerTargets} ${branchLabel} (base duration at 0 Agriculture)`
+                    : 'Farm Station: 1 unit/cycle (base duration at 0 Agriculture; +10% duration per Agriculture)'
+            });
+        }
+        recipe = {
+            ...recipe,
+            consumed,
+            produced
+        };
     }
 
     // 2. Geysers (custom emission rate, eruption duty cycle, Geotuning 0..5)
@@ -1701,7 +1774,7 @@ export function getEffectiveRecipeForRow(rawRecipe, rowParams, allItems) {
         }
     }
 
-    return { recipe, extraPowerW, extraPowerTooltip, effectiveTempC, effectiveDuty, geotunerCount, branches };
+    return { recipe, extraPowerW, extraPowerTooltip, effectiveTempC, effectiveDuty, geotunerCount, branches, farmTinker };
 }
 
 export function computeCalculatorTable(targetState, data, unitSettings) {
@@ -1873,6 +1946,8 @@ export function computeCalculatorTable(targetState, data, unitSettings) {
             effectiveDuty: effective.effectiveDuty,
             geotunerCount: effective.geotunerCount,
             branches: effective.branches,
+            farmTinker: effective.farmTinker,
+            canFarmTinker: canRecipeUseFarmStation(rawRecipe, allItems),
             rawRecipe,
             resolvedRecipe,
             sourceItem,

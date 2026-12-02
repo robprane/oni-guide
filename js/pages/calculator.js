@@ -10,7 +10,7 @@ import {
     getTagMembers,
     loadData,
     prettifyId
-} from '../data-store.js?v=11';
+} from '../data-store.js?v=12';
 import {
     MAX_BUILD_DESC_LEN,
     MAX_BUILD_NAME_LEN,
@@ -48,7 +48,7 @@ import {
     toggleRowAuto,
     updateCalculatorRowParams,
     updateCalculatorRowTag
-} from '../calculator-state.js?v=16';
+} from '../calculator-state.js?v=17';
 
 function renderPreviewMosaic(previewIds, data) {
     const allItems = data.allItems || {};
@@ -2499,6 +2499,39 @@ export async function renderCalculator(container, currentPath) {
                 branchInput,
                 createElement('span', { class: 'calc-param-suffix muted', textContent: `/ ${maxB}` })
             ]));
+        }
+
+        // Farm Station ("Farmer's Touch") 1-click boost toggle on tinkerable plants
+        if (row.canFarmTinker) {
+            const isBoosted = Boolean(row.farmTinker);
+            const tinkerCount = row.branches !== null && row.branches !== undefined ? row.branches : 1;
+            const branchLbl = row.rawRecipe.branchLabel || 'branches';
+            const costText = tinkerCount > 1
+                ? `${tinkerCount} Micronutrient Fertilizer / cycle across ${tinkerCount} ${branchLbl}`
+                : '1 Micronutrient Fertilizer / cycle';
+            const boostBtn = createElement('button', {
+                type: 'button',
+                class: `calc-farm-boost-btn${isBoosted ? ' is-active' : ''}`,
+                'aria-pressed': isBoosted ? 'true' : 'false',
+                title: isBoosted
+                    ? `Farm Station boost active (Farmer's Touch: 2× growth, fixed irrigation/fertilization, ${costText} at 0 Agriculture). Click to disable.`
+                    : `Toggle Farm Station boost (Farmer's Touch: 2× growth speed, fixed irrigation/fertilization, ${costText} at 0 Agriculture)`
+            }, [
+                attachImgFallback(createElement('img', {
+                    src: '/images/FarmStation.webp',
+                    alt: '',
+                    class: 'calc-farm-boost-icon'
+                })),
+                createElement('span', { textContent: isBoosted ? 'Farm Station ×2' : 'Farm Station' })
+            ]);
+            boostBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                updateCalculatorRowParams(row.id, { farmTinker: !isBoosted }, data);
+                closeDeficitPopover();
+                renderTable();
+                scheduleUrlSync();
+            });
+            metaChildren.push(boostBtn);
         }
 
         // Geyser tuning controls (custom emission rate / duty cycle + Geotuners 0..5)

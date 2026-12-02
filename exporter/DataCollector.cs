@@ -1373,7 +1373,8 @@ namespace OniGuideExporter
                                     Sublimates = CollectSublimates(go),
                                     CritterTrap = trapDto,
                                     BranchGrower = branchDto,
-                                    SpaceTree = spaceTreeDto
+                                    SpaceTree = spaceTreeDto,
+                                    CanTinker = go.GetComponent<Tinkerable>() != null
                                 });
                                 continue;
                             }

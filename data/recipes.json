@@ -8825,18 +8825,17 @@
       {
         "element": "fertilizer",
         "amount": 5000.0,
-        "unit": "g",
-        "per": "use"
+        "unit": "g"
       }
     ],
     "produced": [
       {
         "element": "micronutrient_fertilizer",
         "amount": 1.0,
-        "unit": "unit",
-        "per": "use"
+        "unit": "unit"
       }
-    ]
+    ],
+    "time": 15.0
   },
   {
     "source": "fertilizer_synthesizer",

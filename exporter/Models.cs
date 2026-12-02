@@ -483,6 +483,7 @@ namespace OniGuideExporter
         [JsonProperty("critterTrap")] public CritterTrapDto CritterTrap { get; set; }
         [JsonProperty("branchGrower")] public BranchGrowerDto BranchGrower { get; set; }
         [JsonProperty("spaceTree")] public SpaceTreeDto SpaceTree { get; set; }
+        [JsonProperty("canTinker")] public bool CanTinker { get; set; }
     }
 
     public class SeedDto

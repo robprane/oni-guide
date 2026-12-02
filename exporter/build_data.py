@@ -635,6 +635,19 @@ def main() -> None:
     sea_tree_branch = raw_plants_by_id.get("SeaTreeBranch")
     vine_branch = raw_plants_by_id.get("VineBranch")
 
+    # Exact set of plants supporting Farm Station ("Farmer's Touch" / Tinkerable.MakeFarmTinkerable)
+    # Verified from Assembly-CSharp.dll (*Config.cs). Multi-branch plants (ForestTree, VineMother, SeaTree)
+    # have can_tinker=true on their branch prefabs (ForestTreeBranch, VineBranch, SeaTreeBranch).
+    TINKERABLE_PLANT_GAME_IDS = {
+        "BlueGrass", "ForestTree", "SwampLily", "SwampHarvestPlant", "PrickleFlower",
+        "GasGrass", "SaltPlant", "MushroomPlant", "SuperWormPlant", "FlyTrapPlant",
+        "ButterflyPlant", "BeanPlant", "VineMother", "HardSkinBerryPlant", "SpiceVine",
+        "CarrotPlant", "CritterTrapPlant", "KelpPlant", "ColdWheat", "WormPlant",
+        "GardenFoodPlant", "BasicFabricPlant", "SeaTree", "SeaLettuce",
+        # DLC5 & special plants with can_tinker=true verified in Assembly-CSharp:
+        "Clam", "DewPalm", "FilterPlant", "UrchinPlant", "PlanktonCoral",
+    }
+
     for p in raw.get("plants", []):
         name = p.get("name") or ""
         if name.startswith("MISSING.") or p["id"] in branch_prefabs:
@@ -647,8 +660,10 @@ def main() -> None:
             p["crop"] = vine_branch["crop"]
             if vine_branch.get("seedProducer"):
                 p["seedProducer"] = vine_branch["seedProducer"]
+        can_tinker = bool(p.get("canTinker")) or (p["id"] in TINKERABLE_PLANT_GAME_IDS)
         extra = {
             "description": p.get("description"),
+            "can_tinker": True if can_tinker else None,
             "dlc": p.get("requiredDlcIds"),
         }
         add_entity("plant", p["id"], name, extra)
@@ -1413,11 +1428,20 @@ def main() -> None:
             iref = resolve_ref(ts["inputMaterial"])
             oref = resolve_ref(ts["outputPrefab"]) if ts.get("outputPrefab") else None
             if iref:
-                add_recipe({
-                    "source": src_id,
-                    "consumed": [make_entry(iref[0], iref[1], ts["massPerTinkerKg"] * 1000.0, "g", "use")],
-                    "produced": [make_entry(oref[0], oref[1], 1, "unit", "use")] if oref else [],
-                })
+                if src_id == "farm_station":
+                    # FarmStationConfig.cs: toolProductionTime = 15f (5 kg Fertilizer -> 1 Micronutrient Fertilizer)
+                    add_recipe({
+                        "source": src_id,
+                        "consumed": [make_entry(iref[0], iref[1], ts["massPerTinkerKg"] * 1000.0, "g")],
+                        "produced": [make_entry(oref[0], oref[1], 1, "unit")] if oref else [],
+                        "time": 15.0,
+                    })
+                else:
+                    add_recipe({
+                        "source": src_id,
+                        "consumed": [make_entry(iref[0], iref[1], ts["massPerTinkerKg"] * 1000.0, "g", "use")],
+                        "produced": [make_entry(oref[0], oref[1], 1, "unit", "use")] if oref else [],
+                    })
 
         # FlushToilet (Lavatory, Wall Toilet)
         if b.get("flushToilet"):

@@ -1,5 +1,5 @@
-import { Router } from './router.js?v=18';
-import { getCalculatorRowCount } from './calculator-state.js?v=16';
+import { Router } from './router.js?v=19';
+import { getCalculatorRowCount } from './calculator-state.js?v=17';
 
 function updateNavCalcBadge() {
     const badge = document.getElementById('nav-calc-badge');
