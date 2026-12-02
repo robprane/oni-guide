@@ -9,3 +9,10 @@ scraped_images/
 exporter/bin/
 exporter/obj/
 exporter/out/
+
+# Local IDE & OS files
+*.code-workspace
+.vscode/
+.DS_Store
+Thumbs.db
+

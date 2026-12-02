@@ -1,4 +1,4 @@
-const CACHE_NAME = 'oni-guide-v26';
+const CACHE_NAME = 'oni-guide-v27';
 const ASSETS = [
     '/',
     '/index.html',
